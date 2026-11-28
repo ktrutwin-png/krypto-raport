@@ -1,0 +1,158 @@
+{
+ "date": "28.11.2026",
+ "mood": "tense",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $59,560 ▼0.6% · ETH $1,653 ▼1.0% · GOLD $3,654 ▲0.0% · XRP $0.94 ▼0.9% · FEAR & GREED 9",
+ "end": {
+  "a": "Day 3.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 3.",
+    "*RECORD ETF EXIT*",
+    "IN NOVEMBER"
+   ],
+   "say": "Day three. My screens are still red.",
+   "move": "in",
+   "chip": "▼ ~$5.8B OUT"
+  },
+  {
+   "img": "s2.jpg",
+   "tag": "SATURDAY",
+   "head": [
+    "HEXA,",
+    "*HOW MUCH LEFT?*"
+   ],
+   "say": "Hexa, how much left the E T Fs?",
+   "move": "left"
+  },
+  {
+   "img": "s3.jpg",
+   "tag": "HEXA",
+   "head": [
+    "~$5.8B OUT",
+    "*IN NOVEMBER*"
+   ],
+   "say": "About five point eight billion, reportedly.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "sA.jpg",
+   "tag": "HEXA",
+   "head": [
+    "NEW RECORD.",
+    "*WORSE THAN JUNE.*"
+   ],
+   "say": "A monthly record. Worse than June.",
+   "move": "up",
+   "kto": "hexa",
+   "note": "BTC ETF OUTFLOWS · REPORTED"
+  },
+  {
+   "img": "s6.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BITCOIN *$59,560*",
+    "STUCK UNDER $60K"
+   ],
+   "say": "Bitcoin: fifty nine six. Pinned below sixty.",
+   "move": "right",
+   "kto": "hexa",
+   "chip": "▼ -0.6% TODAY",
+   "anim": {
+    "dir": "chop",
+    "label": "$59,560"
+   }
+  },
+  {
+   "img": "s4.jpg",
+   "tag": "MY NOTES",
+   "head": [
+    "ETF ASSETS",
+    "*$106B → $79B*"
+   ],
+   "say": "Fund assets: seventy nine billion. Down from one oh six.",
+   "move": "down",
+   "sub": "IN ONE MONTH"
+  },
+  {
+   "img": "s8.jpg",
+   "tag": "HEXA",
+   "head": [
+    "FEAR & GREED *9*",
+    "EXTREME FEAR"
+   ],
+   "say": "Fear and greed: nine. Extreme fear.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "sB.jpg",
+   "tag": "HEXA",
+   "head": [
+    "LEVERAGE",
+    "*-25% IN 7 DAYS*"
+   ],
+   "say": "Leverage is leaving. Down a quarter this week.",
+   "move": "left",
+   "kto": "hexa",
+   "note": "OPEN INTEREST"
+  },
+  {
+   "img": "s7.jpg",
+   "tag": "HEXA",
+   "head": [
+    "GOLD *$3,654*",
+    "~CALM ON SATURDAY~"
+   ],
+   "say": "Only gold is calm. Thirty six fifty four.",
+   "move": "out",
+   "kto": "hexa",
+   "chip": "▲ +6.6% FROM WED. LOW",
+   "anim": {
+    "dir": "up",
+    "label": "$3,654"
+   }
+  },
+  {
+   "img": "s5.jpg",
+   "tag": "TODAY'S LESSON",
+   "head": [
+    "TIGHT RANGE.",
+    "*I WAIT FOR THE BREAK.*"
+   ],
+   "say": "Tight range? I don't guess. I wait.",
+   "move": "right"
+  },
+  {
+   "img": "s9.jpg",
+   "tag": "MY RULES",
+   "head": [
+    "NO TRADE",
+    "*IS A DECISION.*"
+   ],
+   "say": "No trade is also a decision.",
+   "move": "up"
+  },
+  {
+   "img": "s10.jpg",
+   "tag": "WHAT I WATCH",
+   "head": [
+    "$60K:",
+    "*BREAK OR BOUNCE?*"
+   ],
+   "say": "Sixty K: break or bounce by Friday? Not financial advice, just data.",
+   "move": "in",
+   "sub": "BULL OR BEAR BY FRIDAY?",
+   "note": "SEND THIS TO A FRIEND WHO HOLDS BTC"
+  }
+ ]
+}
