@@ -204,6 +204,7 @@ Każda poprawka szefa albo błąd, który wrócił ≥ 2 razy, staje się tu sta
 - 2026-11-22 – Każde nowe zadanie ma w prompcie CISZĘ (bez push/Telegrama/„daj szefowi” poza wyjątkami z sekcji CISZA) – Mózg przy tworzeniu zadań (Z004, Z017, Z038, Kontrola Ep.2)
 - 2026-11-22 – Każde otwarcie pozycji na eToro (także bot Laboratorium) = od razu wiersz w Transakcje z pulą w kol. B i positionId – wszystkie zadania i boty eToro (Z001, Z037)
 - 2026-11-22 – Zmiana kodu działającego procesu: w UPDATE i zmiany.md pisać „czeka na restart (Z…)”, a „działa” dopiero po restarcie i świeżym logu – Agent Skanery, Mechanik, Mózg (Z024, Z040)
+- 2026-11-29 – Po ręcznym restarcie procesu, który ma też pętlę .bat/Straż: zatrzymać stary PID i sprawdzić Get-CimInstance, że został JEDEN egzemplarz (bez sierot) – Mechanik, Mózg (Z036 → Z058 wrócił)
 
 ## 🐛 BUG-HUNTER (szef 25.11.2026 „bierz”) – kontrola własnego kodu
 Skill: `.claude/skills/bug-hunter` (codexstar69/bug-hunter v3.2.1, MIT; sprawdzony – sieć tylko context7 do dokumentacji). Domyślnie TYLKO skan i raport (Hunter → Skeptic → Referee), bez edycji.
