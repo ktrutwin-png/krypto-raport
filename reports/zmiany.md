@@ -94,3 +94,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-11-28 01:20: nowy folder trading-tools/ (publiczna lista repo do tradingu, EN) + regula TRADE w tools/reel/README.md.
 - 2026-11-28 03:50 | Rój: +5 agentów, Silver King=błąd (naprawa MT5)
 - 2026-11-28 04:55 | README Reela: polskie znaki + 1 blok 10:00
+- 2026-11-28 21:01 | Hexa #2 na Instagramie
