@@ -12,6 +12,8 @@ Agenci w chmurze nie mają skilli z serwera, dlatego tu leżą ich kopie (licenc
 | `remotion-best-practices`, `remotion-captions`, `remotion-render` (serwer `C:\Users\Administrator\.claude\skills\`, 22.11) | Remotion: animacje i napisy słowo po słowie w React, render CLI; bez `--license-key` (licencja darmowa) | Reżyser – napisy i animacje Reels/odcinków |
 | `motionsites-web-builder` (serwer, 22.11) | kinowe strony/hero: spec z wartościami, techniki scroll/WebGL/typografia, pętla zrzut→poprawki | agent strony, ORB |
 | `ig-reel`, `ig-caption` (serwer, 22.11) | hook mówiony + ekranowy (26 formuł, ocena hookscore.py), pierwsza linia opisu | Reżyser, Social Media |
+| `animate`, `improve-animations`, `review-animations`, `apple-design` (serwer, 29.11, emilkowalski/skills) | dokładne krzywe/czasy animacji UI, audyt i przegląd ruchu, zasady interfejsu w stylu Apple | agent strony, ORB, Reżyser (plansze HTML) |
+| `diagram-design` (serwer, 29.11) | 52 typy diagramów jako czysty HTML+SVG (architektura, przepływ, oś czasu), lokalne `self_check.py` | Mózg (/brain/), Reżyser (plansze „jak to działa”) |
 
 Do tego (już opisane gdzie indziej): sceny 3D `tools/3d/README.md` (rozkaz R14), `impeccable` + `design-taste-frontend` + `no-ai-slop` (serwer `C:\Users\Administrator\.claude\skills\`), rembg (wycinanie tła, serwer `C:\Hexa\grafika\.venv`).
 
