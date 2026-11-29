@@ -31,3 +31,10 @@
 - Klucz: mt5-initialize-wolny
 - Powtórzenia: 1
 - Status: nowy
+
+### E-20261129-01 [skaner] Dwa skrypty MT5 naraz na serwerze blokują się nawzajem
+- Co się stało: bt_nowy_rynek.py i suchy test uruchomione równolegle – oba stały po kilka minut na mt5.initialize/copy_rates (test czekał ~8 min), backtest zatrzymał się na forexie; po zakończeniu backtestu test przeszedł w ~2 min.
+- Wniosek / zasada: na serwerze uruchamiaj naraz tylko JEDEN własny skrypt MT5 (backtest albo test), kolejny dopiero po zakończeniu poprzedniego; długi backtest dziel na mniejsze listy rynków.
+- Klucz: mt5-initialize-wolny
+- Powtórzenia: 1
+- Status: nowy

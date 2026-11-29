@@ -447,3 +447,5 @@ UPDATE: 2026-11-29 03:31 (Social Media) roj_status.json – rój = rzeczywistoś
 2026-11-29 04:52 | Mechanik | DO RAPORTU: poprawka dla zadania kontroli kopii trig_01JPeU4A: dodać konektory Remote_Desktop_Commander + GitHub przed 1.12 11:17, przyczyna/test: mcp_connections puste (Inspektor 28.11)
 2026-11-29 05:49 | Kalendarz | dziś brak ważnych danych | ok
 2026-11-29 08:48 | Reżyser | Weekly Market Brief: WEEK IN MARKETS: NASDAQ +6.7% · GOLD +3.8% (55 scen, 5:25, Ensō ✔) | IG ok | ok
+2026-11-29 14:45 | Skanery | zdrowie ok (1 proces, stan co 2 min, 7 dni 0 ERR, krótkie Authorization failed MT5); sygnały n=3 zamknięte śr. −0.47R, trafność 33%; tydz.4 nowy rynek: US500 SMA50 long + filtr dolara n47 +1.15R (+1.03/+1.31) przyjęte, restart zgłoszony Z060 | ok
+UPDATE: 2026-11-29 14:45 (Skanery) skaner_dzienny.py na serwerze: CFG US500 + SMA long, USD_FILTER + (US500,SMA) – działa po restarcie (Z060); nowe pliki trading\bt_nowy_rynek.py, test_us500_sma_suchy.py, kopia .bak_20261129
