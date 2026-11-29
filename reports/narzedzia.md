@@ -46,3 +46,9 @@ Wszystkie klucze szefa: C:\Hexa\sejf\ na serwerze, spis w SPIS.md (bez wartości
 - Instagram Trial Reels (funkcja IG, darmowa) | Reel najpierw tylko dla nie-obserwujących – czyste testy A/B Laboratorium | 🎬 Reżyser, 🧪 Laboratorium | 22.11.2026 (najpierw sprawdzić `trial_params` w ścieżce publikacji)
 - Freqtrade lookahead-analysis / recursive-analysis (wbudowane, serwer) | wykrywa zawyżone backtesty Kraken (patrzenie w przyszłość, zależność od rozbiegu) | 🔧 Mechanik | 22.11.2026
 - PROPOZYCJA (DO RAPORTU): Windsor – konektor `youtube` (dziś połączony tylko `instagram`) | dane per film YT (Metricool daje 0 wierszy od 2 tygodni) | 🎬 Reżyser | koszt: w ramach planu Windsor – do sprawdzenia przez szefa
+
+## Przegląd Nauczyciela 29.11.2026 (nazwa | do czego | komu | od kiedy)
+- skille review-animations + improve-animations (serwer C:\Users\Administrator\.claude\skills, zainstalowane 29.11 przez Zwiadowcę skilli, same .md) | kontrola ruchu od klatki 0 w teście 2 (Hexa w kadrze 0) | 🎬 Reżyser, 🧪 Laboratorium treści | 29.11.2026
+- skill desktop-commander:computer-health-check (darmowy, tylko odczyt) | dysk/RAM/procesy serwera raz w tygodniu – po Z053 (dysk C pełny 28.11) | 🔍 Inspektor (niedziela), 🔧 Mechanik (sobota) | 29.11.2026
+- Pozostałe nowe skille z 29.11 (animate, apple-design, diagram-design, humanizer) – humanizer już w zespol.md; animate/apple-design/diagram-design bez realnego zadania przy zamrożonych formatach – nie przydzielone (zasada „mało, ale najlepsze”).
+- WebSearch 29.11 (Freqtrade, Instagram Reels): brak nowego darmowego narzędzia z realnym zyskiem – 0 propozycji DO RAPORTU w tym tygodniu.

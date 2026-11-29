@@ -10,14 +10,16 @@ Mózg (Claude) wydaje rozkazy i kontroluje wyniki; agent odpowiada za wykonanie.
 - [ ] Z4 (9.11, PILNE) Fałszywy sygnał: 9.11 17:05 skaner_dzienny wysłał „SPRZEDAŻ USDJPY (DON) – cena przebiła minimum z 55 dni (152.888)”, a cena była ~158.16 (minimum NIE przebite). Znajdź przyczynę (warunek DON, indeksy świec, dane D1 z MT5, tekst powodu), dopisz test, który by to złapał, i zgłoś poprawkę Mechanikowi przez Inspektora. Do czasu naprawy – sygnały DON z dopiskiem „do weryfikacji”. Szef: „zapisać w dzienniku agenta, który był za to odpowiedzialny”.
 - [x] Z3 (7.11) Po każdym przebiegu jedna linijka w reports/dziennik_zespolu.md.
 ## LEKCJE (📚 Nauczyciel dopisuje co tydzień – czytaj przed pracą i stosuj)
-- L1 (15.11, akt. 22.11) R okazji z wejściem raportuj osobno od „brak wejścia”: 9–13.11 z wejściem 3/3 stopy (−1,0 R); 16–20.11 rozliczone 10: +2,96 R (śr. +0,30 R); 30 dni z wejściem n=12, śr. +0,15 R.
-- L2 (22.11) Strefa ≤0,5 ATR nie wystarcza: nadal 8 z 19 okazji bez wejścia (cel padł bez wejścia) → strefa ≤0,3 ATR od ostatniego zamknięcia albo wejście po cenie bieżącej z celem przeliczonym (wstępne – porównaj 23–27.11).
+- L1 (15.11, akt. 29.11) R okazji z wejściem raportuj osobno od „brak wejścia” – działa: 30 dni n=41, trafność 27%, z wejściem n=24: 46%, +0,31 R; tydzień 22–28.11 +5,80 R (agent tygodnia). Trzymaj.
+- L2 (22.11, potw. 29.11) Strefa bliżej ceny działa: 16–20.11 8 z 19 bez wejścia → 27.11 tylko 1 z 7 rozliczonych bez wejścia (+0,19 R). Zostaje ≤0,3 ATR (wstępne, n=7).
 - L3 (15.11, potw. 22.11) Tylko „z trendem” (D1 pod/nad SMA20/50/200): od 11.11 trafność 26%, +0,35 R vs 30 dni łącznie 18% – trzymaj.
 - L4 (15.11) Skala pewności nie kalibruje (obie „3” z 9.11 = −1 R). Co piątek tabela pewność → wynik; jeśli 3 nie bije 2 przy n≥10, zmień kryteria.
 - ~~L5 (15.11) Cel 1–1,5 R zamiast 2–3 R~~ – obalone 20.11: cele z trendem trafione +2,37 / +2,07 / +1,69 / +1,20 R. Cele ~2 R przy stopie ~1 ATR zostają.
 - L6 (15.11, akt. 22.11) Decyzje o CFG skanera D1 tylko z rankingu historii: XAU SMA +1,65 R (n79), XAG SMA +0,94 R; usunięty USDJPY DON short; 22.11 filtr zmienności F4 dla US30 RSI2 +0,103 → +0,147 R (n84, obie połowy lepsze, Z040). sygnaly_wyniki.csv n=3 – za mało na wnioski.
 - L7 (15.11) Każdy warunek wybicia na ticku najpierw waliduje tick (ask>0, ask≥bid, spread ≤0,5%) – fantom USDJPY 9.11 (Z002).
 - L8 (22.11) Serie „Authorization failed” MT5 (9× 17–21.11) same wracają w 2–8 min – to MetaQuotes-Demo, nie BŁĄD; „BŁĄD:” w dzienniku dopiero przy przerwie > 15 min.
+- L9 (29.11) Czas źródła sprawdzaj drugim źródłem przed każdą tabelą godzin: Twelve Data 1h dawało UTC+11 (Z044, wykryte przez Ciebie na Yahoo) – tabele z 23.11 do przeliczenia 30.11; okno 14–17 (n=21, +0,33 R) potwierdź dopiero po przeliczeniu.
+- L10 (29.11) Sygnały skanera D1 na skorelowanych indeksach = jedno ryzyko: US500 RSI2 i US30 RSI2 z 17.11 oba −1,0 R tego samego dnia (23.11); sygnaly_wyniki.csv n=3, śr. −0,47 R. W raporcie licz je jako 1 zdarzenie; filtr „max 1 indeks US naraz” to HIPOTEZA do backtestu (bt_ranking), zmiana CFG tylko przez Z-zgłoszenie (wstępne, n=2).
 
 ## UMIEJĘTNOŚCI I NARZĘDZIA (🔭 Zwiadowca)
 - Narzędzia: skanery na laptopie (skaner_dzienny.py, ib_skaner.py), sygnaly_wyniki.csv, MT5 historia, Twelve_Data.
