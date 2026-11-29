@@ -1,0 +1,118 @@
+{
+ "date": "29.11.2026",
+ "mood": "tense",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "ticker": "BTC $60,065 ▲0.9% · ETH $1,664 ▲0.6% · GOLD $3,659 ▲0.1% · XRP $0.947 ▲0.6% · FEAR & GREED 10",
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "LIVE MARKET UPDATE",
+   "head": [
+    "BTC *$60,065*",
+    "~BACK ABOVE $60K~"
+   ],
+   "chip": "▲ +0.9% 24H",
+   "say": "Bitcoin is back above sixty thousand.",
+   "move": "in",
+   "anim": {
+    "dir": "up",
+    "label": "$60,065"
+   }
+  },
+  {
+   "img": "s2.jpg",
+   "head": [
+    "FEAR & GREED *10*",
+    "EXTREME FEAR"
+   ],
+   "say": "But fear and greed is stuck at ten.",
+   "move": "out"
+  },
+  {
+   "img": "s3.jpg",
+   "head": [
+    "7 DAYS: *▼1.8%*",
+    "NO REAL BOUNCE"
+   ],
+   "chip": "▼ -1.8% WEEK",
+   "say": "Still down two percent this week.",
+   "move": "left"
+  },
+  {
+   "img": "s4.jpg",
+   "head": [
+    "BTC ETF ASSETS",
+    "*$106B → $80B*"
+   ],
+   "note": "IN ONE MONTH · CMC DATA",
+   "say": "E T F assets shrank to eighty billion.",
+   "move": "right"
+  },
+  {
+   "img": "s5.jpg",
+   "head": [
+    "OPEN INTEREST",
+    "*▲ +8.7%*"
+   ],
+   "sub": "LEVERAGE IS BACK",
+   "say": "Open interest jumped nine percent.",
+   "move": "up"
+  },
+  {
+   "img": "s6.jpg",
+   "head": [
+    "GOLD *$3,659*",
+    "~FLAT · +0.1%~"
+   ],
+   "say": "Gold? Flat at thirty six fifty nine.",
+   "move": "down"
+  },
+  {
+   "img": "s7.jpg",
+   "head": [
+    "ETH *$1,664*",
+    "ALT INDEX ~62~"
+   ],
+   "chip": "▲ FROM 47 LAST WEEK",
+   "say": "Ether holds sixteen sixty.",
+   "move": "left",
+   "anim": {
+    "dir": "chop",
+    "label": "$1,664"
+   }
+  },
+  {
+   "img": "s8.jpg",
+   "tag": "SECURITY",
+   "head": [
+    "IPHONE WALLET",
+    "*FLAW ALERT*"
+   ],
+   "note": "BINANCE WARNING · REPORTED",
+   "say": "Binance reportedly warns of an iPhone flaw.",
+   "move": "in"
+  },
+  {
+   "img": "s9.jpg",
+   "head": [
+    "$60K:",
+    "*FLOOR OR TRAP?*"
+   ],
+   "say": "Sixty K: floor, or trap?",
+   "move": "out"
+  },
+  {
+   "img": "s10.jpg",
+   "tag": "YOUR CALL",
+   "head": [
+    "BULL OR BEAR",
+    "*BY FRIDAY?*"
+   ],
+   "sub": "🐂 OR 🐻 – COMMENT",
+   "note": "SEND THIS TO A FRIEND WHO HOLDS BTC",
+   "say": "This is not financial advice, just data.",
+   "move": "right"
+  }
+ ]
+}
