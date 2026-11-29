@@ -1,6 +1,6 @@
 # Laboratorium – tabela stanu (demo / paper / virtual)
 
-Aktualizacja: 2026-11-28 02:45 UTC
+Aktualizacja: 2026-11-29 01:45 UTC
 
 | Nazwa | Platforma | Magic / clientId | Start | Transakcje (zamkn.) | Wynik | PF | Status | Backtest (spr. PF, n) |
 |---|---|---|---|---|---|---|---|---|
@@ -15,18 +15,18 @@ Aktualizacja: 2026-11-28 02:45 UTC
 | LAB_Kons_H1_off | MT5 demo · USDJPY, EURUSD H1 | 830206 | 2026-11-19 | 1 | −23,51 $ | 0,00 | ⏸️ zawieszony 23.11 (1 transakcja w 4 dni, sygnały blokował limit 30% – bez werdyktu, slot dla M9 Bot A) | 1,78 (68) / 1,69 (72) |
 | LAB_NYFade_off | MT5 demo · XAU/EUR/GBP M15 | 830207 | 2026-11-19 | 0 | 0,00 $ | – | ⏸️ zawieszony 21.11 (0 transakcji – lot > limit 30%, slot dla M8) | 1,44 / 1,58 / 1,57 |
 | LAB_M8_HexaTurbo | MT5 demo · 16 wariantów (niżej) | 830210–830228 | 2026-11-20 | 115 (+3 otwarte) | −371,94 $ (rdzeń 830210–830223: 97 tr., −443,34 $) | 0,77 (rdzeń) | ✅ działa – H_XAU_M15 ZOSTAJE (22 tr., PF 1,22); 27.11 piątek: 3 × ASIA LONG SL po −54,50 $ | patrz M8 |
-| LAB_IB_M8_XAU | IBKR paper · XAUUSD H1/H4/D1 (Hexa, 1 oz) | clientId 51 | 2026-11-21 | 7 (H1: TP +40,02/+39,81/+31,58, SL −0,97/−50,75; H4 SL −78,09/−116,93) | −135,33 $ | 0,48 | ✅ działa | 1,35 / 1,58 / 2,34 |
+| LAB_IB_M8_XAU | IBKR paper · XAUUSD H1/H4/D1 (Hexa, 1 oz) | clientId 51 | 2026-11-21 | 7 (H1: TP +40,02/+39,81/+31,58, SL −0,97/−50,75; H4 SL −78,09/−116,93) | −135,33 $ | 0,48 | ⚠️ proces żyje, ale IB Gateway nie przyjmuje połączeń na 4002 (od 28.11, Z056) – bot ponawia co minutę | 1,35 / 1,58 / 2,34 |
 | LAB_KR_M8_D1 | Kraken na sucho · BTC/ETH/XRP D1 (500 € wirt./para) | paper | 2026-11-21 | 1 (ETH DCH SL −10,85 €; otwarte SHORT BTC DCH, ETH D15) | −10,85 € + opłaty | 0,00 | ✅ działa | 1,02 / 1,09 / 1,18 |
 | LAB_KR_M9_MemyC | Kraken na sucho · DOGE/SHIB/PEPE/BONK/WIF/FLOKI EUR H4, tylko LONG | paper | 2026-11-22 | 0 | 0,00 € | – | 🆕 działa (BTC pod EMA50 H4 → filtr blokuje) | 1,51 (35) |
 | LAB_DEX_M9_SnajperA_off | DEX Solana na papierze · nowe tokeny 15–90 min (10 $/transakcja, 500 $ wirt.) | paper | 2026-11-23 | 29 (6 otwartych zamrożonych, wycena ~65 $) | −105,14 $ (kapitał 400,22 $, −20%) | 0,15 (3/29) | ❌ WYŁĄCZONY 25.11 (≥ 20 tr., PF < 0,9); wariant A2 odrzucony na sprawdzianie | replay 3 dni: PF 0,35 (44) |
 | LAB_DEX_M9_FalaB | DEX Solana na papierze · memy ≥ 3 dni, płynność ≥ 250k, mc 5–200 mln, kupno po kapitulacji H1 (10 $/transakcja) | paper | 2026-11-24 | 3 | −6,91 $ (ANSEM −45%/−16%, VINE −8%, trailing) | 0,00 | ✅ działa (GeckoTerminal czasem 429 – bot ponawia) | 1,99 (29) |
-| LAB_ET_M8_XAU_D1 | eToro DEMO · GOLD D1 | poz. 3646949765 | 2026-11-20 | 0 (1 otwarta SHORT @ 3563,87, −67,57 $ przy 3660,2) | 0,00 $ | – | ✅ SL 3805 / TP 3334 | 2,32 (69) |
+| LAB_ET_M8_XAU_D1 | eToro DEMO · GOLD D1 | poz. 3646949765 | 2026-11-20 | 0 (1 otwarta SHORT @ 3563,87, −66,17 $ przy 3658,2) | 0,00 $ | – | ✅ SL 3805 / TP 3334 | 2,32 (69) |
 | LAB_Dyw_XAU | MT5 demo · XAUUSD H1 (dywergencja złoto–srebro) | 830230 | 2026-11-26 | 1 (+1 otwarta LONG) | +59,33 $ (TP) | – (1/0) | ✅ działa – pierwsza transakcja = TP | 1,15 (106), siatka 132/144 |
 | LAB_KR_PAXG_LongBezSL | Kraken na sucho · PAXG/EUR H1, tylko LONG, bez SL (pomysł szefa 26.11) | paper | 2026-11-26 | 0 | 0,00 € | – | ✅ działa (dodany w innej sesji na polecenie szefa) | bt H1: 233 tr., 90% traf. |
 | LAB_IB_DCH_INDIA | IBKR paper · INDA DCH H1 (szef 26.11, Indie) | clientId 52 | 2026-11-27 | 0 | 0,00 $ | – | ✅ działa (dodany w innej sesji na polecenie szefa) | 611 tr., PF 1,84 |
 
 Wyłączone na stałe: LAB_DEX_M9_SnajperA (25.11 – 29 tr., PF 0,15). Zawieszone (bez lekcji, brak danych): Kontra_FX, NYFade, IB_RSI2_AUD (22.11), Kons_H1 (23.11), Luka_FX (24.11).
-Razem MT5 lab: 138 zamkniętych, +630,01 $ (było +759,50 $); konto demo botów (28.11 01:26 UTC, trade_mode DEMO): saldo 6505,36 $, kapitał 6393,55 $; Hexa 830083 bez pozycji, Turbo 830099 1 pozycja (−16,47 $) – nietknięte. Aktywne procesy: 12 + zbieracz memów (pliki stanu wszystkich odświeżone 28.11 01:27 UTC). W kolejce na slot: NR7 (noc 10), GBPUSD seria H1 (noc 9), OKRĄGŁE kontynuacja XAU (noc 11).
+Razem MT5 lab: 138 zamkniętych, +630,01 $ (było +759,50 $); konto demo botów (28.11 01:26 UTC, trade_mode DEMO): saldo 6505,36 $, kapitał 6393,55 $; Hexa 830083 bez pozycji, Turbo 830099 1 pozycja (−16,47 $) – nietknięte. Aktywne procesy: 12 + zbieracz memów (pliki stanu wszystkich odświeżone 28.11 01:27 UTC). Stan 29.11 (niedziela, rynki zamknięte): bez nowych zamknięć od 28.11. W kolejce na slot (12/12 aktywnych), wg kolejności: **DOLAR_za XAU** (noc 12), NR7 (noc 10), **JUDAS EURUSD** (noc 12), OKRĄGŁE kontynuacja XAU (noc 11), GBPUSD seria H1 (noc 9).
 
 ## M8 – Hexa i Turbo na M15/M30/H1/H4/D1, wszystkie platformy (backtest 20.11.2026)
 
@@ -233,3 +233,16 @@ Skrypt `C:\Hexa\lab\narzedzia\backtest_noc10.py`, wyniki `logi\backtest_runda10.
 | ORB_NY – wybicie świecy 13:00 UTC, SL druga strona, TP 1–3R | XAU / XAG / EUR / GBP / JPY / AUD | 4 / 6 / 3 / 3 / 0 / 0 z 12 | XAU 0,93 (1179) → 1,07 (517); nauka < 1 wszędzie poza JPY (1,13 → 0,89) | ❌ |
 | OKRĄGŁE kontra – odbicie od pierwszego dotknięcia poziomu (XAU 50 $, XAG 1 $, JPY 1, FX 0,01) | j.w. | 2 / 0 / 0 / 0 / 1 / 0 z 12 | – | ❌ |
 | **OKRĄGŁE kontynuacja** – przebicie poziomu w kierunku ruchu, SL 0,5 / TP 1,5 ATR | j.w. | **9** / 0 / 8 / 5 / 2 / 5 z 12 | **XAU 1,07 (621) → 1,10 (821)**, traf. 27%; EUR 0,91 → 1,15 | ⏳ kandydat XAU (słaba przewaga) – w kolejce na slot |
+
+## Backtest noc 12 (29.11.2026, `narzedzia\backtest_noc12.py`, MT5 H1, koszt = spread, nauka 70% / spr 30%, wyjście tylko SL/TP)
+
+| Pomysł | Instrument | Warianty spr PF ≥ 1 (n ≥ 15) | Najlepszy stabilny wariant | Nauka PF (n) | Spr PF (n) · ΣR | Werdykt |
+|---|---|---|---|---|---|---|
+| JUDAS – fałszywe wybicie zakresu Azji w Londynie, wejście przeciw | XAUUSD | 0/15 | – | 0,65–0,83 | 0,52–0,97 | ❌ (wybicie Azji na złocie jest prawdziwe – dlatego ASIA w Hexie działa) |
+| JUDAS | XAGUSD | 3/15 | rr 2, 1 św. | 0,81 (212) | 1,03 (81) | ❌ |
+| JUDAS | **EURUSD** | **15/15** | TP = druga strona zakresu, 2 św. | 1,07 (362) | **1,32 (137) · +19,5R** | ✅ kandydat (kolejka) |
+| JUDAS | GBPUSD | 6/15 | rr 3, 1 św. | 1,07 (232) | 1,37 (87) · +22,5R | ⚠️ niestabilny |
+| JUDAS | USDJPY / AUDUSD | 0/15 / 0/15 | – | ~0,95 | ~0,97 | ❌ |
+| DOLAR_za – metal mocno wbrew EURUSD (|ret| > k × śr. zakres 20 dni), następny dzień w kierunku metalu | **XAUUSD** | **24/27** | k 1,0, SL 2 ATR H1, TP 4 ATR | **1,30 (124)** | **1,60 (56) · +18,8R** | ✅ kandydat nr 1 (kolejka) |
+| DOLAR_za | XAGUSD | 9/27 | k 1,5, SL 2, TP 4 | 1,17 (57) | 1,35 (33) | ⚠️ za mało stabilny |
+| DOLAR_kontra (przeciw metalowi) | XAU / XAG | 0/27 / 3/27 | – | < 1 | < 1 | ❌ |

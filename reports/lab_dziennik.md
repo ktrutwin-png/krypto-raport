@@ -300,3 +300,28 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 - Wybicie godziny otwarcia NY na H1 nie działa poza samym złotem w trendzie – to samo, co ASIA, tylko później i drożej.
 
 **Najlepszy:** LAB_Donchian_XAG +729,68 $ (5 tr., PF 2,93, LONG otwarty +17,10 $). Aktywne procesy: 12 + zbieracz memów, wszystkie żyją.
+
+---
+
+## 2026-11-29 (noc 12, niedziela) – rynki zamknięte; IB Gateway głuchy; DOLAR i JUDAS EURUSD do kolejki
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa 830083 bez pozycji, Turbo 830099 1 pozycja −16,47 $ – nietknięte):** saldo 6505,36 $, kapitał 6393,55 $ – bez zmian od 28.11 (weekend). Lab MT5: **138 zamkniętych, +630,01 $**; otwarte: HT_XAU_D1 SHORT −86,14 $, Donchian_XAG LONG +17,10 $, Dyw_XAU LONG +9,86 $, M15 Hexa/Turbo LONG po −17,6 $.
+- **M8 MT5: 115 zamkniętych, −371,94 $** (rdzeń 97 tr., −443,34 $, PF 0,77) – bez zmian. H_XAU_M15 22 tr. PF 1,22 (zostaje), T_XAU_M15 19 tr. PF 1,33 (werdykt przy następnej transakcji), M30 po 11 tr. PF 0,97.
+- **MT5 – błędy w nocy 28.11 02:16–02:24 UTC:** M8 i Londyn_XAU logowały „IPC initialize failed” (terminal nie odpowiadał), procesy żyją, przegląd o 01:26 UTC połączył się z terminalem bez problemu. Sprawdzić w poniedziałek po otwarciu, czy oba boty handlują.
+- **IBKR paper:** port 4002 zamknięty (java Gateway działa od 28.11 01:38 UTC, ale nie przyjmuje połączeń) – LAB_IB_M8_XAU i LAB_IB_DCH_INDIA ponawiają co minutę. Gatewaya nie ruszam (zakaz) – Inspektor ma to jako Z056 „restart przed poniedziałkiem”. Wynik IB bez zmian: 7 tr., −135,33 $.
+- **Kraken na sucho:** bez zmian (KR_M8_D1 SHORT BTC DCH / ETH D15; RSI2_H4 SHORT BTC/XRP; PAXG bez pozycji).
+- **eToro DEMO** (`"account":"demo"` w odpowiedzi): GOLD SHORT −66,17 $ (3658,2; SL 3805 / TP 3334). Brak otwarć/zamknięć → arkusz bez zmian.
+- **M9:** zbieracz 111,7k tokenów, 0 błędów, cykle 3 min; FalaB 3 tr. −6,91 $, 0 sygnałów (GeckoTerminal 429 – ponawia); C – BTC 59,4k pod EMA50 H4 60,9k, filtr blokuje.
+
+**Wyłączone (lekcja): nic** – jedyny wariant z ≥ 20 tr. (H_XAU_M15) ma PF 1,22; żaden bot nie stracił 30% kapitału.
+
+**Nowe pomysły (198 przebiegów, `narzedzia\backtest_noc12.py`):**
+- **JUDAS** (fałszywe wybicie zakresu Azji w Londynie, wejście przeciw) – złoto 0/15 ❌ (nauka 0,65–0,83: wybicie Azji na złocie jest prawdziwe, co potwierdza ASIA w Hexie), JPY/AUD 0/15 ❌, **EURUSD 15/15** – TP na drugiej stronie zakresu: nauka 1,07 (n362) → spr 1,32 (n137, +19,5R) ✅ kandydat.
+- **DOLAR_za** (złoto idzie mocno wbrew EURUSD → następny dzień za złotem) – **24/27 wariantów spr ≥ 1**; k 1,0 / SL 2 ATR / TP 4 ATR: nauka 1,30 (n124) → spr 1,60 (n56, +18,8R) ✅ kandydat nr 1. Srebro 9/27 ⚠️. DOLAR_kontra 0/27 ❌.
+- Nie uruchomione – **12/12 aktywnych**. Kolejka: DOLAR_za XAU → NR7 → JUDAS EURUSD → OKRĄGŁE XAU → GBPUSD seria.
+
+**Lekcje:**
+- Ten sam pomysł działa w przeciwnych stronach na różnych rynkach: złoto szanuje wybicie Azji, EURUSD je odrzuca (Londyn „wymiata” Azję). Nie przenosić reguł z XAU na FX bez osobnego testu.
+- Siła złota wbrew dolarowi to sygnał kontynuacji, nie przesady – kontra na tym samym zdarzeniu przegrywa w 27/27 wariantach.
+
+**Najlepszy:** LAB_Donchian_XAG +729,68 $ (5 tr., PF 2,93, LONG otwarty +17,10 $). Aktywne procesy: 12 + zbieracz memów, wszystkie żyją (IB – bez połączenia z Gatewayem).
