@@ -446,3 +446,4 @@ UPDATE: 2026-11-29 03:31 (Social Media) roj_status.json – rój = rzeczywistoś
 2026-11-29 04:52 | Mechanik | DO RAPORTU: poprawka dla Księgowy + Straż roju: Stop-Process 9696,8836 (sieroty), przyczyna/test: 2× revolut_powiad (9696 rodzic martwy, 9328 z .bat) i 2× roj_straz (8836 rodzic martwy, 6876 z .bat) – 29.11 04:44
 2026-11-29 04:52 | Mechanik | DO RAPORTU: poprawka dla zadania kontroli kopii trig_01JPeU4A: dodać konektory Remote_Desktop_Commander + GitHub przed 1.12 11:17, przyczyna/test: mcp_connections puste (Inspektor 28.11)
 2026-11-29 05:49 | Kalendarz | dziś brak ważnych danych | ok
+2026-11-29 08:48 | Reżyser | Weekly Market Brief: WEEK IN MARKETS: NASDAQ +6.7% · GOLD +3.8% (55 scen, 5:25, Ensō ✔) | IG ok | ok
