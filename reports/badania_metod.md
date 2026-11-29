@@ -63,3 +63,19 @@ Uwaga uczciwości: podział VP na „retest” i „fake” zrobiony po obejrzen
 8. Oczekiwania z testu: ~55 transakcji/rok, trafność ~64%, PF ~1,5, max DD ~10% przy 1% ryzyka.
 
 Następne kandydaty (kolejka): Kronos na XAGUSD/BTC/D1 (z kolejki szefa), Donchian/Keltner z filtrem trendu D1, sezonowość godzin/dni na XAU, VP_RETEST z filtrem trendu D1 (czy poprawi shorty).
+
+## 2026-11-29 · Zasada szefa AMD na złocie (XAUUSD M5)
+Zasada: Azja 00–08 UTC (POC Azji), Londyn 08–13 UTC (POC Londynu, szczyt/dołek manipulacji). Od 13:00 UTC świeca M15 z niższym szczytem pod szczytem manipulacji i zamknięciem pod POC Londynu → short (lustrzanie long). SL za ekstremum manipulacji ±0,3 $, TP = POC Azji (tylko gdy po właściwej stronie), koszt 0,35 $, wyjście najpóźniej 21:00 UTC. POC Londynu liczony tylko do 13:00 (bez zaglądania w przyszłość).
+Dane: MT5 M5 2025-06-30 – 2026-11-27 (~17 miesięcy; broker trzyma 99 000 świec, plik pkl nie dodał starszej historii – 3 lata do uzupełnienia z innego źródła).
+
+| | transakcje | trafność | doszło do POC Azji | średni R | suma R | PF | max DD (R) |
+|---|---|---|---|---|---|---|---|
+| całość | 231 | 66,2% | 150 | +0,02 | +3,8 | 1,00 | −20,3 |
+| 1. połowa | 115 | 72,2% | 83 | +0,17 | +19,2 | 1,53 | −5,5 |
+| 2. połowa | 116 | 60,3% | 67 | −0,13 | −15,4 | 0,69 | −18,4 |
+| short | 124 | 66,9% | 83 | +0,07 | +8,3 | 1,40 | −8,1 |
+| long | 107 | 65,4% | 67 | −0,04 | −4,5 | 0,70 | −14,2 |
+| piątki NFP | 6 | 100% | 6 | +0,52 | +3,1 | – | 0 |
+
+Werdykt: wzór występuje często (231 z 367 dni), trafność 66% (szef obstawiał 73% – w pierwszej połowie 72%), ale cel (POC Azji) jest zwykle bliżej niż stop, więc wygrane są małe, a przegrane duże → na całości wynik ≈ zero. Druga połowa traci. Short lepszy od longa. Próba NFP (6) za mała na wnioski. Nie wdrażamy w bocie; kierunek nauki: stosunek zysku do ryzyka (bliższy SL, np. za knotem świecy odrzucenia, albo dalszy TP).
+Skrypt: C:\Hexa\quant\badania\amd_szefa.py, transakcje: amd_szefa_transakcje.csv.
