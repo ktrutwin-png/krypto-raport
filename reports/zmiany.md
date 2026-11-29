@@ -96,3 +96,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-11-28 04:55 | README Reela: polskie znaki + 1 blok 10:00
 - 2026-11-28 21:01 | Hexa #2 na Instagramie
 - 2026-11-29 00:35 | Inspektor: nowa REGUŁA Z POPRAWEK – po ręcznym restarcie sprawdzać 1 egzemplarz procesu (Z036/Z058)
+- 2026-11-29 19:30 | Inspektor: nowa REGUŁA Z POPRAWEK – IB Gateway sprawdzać nowym połączeniem, nie samym portem (Z032/Z056)
