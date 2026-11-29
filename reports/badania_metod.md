@@ -79,3 +79,10 @@ Dane: MT5 M5 2025-06-30 – 2026-11-27 (~17 miesięcy; broker trzyma 99 000 świ
 
 Werdykt: wzór występuje często (231 z 367 dni), trafność 66% (szef obstawiał 73% – w pierwszej połowie 72%), ale cel (POC Azji) jest zwykle bliżej niż stop, więc wygrane są małe, a przegrane duże → na całości wynik ≈ zero. Druga połowa traci. Short lepszy od longa. Próba NFP (6) za mała na wnioski. Nie wdrażamy w bocie; kierunek nauki: stosunek zysku do ryzyka (bliższy SL, np. za knotem świecy odrzucenia, albo dalszy TP).
 Skrypt: C:\Hexa\quant\badania\amd_szefa.py, transakcje: amd_szefa_transakcje.csv.
+
+### 2026-11-29 02:32 · Warianty SL/TP (36 kombinacji), uczenie → test
+SL: ekstremum manipulacji / knot świecy wejścia / stały 2, 3, 5, 8 $; TP: POC Azji albo 0,5 / 0,75 / 1 / 1,5 / 2 × ryzyko. Wybór najlepszych na uczeniu (26.06.2025–13.03.2026), sprawdzenie na teście (16.03–27.11.2026), którego wybór nie widział.
+- Najlepszy na uczeniu: SL manipulacja + TP POC Azji: 58 tr., trafność 67%, PF 1,76 → na teście 51 tr., trafność 49%, PF 0,49.
+- Żaden z 8 najlepszych wariantów nie utrzymał zysku na teście (PF na teście 0,49–0,92).
+- Ciasne stopy (2–3 $) najgorsze: szum złota wybija je zanim ruch dojdzie do celu.
+Werdykt: przewaga z 1. połowy to najpewniej warunki rynku (inny reżim), nie trwała cecha wzoru. Dalej: więcej historii (3+ lata) i filtr reżimu (trend dzienny, zmienność), dopiero potem ponowny test.
