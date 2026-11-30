@@ -1,33 +1,136 @@
 {
  "date": "30.11.2026",
- "mood": "tense",
+ "mood": "calm",
  "handle": "@erl.grey83",
  "style": "news",
  "dis": "Not financial advice - real market data",
  "ticker": "BTC $58,900 ▼2.0% · ETH $1,634 ▼1.8% · GOLD $3,630 ▼0.7% · XRP $0.93 ▼2.0% · FEAR & GREED 9",
- "end": {"a": "Day 5.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"},
+ "end": {
+  "a": "Day 5.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
  "scenes": [
-  {"img": "b_dawn.jpg", "tag": "THE TRADER'S DIARY", "head": ["DAY 5.", "*LAST DAY*", "OF NOVEMBER"], "chip": "▼ BTC $58.9K",
-   "say": "Day five. The last day of November. On Saturday I said I'd let sixty thousand decide. Today bitcoin slipped below fifty nine.", "move": "in"},
-  {"img": "f1.jpg", "tag": "MONDAY NIGHT", "head": ["HEXA,", "*WHERE ARE WE?*"],
-   "say": "Hexa, where are we tonight?", "move": "left"},
-  {"img": "f2.jpg", "tag": "HEXA", "head": ["BTC ~$58,900", "*-2% TODAY*"], "note": "ETH $1,634 ▼1.8% · XRP $0.93 ▼2.0%",
-   "say": "Bitcoin near fifty eight thousand nine hundred. Down two percent today, about five percent on the week.", "move": "out", "kto": "hexa"},
-  {"img": "f6.jpg", "tag": "HEXA", "head": ["MSCI EXIT", "*TAKES EFFECT TODAY*"], "note": "STRATEGY (MSTR) · REPORTED",
-   "say": "And today Strategy reportedly leaves the M S C I indexes. Index funds may have to sell its shares.", "move": "up", "kto": "hexa"},
-  {"img": "f7.jpg", "tag": "ME", "head": ["A KNOWN DATE.", "*NOT A SURPRISE.*"],
-   "say": "That date was known for weeks. Forced selling is noise, not a signal.", "move": "in"},
-  {"img": "b_notebook.jpg", "tag": "LESSON OF THE DAY", "head": ["WAIT FOR", "*THE MONTHLY CLOSE*"],
-   "say": "So my rule tonight: I don't trade the event. I wait for the monthly candle to close, then I read it.", "move": "right"},
-  {"img": "f4.jpg", "tag": "ME", "head": ["HEXA,", "*AND GOLD?*"],
-   "say": "Hexa, and gold?", "move": "left"},
-  {"img": "f8.jpg", "tag": "HEXA", "head": ["GOLD ~$3,630", "*-0.7% TODAY*"], "chip": "▲ ~6% ABOVE THE $3,426 LOW",
-   "say": "Gold around three thousand six hundred thirty, down about zero point seven percent. Still about six percent above last week's low.", "move": "in", "kto": "hexa"},
-  {"img": "f3.jpg", "tag": "HEXA", "head": ["FEAR & GREED", "*9 · EXTREME FEAR*"], "note": "BTC ETF ASSETS ~$80B · ~$103B A MONTH AGO",
-   "say": "Fear and Greed is at nine. Bitcoin E T F assets near eighty billion, from about one hundred three billion a month ago.", "move": "out", "kto": "hexa"},
-  {"img": "f9.jpg", "tag": "ME", "head": ["FEAR IS DATA.", "*NOT A PLAN.*"],
-   "say": "Fear is data, not a plan. I write my levels before the open, not in the middle of the noise.", "move": "up"},
-  {"img": "f5.jpg", "tag": "DECEMBER STARTS", "head": ["$60K OR $55K", "*FIRST?*"], "note": "🐂 $60K FIRST · 🐻 $55K FIRST",
-   "say": "Tomorrow a new month begins. I'm watching sixty thousand above, and the yearly low near fifty five below. Which comes first, bull or bear? This is not financial advice, just data.", "move": "in"}
+  {
+   "img": "b_dawn.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 5.",
+    "*LAST DAY*",
+    "OF NOVEMBER"
+   ],
+   "chip": "▼ BTC $58.9K",
+   "say": "Day five, last day of November. On Saturday I asked about sixty thousand. Today bitcoin slipped below fifty nine.",
+   "move": "in"
+  },
+  {
+   "img": "f1.jpg",
+   "tag": "MONDAY NIGHT",
+   "head": [
+    "HEXA,",
+    "*WHERE ARE WE?*"
+   ],
+   "say": "Hexa, where are we?",
+   "move": "left"
+  },
+  {
+   "img": "f2.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$58,900",
+    "*-2% TODAY*"
+   ],
+   "note": "ETH $1,634 ▼1.8% · XRP $0.93 ▼2.0%",
+   "say": "Bitcoin near fifty eight nine hundred. Down two percent today.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "f6.jpg",
+   "tag": "HEXA",
+   "head": [
+    "MSCI EXIT",
+    "*TAKES EFFECT TODAY*"
+   ],
+   "note": "STRATEGY (MSTR) · REPORTED",
+   "say": "And Strategy reportedly leaves the M S C I indexes today.",
+   "move": "up",
+   "kto": "hexa"
+  },
+  {
+   "img": "f7.jpg",
+   "tag": "ME",
+   "head": [
+    "A KNOWN DATE.",
+    "*NOT A SURPRISE.*"
+   ],
+   "say": "A known date. Forced selling is noise, not a signal.",
+   "move": "in"
+  },
+  {
+   "img": "b_notebook.jpg",
+   "tag": "LESSON OF THE DAY",
+   "head": [
+    "WAIT FOR",
+    "*THE MONTHLY CLOSE*"
+   ],
+   "say": "My rule: I don't trade the event. I wait for the monthly close.",
+   "move": "right"
+  },
+  {
+   "img": "f4.jpg",
+   "tag": "ME",
+   "head": [
+    "HEXA,",
+    "*AND GOLD?*"
+   ],
+   "say": "Hexa, and gold?",
+   "move": "left"
+  },
+  {
+   "img": "f8.jpg",
+   "tag": "HEXA",
+   "head": [
+    "GOLD ~$3,630",
+    "*-0.7% TODAY*"
+   ],
+   "chip": "▲ ~6% ABOVE THE $3,426 LOW",
+   "say": "Around three thousand six thirty. Down under one percent.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "f3.jpg",
+   "tag": "HEXA",
+   "head": [
+    "FEAR & GREED",
+    "*9 · EXTREME FEAR*"
+   ],
+   "note": "BTC ETF ASSETS ~$80B · ~$103B A MONTH AGO",
+   "say": "Fear and Greed: nine. Extreme fear.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "f9.jpg",
+   "tag": "ME",
+   "head": [
+    "FEAR IS DATA.",
+    "*NOT A PLAN.*"
+   ],
+   "say": "Fear is data, not a plan. My levels are written before the open.",
+   "move": "up"
+  },
+  {
+   "img": "f5.jpg",
+   "tag": "DECEMBER STARTS",
+   "head": [
+    "$60K OR $55K",
+    "*FIRST?*"
+   ],
+   "note": "🐂 $60K FIRST · 🐻 $55K FIRST",
+   "say": "Sixty thousand above, fifty five below. Which comes first? This is not financial advice, just data.",
+   "move": "in"
+  }
  ]
 }
