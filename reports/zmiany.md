@@ -98,3 +98,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-11-29 00:35 | Inspektor: nowa REGUŁA Z POPRAWEK – po ręcznym restarcie sprawdzać 1 egzemplarz procesu (Z036/Z058)
 - 2026-11-29 19:30 | Inspektor: nowa REGUŁA Z POPRAWEK – IB Gateway sprawdzać nowym połączeniem, nie samym portem (Z032/Z056)
 - 2026-11-30 00:15 | Raport 18: prompt zadania = Trader's Diary (szef + głos Hexy), codziennie
+- 2026-11-30 03:58 | rój: Raport 12 wstrzymany, Lab MT5 + Dolar_XAU
