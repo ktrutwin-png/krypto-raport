@@ -471,3 +471,5 @@ UPDATE: 2026-11-30 03:58 roj – roj_status.json zgodny z rzeczywistością: 33 
 2026-11-30 05:50 | Kalendarz | dziś: 02:05 JPY BOJ Gov Ueda Speaks (już minęło); najbliżej: pt 4.12 14:30 USD NFP, stopa bezrobocia, zarobki | ok
 2026-11-30 06:54 | Zwiadowca | okazje: 4 (1/2/1: GBP/USD dz. short, EUR/USD i XAU tydz. short, XAG mies. short), rozliczone: 6 (1 cel +1.20R, 5× brak), trafność 30 dni: 26% (n=47, z wejściem 44% n=27, śr. +0.21R), najlepsze okno: 14:00–17:00 (z wejściem 55%, +0.66R, n=20); godziny_rynkow.md przeliczone na Yahoo 1h z czasem unix (L9) | ok
 2026-11-30 09:57 | Reżyser (Reel) | BTC −23% – WORST MONTH SINCE 2022? (CLAIM CHECK, 10 scen, 32.9 s, Ensō ✔) | IG ok (media 18112868390194353) | ok
+2026-11-30 12:30 | Handlowiec | status wg L7: pakiet Next Restaurant niewysłany (4. dzień), 0 wysłanych od 9.11; lista 60 bez zmian | ok
+2026-11-30 12:30 | Handlowiec | DO RAPORTU: biznes/szkice/GOTOWE_next_restaurant.md czeka na szefa 4. dzień (KvK → uzupełnij [Naam]/[KvK]/[link] → wyślij formularzem Next Restaurant)
