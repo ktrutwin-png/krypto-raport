@@ -473,3 +473,4 @@ UPDATE: 2026-11-30 03:58 roj – roj_status.json zgodny z rzeczywistością: 33 
 2026-11-30 09:57 | Reżyser (Reel) | BTC −23% – WORST MONTH SINCE 2022? (CLAIM CHECK, 10 scen, 32.9 s, Ensō ✔) | IG ok (media 18112868390194353) | ok
 2026-11-30 12:30 | Handlowiec | status wg L7: pakiet Next Restaurant niewysłany (4. dzień), 0 wysłanych od 9.11; lista 60 bez zmian | ok
 2026-11-30 12:30 | Handlowiec | DO RAPORTU: biznes/szkice/GOTOWE_next_restaurant.md czeka na szefa 4. dzień (KvK → uzupełnij [Naam]/[KvK]/[link] → wyślij formularzem Next Restaurant)
+2026-11-30 18:43 | Reżyser (Raport 18) | DAY 5: November ends below $59K – and I wait for the close (11 scen, 4× Hexa, 63 s, Ryan+Sonia, Ensō ✔, render na serwerze; IG media 17962738032263610) | posted | ok
