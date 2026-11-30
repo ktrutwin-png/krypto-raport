@@ -325,3 +325,29 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 - Siła złota wbrew dolarowi to sygnał kontynuacji, nie przesady – kontra na tym samym zdarzeniu przegrywa w 27/27 wariantach.
 
 **Najlepszy:** LAB_Donchian_XAG +729,68 $ (5 tr., PF 2,93, LONG otwarty +17,10 $). Aktywne procesy: 12 + zbieracz memów, wszystkie żyją (IB – bez połączenia z Gatewayem).
+
+---
+
+## 2026-11-30 (noc 13, poniedziałek) – T_XAU_M15 zostaje; DOLAR_za na demo; „dzień za dniem” na złocie
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa 830083 bez pozycji, Turbo 830099 1 pozycja +16,86 $ – nietknięte):** saldo 6557,36 $, kapitał 6472,13 $. Lab MT5: **145 zamkniętych, +682,01 $** (było +630,01 $). Noc 29/30.11: Donchian_XAG TP **+75,98 $**, oba M15 złota SL −23,20 $, Dyw_XAU zamknięty czasem +5,50 $.
+- **M8 MT5: 119 zamkniętych, −418,34 $** (rdzeń 99 tr., −489,74 $, PF 0,75). **Drugi werdykt: T_XAU_M15 – 20 tr., +51,23 $, PF 1,20 → ZOSTAJE.** H_XAU_M15 23 tr., PF 1,12 – zostaje. M30 po 11 tr. PF 0,97 (krok 4 czeka na Turbo M30). Otwarte: HT_XAU_D1 SHORT −117 $, M15 H/T LONG po +15,8 $, XAG M30 LONG −15,8 $.
+- **L14 (reguła „zawieś wariant przy PF < 0,8 po ≥ 20 tr.”)** na żywej historii od 18.11: nie zadziałałaby ani razu – także przy progach 10/8/5 tr. Cała strata M8 siedzi w H4 (2–3 transakcje, jedno zdarzenie 23.11: −280 / −191 / −81 $). Wniosek: reguła PF nie chroni przed rzadkim, dużym SL-em; sensowniejszy byłby limit $ na wariant (np. −150 $ → zawieszenie; od 18.11 oszczędziłby 88,95 $ na HT_XAU_H4) – decyzja Mózg/szef.
+- **IBKR paper:** port 4002 nadal zamknięty (od 28.11, Z056) – Gatewaya nie ruszam. IB_M8_XAU ponawia, 7 tr., −135,33 $. **LAB_IB_DCH_INDIA zawieszony** (0 transakcji, nie mógł handlować) – wraca, gdy Gateway ożyje.
+- **Kraken na sucho:** bez zmian (KR_M8_D1 SHORT BTC DCH / ETH D15; RSI2_H4 SHORT BTC/XRP, kapitał 541 €; PAXG bez pozycji).
+- **eToro DEMO** (`"account":"demo"` w odpowiedzi): GOLD SHORT −84,67 $ (3684,57; SL 3805 / TP 3334). Brak otwarć/zamknięć → arkusz bez zmian.
+- **M9:** zbieracz 127,9k tokenów, cykle ~3 min (RugCheck sporadycznie nie odpowiada); FalaB 3 tr. −6,91 $, 0 sygnałów (GeckoTerminal 429); C – BTC 60,0k pod EMA50 H4 60,6k, filtr blokuje.
+
+**Wyłączone (lekcja): nic** – warianty z ≥ 20 tr. (H/T_XAU_M15) mają PF 1,12/1,20; żaden bot nie stracił 30% kapitału.
+
+**Nowe na demo:** 🆕 **LAB_Dolar_XAU** (MT5, magic 830231) – kandydat nr 1 z nocy 12: dzień, w którym złoto idzie mocno wbrew EURUSD → następny dzień za złotem, SL 2 / TP 4 ATR H1 (nauka 1,30 n124 → spr 1,60 n56). Wejście po pierwszej świecy H1 nowego dnia, ryzyko 0,5%.
+
+**Nowe pomysły (600 przebiegów, `narzedzia\backtest_noc13.py`):**
+- **IMPULS 8:30** (świeca z danymi USA ≥ k ATR → następna godzina za/kontra) – złoto 0/18 i 1/18 ❌, srebro/EUR/GBP/JPY ≤ 3/18 ❌; jedynie **AUDUSD kontra 8/18** (k 3, SL 2 / TP 3 ATR: nauka 1,37 n110 → spr 1,50 n37) ⚠️ cienkie.
+- **DZIEŃ_za/kontra wg dnia tygodnia** (silny dzień → następny dzień): **złoto po silnym poniedziałku lub wtorku = kontynuacja** (pon. 5/8, wt. 4/8; wt. k 1,5 SL 2 / TP 2 ATR: nauka 1,34 n54 → spr 3,38 n22), kontra na złocie 0/8 ❌; **USDJPY: silny czwartek → piątek kontra 8/8** (spr 2,15 n26). Próbki małe (20–45 tr. w sprawdzianie) → kolejka, nie demo.
+
+**Lekcje:**
+- Złoto nie odwraca silnych dni – kontynuuje (DOLAR_za, DZIEŃ_za, ASIA w Hexie). Gra „przeciw tłumowi” na złocie przegrywa niemal zawsze; kontra działa tylko na FX (JPY, AUD, EUR po Londynie).
+- Reakcja na dane 8:30 to szum: w pierwszej godzinie po publikacji ani kontynuacja, ani odwrót nie mają przewagi po kosztach.
+
+**Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne procesy: 12 + zbieracz memów, wszystkie żyją (IB – bez połączenia z Gatewayem).
