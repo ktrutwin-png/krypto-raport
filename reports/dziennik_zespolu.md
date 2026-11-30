@@ -468,3 +468,4 @@ UPDATE: 2026-11-30 03:58 roj – roj_status.json zgodny z rzeczywistością: 33 
 2026-11-30 03:50 | Inspektor | DO RAPORTU: Z048 – 5.12 dwa przypomnienia (prognoza BTC 58 300 €, Contabo VPS 8 przed 8.12) przypięte do laptopa, który jest offline – nie dojdą; szef odpina je w ustawieniach zadań albo Mózg tworzy je na nowo bez laptopa
 2026-11-30 03:55 | Inspektor | INSPEKCJA UPDATE: ręczne wywołanie dla d1acd11 + fc589c1 (roj_status.json) – już sprawdzone we wpisie 03:50 (JSON 51 poz., Raport 12 „Paused”, LAB_Dolar_XAU, /brain/ 390 px bez przewijania, 0 błędów JS); od tamtej pory brak nowych commitów | nowe: 0 | ok
 2026-11-30 04:44 | Mechanik | naprawione: 0, do wdróż: 0 | poniedziałek – brak zgłoszeń do naprawy dziś (Z044 kontrola zaplanowana na przegląd śr. 2.12; Z056 czeka na wdróż Mózgu) | ok
+2026-11-30 05:50 | Kalendarz | dziś: 02:05 JPY BOJ Gov Ueda Speaks (już minęło); najbliżej: pt 4.12 14:30 USD NFP, stopa bezrobocia, zarobki | ok
