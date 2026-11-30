@@ -1,0 +1,112 @@
+{
+ "date": "30.11.2026",
+ "style": "news",
+ "mood": "tense",
+ "handle": "@erl.grey83",
+ "ticker": "BTC $59,521 ▲1.4% · ETH $1,658 ▲1.9% · SOL $71.5 ▲2.2% · XRP $0.94 ▲2.0% · GOLD $3,653 ▼0.1% · BTC 30D −22.9%",
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "CLAIM CHECK",
+   "head": [
+    "BTC *−23%*",
+    "WORST MONTH SINCE 2022?"
+   ],
+   "say": "Bitcoin's worst month since twenty twenty two?",
+   "move": "in"
+  },
+  {
+   "img": "s2.jpg",
+   "head": [
+    "THE CLAIM:",
+    "*NOVEMBER = DISASTER*"
+   ],
+   "say": "That's the claim all over your feed.",
+   "move": "left"
+  },
+  {
+   "img": "s3.jpg",
+   "head": [
+    "30 DAYS:",
+    "*−22.9%*"
+   ],
+   "anim": {
+    "dir": "down",
+    "label": "−22.9%"
+   },
+   "say": "The data: minus twenty three percent in thirty days,",
+   "move": "out"
+  },
+  {
+   "img": "s4.jpg",
+   "head": [
+    "$77K",
+    "→ *$59.5K*"
+   ],
+   "chip": "▼ −$17,700",
+   "say": "from seventy seven K to under sixty.",
+   "move": "up"
+  },
+  {
+   "img": "s5.jpg",
+   "head": [
+    "LAST TIME",
+    "*THIS BAD: JUNE 2022*"
+   ],
+   "say": "Last time this bad: June twenty twenty two.",
+   "move": "right"
+  },
+  {
+   "img": "s6.jpg",
+   "head": [
+    "VERDICT:",
+    "~TRUE~"
+   ],
+   "say": "So the claim checks out. True.",
+   "move": "down"
+  },
+  {
+   "img": "s7.jpg",
+   "head": [
+    "BUT TODAY",
+    "BTC ~+1.4%~"
+   ],
+   "anim": {
+    "dir": "up",
+    "label": "$59,521"
+   },
+   "say": "But today Bitcoin bounced one point four percent,",
+   "move": "in"
+  },
+  {
+   "img": "s8.jpg",
+   "head": [
+    "STILL *−33%*",
+    "SINCE JANUARY"
+   ],
+   "chip": "▼ YTD",
+   "say": "and it's still down a third this year.",
+   "move": "left"
+  },
+  {
+   "img": "s9.jpg",
+   "head": [
+    "BOTTOM IN",
+    "OR *MORE PAIN*?"
+   ],
+   "note": "🐂 BOTTOM IN  ·  🐻 MORE PAIN",
+   "say": "Bottom in, or more pain?",
+   "move": "out"
+  },
+  {
+   "img": "s10.jpg",
+   "head": [
+    "WORST MONTH",
+    "*SINCE 2022*"
+   ],
+   "note": "SEND THIS TO A FRIEND WHO HOLDS BTC",
+   "say": "Worst since twenty twenty two. This is not financial advice, just data.",
+   "move": "right"
+  }
+ ]
+}
