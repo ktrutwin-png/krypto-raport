@@ -1,4 +1,4 @@
-> **SZEF NIE MA KOLCZYKOW (szef 1.12.2026 19:17):** kazdy prompt sceny z szefem MUSI zawierac "no earrings, no jewelry, no ear piercings". Przed uzyciem obejrzyj uszy na obrazie - kolczyk/czarny pasek przy uchu = wygeneruj od nowa albo nie uzywaj sceny.
+> **SZEF NIE MA KOLCZYKOW (szef 1.12.2026 19:17):** kazdy prompt sceny z szefem MUSI zawierac "no earrings, no ear piercings, no necklaces, no rings" (WYJATEK szef 19:18: elegancki zegarek na nadgarstku mile widziany - "elegant luxury wristwatch", bez widocznego logo/marki). Przed uzyciem obejrzyj uszy na obrazie - kolczyk/czarny pasek przy uchu = wygeneruj od nowa albo nie uzywaj sceny.
 
 # AVATAR SZEFA – bohater Raportu 18:00 (szef 26.11.2026 16:02)
 Wzór postaci: `marka/Erl_avatar.jpg` (i na serwerze C:\Hexa\generatory\szef_avatar.jpg). NIE zmieniać wyglądu.
