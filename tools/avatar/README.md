@@ -1,3 +1,5 @@
+> **SZEF NIE MA KOLCZYKOW (szef 1.12.2026 19:17):** kazdy prompt sceny z szefem MUSI zawierac "no earrings, no jewelry, no ear piercings". Przed uzyciem obejrzyj uszy na obrazie - kolczyk/czarny pasek przy uchu = wygeneruj od nowa albo nie uzywaj sceny.
+
 # AVATAR SZEFA – bohater Raportu 18:00 (szef 26.11.2026 16:02)
 Wzór postaci: `marka/Erl_avatar.jpg` (i na serwerze C:\Hexa\generatory\szef_avatar.jpg). NIE zmieniać wyglądu.
 Wzór stylu i kolorów: film o szefie (marka/propozycje/film_szef_20261126). Wygląd: krótkie ciemne włosy postawione do góry, wygolone boki, ciemne okulary przeciwsłoneczne, BEZ WĄSÓW (szef), tylko cienki pasek bródki na brodzie, zawsze elegancko i z klasą (garnitur / płaszcz / kamizelka), świat nowoczesny cyberpunk (neon cyjan + ciepłe złoto).
