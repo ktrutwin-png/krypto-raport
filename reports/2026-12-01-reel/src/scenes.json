@@ -1,0 +1,111 @@
+{
+ "date": "01.12.2026",
+ "style": "news",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "ticker": "FEAR & GREED 11/100 · BTC $60,743 ▲2.1% · ETH $1,699 ▲2.5% · SOL $73.2 ▲2.3% · XRP $0.95 ▲1.2% · GOLD $3,651 ▲0.6%",
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "CRYPTO 101",
+   "head": [
+    "FEAR INDEX: *11*",
+    "WHAT DOES IT MEAN?"
+   ],
+   "say": "Crypto's fear index: eleven out of a hundred.",
+   "move": "in"
+  },
+  {
+   "img": "s2.jpg",
+   "head": [
+    "0 = *PANIC*",
+    "100 = ~GREED~"
+   ],
+   "say": "Zero is panic. A hundred is greed.",
+   "move": "left"
+  },
+  {
+   "img": "s3.jpg",
+   "head": [
+    "PRICE SWINGS",
+    "+ *TRADER BETS*"
+   ],
+   "say": "It blends price swings and trader bets.",
+   "move": "out"
+  },
+  {
+   "img": "s4.jpg",
+   "head": [
+    "A MONTH AGO: *36*",
+    "TODAY: *11*"
+   ],
+   "anim": {
+    "dir": "down",
+    "label": "36 → 11"
+   },
+   "say": "Thirty six a month ago. Now, eleven.",
+   "move": "up"
+  },
+  {
+   "img": "s5.jpg",
+   "head": [
+    "LAST WEEK *9*",
+    "YESTERDAY *10*"
+   ],
+   "say": "Last week nine, yesterday ten.",
+   "move": "right"
+  },
+  {
+   "img": "s6.jpg",
+   "head": [
+    "2026 LOW: *5*",
+    "IN FEBRUARY"
+   ],
+   "chip": "▼ EXTREME FEAR",
+   "say": "This year's low: five, in February.",
+   "move": "down"
+  },
+  {
+   "img": "s7.jpg",
+   "head": [
+    "YET BTC",
+    "~+2.1%~ TODAY"
+   ],
+   "anim": {
+    "dir": "up",
+    "label": "$60,743"
+   },
+   "say": "Yet Bitcoin's up two percent today.",
+   "move": "in"
+  },
+  {
+   "img": "s8.jpg",
+   "head": [
+    "IT MEASURES MOOD,",
+    "*NOT THE FUTURE*"
+   ],
+   "say": "It measures mood, not the future.",
+   "move": "left"
+  },
+  {
+   "img": "s9.jpg",
+   "head": [
+    "FEAR:",
+    "*OPPORTUNITY* OR WARNING?"
+   ],
+   "note": "🐂 OPPORTUNITY  ·  🐻 WARNING",
+   "say": "Opportunity, or warning?",
+   "move": "out"
+  },
+  {
+   "img": "s10.jpg",
+   "head": [
+    "FEAR INDEX:",
+    "*11*"
+   ],
+   "note": "SEND THIS TO A FRIEND WHO HOLDS BTC",
+   "say": "Fear index: eleven. This is not financial advice, just data.",
+   "move": "up"
+  }
+ ]
+}
