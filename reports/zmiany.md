@@ -99,3 +99,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-11-29 19:30 | Inspektor: nowa REGUŁA Z POPRAWEK – IB Gateway sprawdzać nowym połączeniem, nie samym portem (Z032/Z056)
 - 2026-11-30 00:15 | Raport 18: prompt zadania = Trader's Diary (szef + głos Hexy), codziennie
 - 2026-11-30 03:58 | rój: Raport 12 wstrzymany, Lab MT5 + Dolar_XAU
+- 2026-12-01 03:28 | rój: IBKR M8 i Lab memy wstrzymane, +NR4_XAU
