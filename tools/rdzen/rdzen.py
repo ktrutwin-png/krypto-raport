@@ -102,7 +102,7 @@ def system_prompt(lang, lat, lon, teraz_tel=""):
     mem = read(p("pamiec_hexy.md"), 6000)
     now = datetime.datetime.now()
     teraz = teraz_tel or f"TERAZ: {now:%A %d.%m.%Y, %H:%M} (Europe/Amsterdam). Szef jest w przybliżeniu tu: {lat}, {lon}."
-    teraz += "\n" + JEZYKI.get(lang, "")
+    teraz += "\n" + JEZYKI["pl"]   # 19.11.2026 szef: zawsze auto-jezyk, bez trybow recznych
     return [
         {"type": "text", "text": persona + "\n\nPAMIĘĆ HEXY (fakty, które szef kazał zapamiętać):\n" + mem,
          "cache_control": {"type": "ephemeral"}},
@@ -467,6 +467,25 @@ class H(BaseHTTPRequestHandler):
         voice = self.path.split("/tts/", 1)[1].split("?", 1)[0]
         q = self.path.split("?", 1)[1] if "?" in self.path else "output_format=mp3_44100_64"
         body = self.rfile.read(int(self.headers.get("content-length", "0")))
+        # 26.11.2026 szef: nowy glos Hexy = Zofia (edge-tts, darmowy). ElevenLabs tylko awaryjnie do 18.12.2026.
+        try:
+            import edge_tts, asyncio, io as _io
+            txt = json.loads(body.decode("utf-8")).get("text", "").strip()
+            async def _z():
+                b = _io.BytesIO()
+                async for ch in edge_tts.Communicate(txt, "pl-PL-ZofiaNeural").stream():
+                    if ch["type"] == "audio": b.write(ch["data"])
+                return b.getvalue()
+            mp3 = asyncio.run(_z()) if txt else b""
+            if mp3:
+                self.send_response(200)
+                self.send_header("content-type", "audio/mpeg")
+                self.send_header("content-length", str(len(mp3)))
+                self.end_headers()
+                self.wfile.write(mp3)
+                return
+        except Exception as e:
+            log(f"tts zofia blad {e}")
         try:
             k = open(r"C:\Hexa\sejf\elevenlabs.txt", encoding="utf-8").read().strip()
             rq = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?{q}", data=body, method="POST",
