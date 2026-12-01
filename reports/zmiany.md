@@ -100,3 +100,5 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-11-30 00:15 | Raport 18: prompt zadania = Trader's Diary (szef + głos Hexy), codziennie
 - 2026-11-30 03:58 | rój: Raport 12 wstrzymany, Lab MT5 + Dolar_XAU
 - 2026-12-01 03:28 | rój: IBKR M8 i Lab memy wstrzymane, +NR4_XAU
+
+- 2026-12-01 18:23 | szef: nowy uklad dnia (test 2.12-8.12): 10:00 karuzela Crypto & Gold Report 3 slajdy, 7 kolorow, bez FLUX; 18:00 pelny raport dnia z szefem, glosem Hexy i watkiem "nasz rozwoj", cala pula Cloudflare na 18:00 (tools/reel/README.md)
