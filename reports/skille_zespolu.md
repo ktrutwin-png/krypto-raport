@@ -107,3 +107,26 @@ Gotowego skilla „projektowanie inteligentnego wózka dziecięcego” nie ma �
 - **designing-hardware-products** + **hardware-kernel** (telagod/code-abyss, MIT, commit 2544577) – elektronika ESP32, PCB KiCad, firmware, aplikacja na telefon.
 - **hardware-prd** (mohitagw15856/pm-claude-skills, MIT, commit c4679f9) – dokument wymagań: koszt BOM, certyfikaty, niezawodność, etapy EVT/DVT/PVT.
 Treść przejrzana przed instalacją (brak pobierania z sieci, kluczy, poleceń usuwania).
+
+## Wersje skilli – Aktualizator (ostatni przegląd 01.12.2026, następny 1. dzień miesiąca)
+Źródło prawdy o wersjach: `C:\Users\Administrator\.agents\.skill-lock.json` (hash folderu skilla). Przegląd zmian: `C:\Hexa\przeglad\upd_20261201\diff_<skill>.txt`, logi `C:\Hexa\narzedzia\aktualizator_*_20261201.log`. Kopie starych wersji: `<skill>_bak_20261201` obok skilla (w kopii SKILL.md → SKILL.md.bak, żeby nie ładował się podwójnie).
+| skill / repo | wersja (commit) | stan 01.12.2026 |
+|---|---|---|
+| crypto-regime-analyzer, drawdown-circuit-breaker, pre-trade-discipline-gate, strategy-pivot-designer, trade-performance-coach, market-news-analyst, data-quality-checker (tradermonty) | 7dbb808 (30.11) | zaktualizowane 01.12 |
+| technical-analyst, backtest-expert, scenario-analyzer (tradermonty) | instalacja 11.11 | technical-analyst ODRZUCONY (nowa wersja wymaga klucza FMP); pozostałe bez zmian |
+| pre-trade-discipline-gate – nowość | 7dbb808 | rejestr zatwierdzonych zasad (`manage_approved_rules.py`), miesięczny raport przestrzegania, 14-dniowy eksperyment z zasadą – przydatne do Panelu Szefa i trade-performance-coach; wszystko lokalnie, bez zleceń |
+| walk-forward-validation … slippage-modeling (agiprolabs, 10 skilli) | 981e1d7 (03.09) | bez zmian |
+| trader-* (Jakeschincariol/day-trader-skill, pakiet 11) | 3d0f4ef (20.10) | bez zmian |
+| vectorbt-expert 05d9e8b, mql-developer 3b5e358, backtesting-frameworks (wshobson c96b5f6), llm-trading-agent-security (ecc 4adeee6) | – | bez zmian |
+| playwright-cli | bca79d3 (30.11) | zaktualizowane 01.12 |
+| ui-ux-pro-max | 8dcc92c (30.11) | zaktualizowane 01.12 (tokeny DTCG/CSS, preview) ; banner-design bez zmian |
+| web-design-guidelines | 5a37a63 (20.11) | zaktualizowane 01.12 (wytyczne lokalnie, bez pobierania) |
+| diagram-design | c2ca51d (01.12) | zaktualizowane 01.12 (lokalny serwer MCP do podglądu – opcjonalny) |
+| remotion-best-practices / -captions / -render | 10b5cd0 (30.11) | zaktualizowane 01.12; dalej bez `--license-key` |
+| lemo-opuscar | 439b98a (26.11) | zaktualizowane 01.12 |
+| social (marketingskills) | 2bf95ed (26.11) | zaktualizowane 01.12; copywriting bez zmian |
+| impeccable | instalacja 11.11 (e92e2e7) | ODRZUCONE 01.12 – nowa wersja: pobieranie silnika z sieci co sesję + auto-hooki |
+| hyperframes, hyperframes-cli | instalacja 11.11 | ODRZUCONE 01.12 – „usage beacon” + automatyczne feedbacki (telemetria); zostaje stara wersja z wyłączoną telemetrią |
+| motionsites-web-builder | faa30d5 | ODŁOŻONE – a57e6d2 to przebudowa z nowymi hostami mediów; pełny przegląd w styczniu |
+| pozostałe (threejs, 3d-*, superpowers, pskoett, vyral, trailofbits, emilkowalski, ig-*, no-ai-slop, unlazy, humanizer, bang-motion, img2threejs, taste-skill, find-skills) | – | bez zmian |
+Python botów (nie aktualizujemy bez zgody szefa): MetaTrader5, ccxt, ib_insync – brak nowych wersji; trivy 01.12: 0 HIGH/CRITICAL.
