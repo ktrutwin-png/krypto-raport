@@ -14,16 +14,23 @@
   {
    "img": "b2.jpg",
    "tag": "THE TRADER'S DIARY",
-   "head": ["DAY 6.", "*DECEMBER*", "OPENS GREEN"],
+   "head": [
+    "DAY 6.",
+    "*DECEMBER*",
+    "OPENS GREEN"
+   ],
    "chip": "▲ BTC $60.7K",
-   "say": "Day six. Yesterday I asked: sixty thousand or fifty five first? Tonight bitcoin is back above sixty.",
+   "say": "Day six. Yesterday I asked: sixty or fifty five first? Tonight bitcoin is back above sixty.",
    "move": "in",
    "kto": "szef"
   },
   {
    "img": "g3.jpg",
    "tag": "TUESDAY EVENING",
-   "head": ["HEXA,", "*WHAT MOVED TODAY?*"],
+   "head": [
+    "HEXA,",
+    "*WHAT MOVED TODAY?*"
+   ],
    "say": "Hexa, what moved today?",
    "move": "left",
    "kto": "szef"
@@ -31,42 +38,60 @@
   {
    "img": "g7.jpg",
    "tag": "HEXA",
-   "head": ["BTC ~$60,700", "*+3% TODAY*"],
+   "head": [
+    "BTC ~$60,700",
+    "*+3% TODAY*"
+   ],
    "note": "HIGH ~$61,400 · ETH $1,686 ▲3.1% · XRP $0.95 ▲2.5%",
-   "anim": {"dir": "up", "label": "$60.7K"},
-   "say": "Bitcoin is near sixty thousand seven hundred, up about three percent. It reportedly touched sixty one thousand four hundred, then slowed.",
+   "anim": {
+    "dir": "up",
+    "label": "$60.7K"
+   },
+   "say": "Bitcoin near sixty thousand seven hundred, up three percent. It reportedly touched sixty one four hundred.",
    "move": "out",
    "kto": "hexa"
   },
   {
    "img": "b1.jpg",
    "tag": "HEXA",
-   "head": ["NOVEMBER:", "*RECORD ETF OUTFLOWS*"],
+   "head": [
+    "NOVEMBER:",
+    "*RECORD ETF OUTFLOWS*"
+   ],
    "note": "SPOT BTC ETFs · ~$6.2B OUT · REPORTEDLY",
-   "say": "But spot bitcoin E T Fs reportedly lost about six billion dollars in November. A record month.",
+   "say": "Spot bitcoin E T Fs reportedly lost six billion dollars in November. A record month.",
    "move": "up",
    "kto": "hexa"
   },
   {
    "img": "g2.jpg",
    "tag": "ME",
-   "head": ["ONE GREEN DAY", "*IS NOT A TREND.*"],
-   "say": "One green day is not a trend. I draw my line, and I wait for a close above it.",
+   "head": [
+    "ONE GREEN DAY",
+    "*IS NOT A TREND.*"
+   ],
+   "say": "One green day is not a trend. I wait for a close above my line.",
    "move": "in",
    "kto": "szef"
   },
   {
    "img": "b3.jpg",
    "tag": "LESSON OF THE DAY",
-   "head": ["CONFIRMATION", "*BEFORE CONVICTION*"],
-   "say": "My rule: confirmation before conviction. I write down the level, not the feeling.",
+   "head": [
+    "CONFIRMATION",
+    "*BEFORE CONVICTION*"
+   ],
+   "say": "Confirmation before conviction. I write the level, not the feeling.",
    "move": "right",
    "kto": "szef"
   },
   {
    "img": "g1.jpg",
    "tag": "ME",
-   "head": ["HEXA,", "*AND GOLD?*"],
+   "head": [
+    "HEXA,",
+    "*AND GOLD?*"
+   ],
    "say": "Hexa, and gold?",
    "move": "left",
    "kto": "szef"
@@ -74,27 +99,36 @@
   {
    "img": "g4.jpg",
    "tag": "HEXA",
-   "head": ["GOLD ~$3,612", "*-0.5% TODAY*"],
+   "head": [
+    "GOLD ~$3,612",
+    "*-0.5% TODAY*"
+   ],
    "note": "FEAR & GREED 11 · EXTREME FEAR",
-   "say": "Gold slipped about half a percent, near three thousand six hundred twelve. And Fear and Greed is still eleven. Extreme fear.",
+   "say": "Gold near three thousand six twelve, down half a percent. Fear and Greed: eleven.",
    "move": "in",
    "kto": "hexa"
   },
   {
    "img": "g5.jpg",
    "tag": "HEXA",
-   "head": ["FED · DEC 9", "*A HIKE PRICED IN?*"],
+   "head": [
+    "FED · DEC 9",
+    "*A HIKE PRICED IN?*"
+   ],
    "note": "MARKETS REPORTEDLY PRICE A 0.25% HIKE",
-   "say": "The Fed meets on December ninth. Markets reportedly price in a quarter point hike.",
+   "say": "The Fed meets December ninth. A quarter point hike is reportedly priced in.",
    "move": "out",
    "kto": "hexa"
   },
   {
    "img": "g6.jpg",
    "tag": "WHAT I WATCH NEXT",
-   "head": ["$61.5K OR $58K", "*FIRST?*"],
+   "head": [
+    "$61.5K OR $58K",
+    "*FIRST?*"
+   ],
    "note": "🐂 $61.5K FIRST · 🐻 $58K FIRST",
-   "say": "Known dates, no rush. Patience is part of the plan. Next I watch sixty one and a half above, fifty eight below. Which breaks first? This is not financial advice, just data.",
+   "say": "No rush. Sixty one and a half above, fifty eight below. Which breaks first? This is not financial advice, just data.",
    "move": "up",
    "kto": "szef"
   }
