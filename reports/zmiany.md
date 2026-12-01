@@ -104,3 +104,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-01 18:23 | szef: nowy uklad dnia (test 2.12-8.12): 10:00 karuzela Crypto & Gold Report 3 slajdy, 7 kolorow, bez FLUX; 18:00 pelny raport dnia z szefem, glosem Hexy i watkiem "nasz rozwoj", cala pula Cloudflare na 18:00 (tools/reel/README.md)
 - 2026-12-01 18:28 | szef: 18:00 - tlo sceny dopasowane do tematu rozmowy (Fed, zloto, BTC), tylko legalne zrodla obrazow, wlasne wykresy jako nakladka (tools/reel/README.md)
 - 2026-12-01 18:32 | szef: stare zasady publikacji przeniesione do tools/reel/ARCHIWUM_zasady_do_01-12-2026.md (nie stosowac); tools/reel/README.md = jedyne obowiazujace zasady 10:00/18:00
+- 2026-12-01 18:35 | szef: uklad 10:00/18:00 zostaje na stale, bez testu i porownan statystyk
