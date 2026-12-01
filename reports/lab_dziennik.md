@@ -351,3 +351,29 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 - Reakcja na dane 8:30 to szum: w pierwszej godzinie po publikacji ani kontynuacja, ani odwrót nie mają przewagi po kosztach.
 
 **Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne procesy: 12 + zbieracz memów, wszystkie żyją (IB – bez połączenia z Gatewayem).
+
+---
+
+## 2026-12-01 (noc 14, wtorek) – Lab podniesiony po cichym padzie; NR4 na złocie na demo
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte):** saldo 6384,00 $, kapitał 6343,49 $. Lab MT5 wg `przeglad.py`: **+534,30 $** (M8 116 tr. −632,08 $, PF 0,72; reszta +1166,38 $).
+- **Awaria (Z061):** 30.11 między ~13:00 a 15:50 zniknęły bez wyjątku w logach procesy LAB_RSI2_FX, LAB_KR_M9_MemyC, LAB_DEX_M9_FalaB i **zbieracz memów** (ostatni cykl 15:49), a LAB_IB_M8_XAU padł na ConnectionRefused (Gateway). Podniesione 01.12 02:27 przez START_LAB + zbieracz; logi po starcie czyste (zbieracz 1. cykl 0 błędów). Przyczyny zniknięcia nie ustaliłem. Dlaczego nikt nie podniósł: Straż roju (roj_straz.py l.17) sprawdza tylko, czy żyje JAKIKOLWIEK proces z „Hexa\lab\boty”, więc pad pojedynczych botów jest niewidoczny, a zbieracz memów nie ma tam wpisu. Propozycja dla Mechanika: zadanie Windows co 30 min `START_LAB.ps1` (sam podnosi tylko brakujące, aktywne z listy) + wpis zbieracza w Straży.
+- **M8:** M15 złota słabnie: H_XAU_M15 27 tr., −20,34 $, PF 0,94; T_XAU_M15 24 tr., −4,67 $, PF 0,99 (oba > 0,9 → zostają, ale przewaga z 27–30.11 zniknęła). M30 13/13 tr. PF 1,00/0,97. Warianty TP2/TP3 M15 PF 1,26/1,23 (15/11 tr.) – lepsze od bazy. Krok 4 (dublowanie) dalej wstrzymany.
+- **IBKR:** port 4002 nadal odrzuca połączenia → **LAB_IB_M8_XAU zawieszony** (7 tr., −135,33 $), plik `.zawieszony_20261201`, wraca razem z INDIA po restarcie Gatewaya (nie ruszam go – zakaz).
+- **Kraken na sucho:** RSI2_H4 kapitał 542,76 €, bez pozycji; M8_D1 i PAXG bez zmian.
+- **eToro DEMO** (`"account":"demo"`): GOLD SHORT −29,00 $ (3605,21; SL 3805 / TP 3334). Bez otwarć/zamknięć → arkusz bez zmian.
+- **M9:** B „Fala” 3 tr., −6,91 $, 0 sygnałów; C 0 tr. (BTC 59,6k pod EMA50 H4 60,4k).
+
+**Wyłączone (lekcja): nic** – żaden bot z ≥ 20 tr. nie ma PF < 0,9 ani −30% kapitału.
+
+**Nowe na demo:** 🆕 **LAB_NR4_XAU** (MT5, magic 830232) – dzień o najwęższym zakresie z 4 ostatnich → następnego dnia pierwsze wybicie jego high/low, tylko w kierunku 20-dniowej zmiany; SL po drugiej stronie dnia NR, TP 3R, ryzyko 0,5%. Backtest (zlecenie stop, spread świecy): nauka PF 1,53 n153 (+54R) → **sprawdzian PF 2,09 n73 (+47R)**; replay logiki bota na ostatnich 6 mies.: 18 sygnałów, +19,5R. Na żywo wejście po zamknięciu świecy H1, która przebiła poziom (gorzej niż stop w backteście).
+
+**Nowe pomysły (216 przebiegów, `narzedzia\backtest_noc14.py`):**
+- **NR4/NR7 (wybicie z najwęższego dnia)** – złoto: 17/24 wariantów dodatnie w obu połowach, wszystkie z SL „pełnym” ✅; srebro, EUR, GBP, AUD ❌ (nauka < 1); USDJPY bez trendu 7/12 ⚠️, z filtrem trendu przegrywa w sprawdzianie.
+- **TYDZIEŃ za/kontra** (silny tydzień → poniedziałek): złoto „za” 14/18 i srebro „za” 9/18 ✅ (np. XAU k 2, SL 3 / TP 4 ATR: nauka 1,25 → spr 2,44, ale n 17) – próbki za małe, kolejka; „kontra” na metalach 0/36 ❌.
+
+**Lekcje:**
+- Złoto po raz trzeci tej samej nocy potwierdza: kontynuacja wygrywa (silny dzień, silny tydzień, wybicie ciasnego dnia), kontra przegrywa 0/36. Pomysły „przeciw tłumowi” zostawiać dla FX.
+- Laboratorium potrzebuje własnego strażnika: 4 procesy (w tym zbieracz M9 – dziura w danych 30.11 15:50–01.12 02:27, ~10,5 h) stały pół doby i nikt ich nie podniósł.
+
+**Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne procesy: 12 + zbieracz memów, wszystkie żyją (IB – oba boty zawieszone do czasu naprawy Gatewaya).
