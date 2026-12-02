@@ -1,6 +1,6 @@
 # Laboratorium – tabela stanu (demo / paper / virtual)
 
-Aktualizacja: 2026-12-01 01:35 UTC
+Aktualizacja: 2026-12-02 01:35 UTC
 
 | Nazwa | Platforma | Magic / clientId | Start | Transakcje (zamkn.) | Wynik | PF | Status | Backtest (spr. PF, n) |
 |---|---|---|---|---|---|---|---|---|
@@ -14,8 +14,8 @@ Aktualizacja: 2026-12-01 01:35 UTC
 | LAB_Luka_FX_off | MT5 demo · 4 pary H1 | 830205 | 2026-11-19 | 0 | 0,00 $ | – | ⏸️ zawieszony 24.11 (0 transakcji w 5 dni – bez werdyktu, slot dla M9 Bot B) | 1,87–4,97 |
 | LAB_Kons_H1_off | MT5 demo · USDJPY, EURUSD H1 | 830206 | 2026-11-19 | 1 | −23,51 $ | 0,00 | ⏸️ zawieszony 23.11 (1 transakcja w 4 dni, sygnały blokował limit 30% – bez werdyktu, slot dla M9 Bot A) | 1,78 (68) / 1,69 (72) |
 | LAB_NYFade_off | MT5 demo · XAU/EUR/GBP M15 | 830207 | 2026-11-19 | 0 | 0,00 $ | – | ⏸️ zawieszony 21.11 (0 transakcji – lot > limit 30%, slot dla M8) | 1,44 / 1,58 / 1,57 |
-| LAB_M8_HexaTurbo | MT5 demo · 16 wariantów (niżej) | 830210–830228 | 2026-11-20 | 116 (+3 otwarte: HT_XAU_D1 SHORT −38,55 $, T_JPY_H1, HT_GBP_H4) | −632,08 $ (PF 0,72) | 0,72 | ✅ działa – H_XAU_M15 27 tr. PF 0,94, T_XAU_M15 24 tr. PF 0,99 (słabną, > 0,9 – zostają) | patrz M8 |
-| LAB_IB_M8_XAU_off | IBKR paper · XAUUSD H1/H4/D1 (Hexa, 1 oz) | clientId 51 | 2026-11-21 | 7 | −135,33 $ | 0,48 | ⏸️ zawieszony 01.12 (proces padł 30.11 15:47 – IB Gateway odrzuca połączenia na 4002 od 28.11, Z056/Z061); wraca, gdy Gateway ożyje | patrz M8 |
+| LAB_M8_HexaTurbo | MT5 demo · 15 wariantów (niżej) | 830210–830228 | 2026-11-20 | 169 (+12 otwartych, m.in. HT_XAU_D1 SHORT −15,87 $, 4× M15 SHORT na BE ok. +36 $) | −899,82 $ (PF 0,69) | 0,69 | ✅ działa – **02.12 wyłączony H_XAU_M15** (30 tr., PF 0,87); T_XAU_M15 27 tr. PF 0,90 zostaje na granicy | patrz M8 |
+| LAB_IB_M8_XAU | IBKR paper · XAUUSD H1/H4/D1 (Hexa, 1 oz) | clientId 51 | 2026-11-21 | 7 (+2 otwarte: D1 SHORT @ 3575,81, nowy H1 SHORT @ 3588,16) | −135,33 $ | 0,48 | ✅ **wznowiony 02.12** – port 4002 znów odpowiada (test API ok, konto DU paper) | patrz M8 |
 | LAB_KR_M8_D1 | Kraken na sucho · BTC/ETH/XRP D1 (500 € wirt./para) | paper | 2026-11-21 | 1 (ETH DCH SL −10,85 €; otwarte SHORT BTC DCH, ETH D15) | −10,85 € + opłaty | 0,00 | ✅ działa | 1,02 / 1,09 / 1,18 |
 | LAB_KR_M9_MemyC | Kraken na sucho · DOGE/SHIB/PEPE/BONK/WIF/FLOKI EUR H4, tylko LONG | paper | 2026-11-22 | 0 | 0,00 € | – | ✅ działa (stał 30.11 13:01 → podniesiony 01.12; BTC pod EMA50 H4 → filtr blokuje) | 1,51 (35) |
 | LAB_DEX_M9_SnajperA_off | DEX Solana na papierze · nowe tokeny 15–90 min (10 $/transakcja, 500 $ wirt.) | paper | 2026-11-23 | 29 (6 otwartych zamrożonych, wycena ~65 $) | −105,14 $ (kapitał 400,22 $, −20%) | 0,15 (3/29) | ❌ WYŁĄCZONY 25.11 (≥ 20 tr., PF < 0,9); wariant A2 odrzucony na sprawdzianie | replay 3 dni: PF 0,35 (44) |
@@ -23,12 +23,13 @@ Aktualizacja: 2026-12-01 01:35 UTC
 | LAB_ET_M8_XAU_D1 | eToro DEMO · GOLD D1 | poz. 3646949765 | 2026-11-20 | 0 (1 otwarta SHORT @ 3563,87, −29,00 $ przy 3605,21) | 0,00 $ | – | ✅ SL 3805 / TP 3334 | 2,32 (69) |
 | LAB_Dyw_XAU | MT5 demo · XAUUSD H1 (dywergencja złoto–srebro) | 830230 | 2026-11-26 | 2 | +64,83 $ (TP +59,33, czas +5,50) | – (2/0) | ✅ działa | 1,15 (106), siatka 132/144 |
 | LAB_KR_PAXG_LongBezSL | Kraken na sucho · PAXG/EUR H1, tylko LONG, bez SL (pomysł szefa 26.11) | paper | 2026-11-26 | 0 | 0,00 € | – | ✅ działa (dodany w innej sesji na polecenie szefa) | bt H1: 233 tr., 90% traf. |
-| LAB_IB_DCH_INDIA_off | IBKR paper · INDA DCH H1 (szef 26.11, Indie) | clientId 52 | 2026-11-27 | 0 | 0,00 $ | – | ⏸️ zawieszony 30.11 (IB Gateway nie przyjmuje połączeń na 4002 od 28.11 – bot nie mógł handlować); wraca, gdy port 4002 ożyje | 611 tr., PF 1,84 |
+| LAB_IB_DCH_INDIA | IBKR paper · INDA DCH H1 (szef 26.11, Indie) | clientId 52 | 2026-11-27 | 0 | 0,00 $ | – | ✅ **wznowiony 02.12** (Gateway znów przyjmuje połączenia) | 611 tr., PF 1,84 |
 | LAB_Dolar_XAU | MT5 demo · XAUUSD H1 (złoto mocno wbrew EURUSD → następny dzień za złotem) | 830231 | 2026-11-30 | 0 | 0,00 $ | – | ✅ działa (brak sygnału 30.11) | 1,60 (56), siatka 24/27 |
-| LAB_NR4_XAU | MT5 demo · XAUUSD H1 (najwęższy dzień z 4 → wybicie następnego dnia z trendem 20 d, SL druga strona dnia, TP 3R) | 830232 | 2026-12-01 | 0 | 0,00 $ | – | 🆕 działa (test --raz ok; replay 6 mies. 18 syg., +19,5R) | 2,09 (73), nauka 1,53 (153) |
+| LAB_NR4_XAU | MT5 demo · XAUUSD H1 (najwęższy dzień z 4 → wybicie następnego dnia z trendem 20 d, SL druga strona dnia, TP 3R) | 830232 | 2026-12-01 | 0 | 0,00 $ | – | ✅ działa (brak sygnału 01.12) | 2,09 (73), nauka 1,53 (153) |
+| LAB_Pullback_D1 | MT5 demo · XAUUSD + USDJPY H1 (trend D1 vs SMA50 + dokładnie 2 dni przeciw trendowi → wejście na 1. świecy dnia z trendem; XAU SL 1 / TP 3 ATRd, JPY SL 2 / TP 1 ATRd) | 830246 | 2026-12-02 | 0 | 0,00 $ | – | 🆕 działa (test --raz ok; replay 6 mies.: XAU 17 syg. +19R PF 3,37, JPY 16 syg. −0,5R PF 0,90) | XAU 2,22 (54) / JPY 1,70 (58) |
 
-Wyłączone na stałe: LAB_DEX_M9_SnajperA (25.11 – 29 tr., PF 0,15). Zawieszone (bez lekcji, brak danych): Kontra_FX, NYFade, IB_RSI2_AUD (22.11), Kons_H1 (23.11), Luka_FX (24.11), IB_DCH_INDIA (30.11), IB_M8_XAU (01.12) – oba IB przez głuchy Gateway.
-Razem MT5 lab (01.12 02:25 UTC, przeglad.py): +534,30 $ (M8 116 tr. −632,08 $, reszta +1166,38 $); konto demo botów (trade_mode DEMO): saldo 6384,00 $, kapitał 6343,49 $; Hexa/Turbo/Indeksy – nietknięte. Aktywne procesy: 12 + zbieracz memów. 01.12: wszedł **LAB_NR4_XAU**, zawieszony LAB_IB_M8_XAU.
+Wyłączone na stałe: LAB_DEX_M9_SnajperA (25.11 – 29 tr., PF 0,15); wariant M8 H_XAU_M15 (02.12 – 30 tr., PF 0,87). Zawieszone (bez lekcji, brak danych): Kontra_FX, NYFade, IB_RSI2_AUD (22.11), Kons_H1 (23.11), Luka_FX (24.11). IB_DCH_INDIA i IB_M8_XAU wznowione 02.12 (Gateway ożył).
+Razem MT5 lab (02.12 01:25 UTC, przeglad.py): **+230,75 $** (M8 169 tr. −899,82 $ PF 0,69; POC szefa 2 tr. +8,54 $; reszta +1122,03 $); konto demo botów (trade_mode DEMO): saldo 5940,95 $, kapitał 6153,79 $; Hexa/Turbo/Indeksy – nietknięte. Aktywne procesy: 18 botów + zbieracz memów (limit START_LAB podniesiony 16 → 18). 02.12: wszedł **LAB_Pullback_D1**, wznowione oba boty IB, wyłączony wariant H_XAU_M15.
 
 ## M8 – Hexa i Turbo na M15/M30/H1/H4/D1, wszystkie platformy (backtest 20.11.2026)
 
@@ -70,6 +71,8 @@ Format komórki: **PF spr (n)** · ΣR spr · maks. obsunięcie R | nauka PF. He
 Wniosek TP: na każdym interwale TP 1R (obecne ustawienie DCH/ASIA od 10.11) daje najniższy PF; TP 2–3R podnosi PF i zwykle ΣR. Drugie wejście z własnym SL zwiększa ΣR o 30–80%, ale też obsunięcie (~1,5×). Zmiana w Hexie/Turbo tylko po „wdróż” szefa – na demo laboratorium testuje wariant HT_XAU_H4_TP2x2.
 
 **Uwaga (uczciwie):** sprawdzian złota przypada na mocny trend 2026 – na nauce PF złota był ~1,0 (M30/H1 nawet < 1). Wynik zależy od reżimu rynku; werdykt dopiero po ~20 transakcjach na wariant na demo.
+
+**Wyniki na demo (stan 02.12 01:25 UTC, MT5):** H_XAU_M15 30 tr. −52,08 $ PF 0,87 → ❌ **WYŁĄCZONY 02.12**; T_XAU_M15 27 tr. −36,37 $ PF 0,90 (zostaje, na granicy); M15_TP2 / TP3 17 / 13 tr. +16,57 / +5,50 $ PF 1,13 / 1,06; M30 H/T 16 / 16 tr. −23,47 / −31,26 $ PF 0,92 / 0,90; H1 H/T 5 / 7 tr. −38,31 / −135,89 $ PF 0,68 / 0,38; H4 / H4_TP2x2 bez zmian (−279,87 / −190,95 $); XAG M30 16 tr. −32,70 $ PF 0,91; XAG H4 −81,33 $; GBP H4 3 tr. −21,62 $; JPY H1 12 tr. +1,96 $ PF 1,18. **Razem M8 MT5: 169 tr., −899,82 $, PF 0,69.** Wniosek: przewaga M15/M30 z backtestu (spr 1,01–1,28) nie przetrwała 2 tygodni na żywo – wszystkie warianty złota z ≥ 15 tr. mają PF 0,87–1,13.
 
 **Wyniki na demo (stan 30.11 01:27 UTC, MT5):**
 
@@ -124,6 +127,8 @@ Uwaga: 6 wariantów złota bierze ten sam sygnał DCH → jedna zła świeca (20
 
 
 ## Memy (M9) – stan 27.11.2026
+
+**Stan M9 02.12:** zbieracz znów stał – po starcie 01.12 02:27 zrobił 1 cykl i zniknął (dziura ~24 h); podniesiony 02.12 02:26, cykle co ~3 min, 0 błędów, baza 136,9k tokenów; B 3 tr., −6,91 $, 0 kandydatów; C 0 tr. (BTC 59,7k pod EMA50 H4 60,4k – filtr blokuje; 01.12 przez 2 świece H4 był nad, bez sygnału).
 
 **Stan M9 28.11:** zbieracz 95,7k tokenów (22,4k śledzonych, 810 martwych), cykle 3 min, 0 błędów; B 3 tr., −6,91 $, 0 otwartych, 12 kandydatów (GeckoTerminal 429 – bot ponawia); C 0 tr. (BTC 59,9k pod EMA50 H4 61,2k – filtr blokuje od 22.11).
 
@@ -248,3 +253,18 @@ Skrypt `C:\Hexa\lab\narzedzia\backtest_noc10.py`, wyniki `logi\backtest_runda10.
 | DOLAR_za – metal mocno wbrew EURUSD (|ret| > k × śr. zakres 20 dni), następny dzień w kierunku metalu | **XAUUSD** | **24/27** | k 1,0, SL 2 ATR H1, TP 4 ATR | **1,30 (124)** | **1,60 (56) · +18,8R** | ✅ kandydat nr 1 (kolejka) |
 | DOLAR_za | XAGUSD | 9/27 | k 1,5, SL 2, TP 4 | 1,17 (57) | 1,35 (33) | ⚠️ za mało stabilny |
 | DOLAR_kontra (przeciw metalowi) | XAU / XAG | 0/27 / 3/27 | – | < 1 | < 1 | ❌ |
+
+
+## Backtest noc 15 (02.12.2026, `narzedzia\backtest_noc15.py`, MT5 H1, koszt = spread, nauka 70% / spr 30%)
+
+- **PULLBACK_D1** (trend dzienny: zamknięcie vs SMA50 dni; dokładnie k = 2/3/4 dni zamkniętych przeciw trendowi → wejście na otwarciu następnego dnia z trendem; SL/TP w ATR dziennym, wyjście tylko SL/TP). 27 wariantów na instrument.
+- **GODZINA** (sezonowość godzinowa: na nauce godziny UTC z |t| ≥ 2 dla średniego ruchu świecy; w sprawdzianie wejście na otwarciu tej godziny w kierunku średniej, wyjście po 1/2/3 świecach albo SL 1 ATR).
+
+| Instrument · pomysł | Siatka (dodatnie w obu połowach) | Najlepszy: nauka PF (n) → spr PF (n) | Decyzja |
+|---|---|---|---|
+| **XAUUSD · PULLBACK_D1** | **17/27** (k = 2: 9/9) | k 2, SL 1 / TP 3 ATRd: 1,25 (122) → **2,22 (54)**, +37,9R | ✅ na demo `LAB_Pullback_D1` (830246) |
+| **USDJPY · PULLBACK_D1** | 13/27 | k 2, SL 2 / TP 1 ATRd: 1,80 (112) → **1,70 (58)**, traf. 78% | ✅ ten sam bot (replay 6 mies. słabszy: PF 0,90) |
+| XAGUSD / EURUSD / GBPUSD / AUDUSD · PULLBACK_D1 | 2 / 3 / 3 / 0 z 27 | – | ❌ |
+| XAUUSD · GODZINA | 3/3 | godzina 01 serwera LONG, wyjście po 3 sw.: 1,18 (1222) → 1,62 (530) | ⚠️ kolejka – to pierwsza świeca po przerwie dziennej (spread realnie większy niż w danych) |
+| FX · GODZINA | 3/3 (EUR, GBP, JPY, AUD) | t ≈ 10 dla godzin 00–01 serwera | ❌ artefakt rolloveru (spread o północy), nie przewaga |
+| XAGUSD · GODZINA | 0/3 | spr PF 0,74–0,81 | ❌ |

@@ -377,3 +377,27 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 - Laboratorium potrzebuje własnego strażnika: 4 procesy (w tym zbieracz M9 – dziura w danych 30.11 15:50–01.12 02:27, ~10,5 h) stały pół doby i nikt ich nie podniósł.
 
 **Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne procesy: 12 + zbieracz memów, wszystkie żyją (IB – oba boty zawieszone do czasu naprawy Gatewaya).
+
+---
+
+## 2026-12-02 (noc 15, środa) – Gateway ożył (oba boty IB wracają), H_XAU_M15 wyłączony, PULLBACK_D1 na demo
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte):** saldo 5940,95 $, kapitał 6153,79 $ (dzień wcześniej 6384 / 6343). Lab MT5 wg `przeglad.py`: **+230,75 $** (było +534,30 $) – cały spadek z M8: 01.12 złoto piłowało, M8 dołożył 30 zamknięć (rdzeń 139 tr., −921,89 $; z TP2/TP3 169 tr., −899,82 $, PF 0,69), w tym H1 Hexa/Turbo po −69,75 $. Poza M8 bez zamknięć; POC szefa: Londyn +16,14 $, Kronos XAG −7,60 $ (DE40: „Trade disabled” – symbol zablokowany na koncie, do sprawdzenia przez autora POC).
+- **IBKR:** port 4002 znów odpowiada (test API clientId 51: konto paper DUR…, świece, AvailableFunds ok). Wznowione **LAB_IB_M8_XAU** (od razu H1 DCH SHORT XAUUSD 1 oz @ 3588,16; D1 SHORT z 22.11 dalej otwarty) i **LAB_IB_DCH_INDIA** (połączony, INDA). Limit START_LAB 16 → 18 (18 botów + zbieracz).
+- **M9 – zbieracz znów stał:** po starcie 01.12 02:27 zrobił 1 cykl i zniknął bez wpisu (jak 30.11) → dziura ~24 h. Podniesiony 02.12 02:26 (cykle 3 min, 0 błędów, 136,9k tokenów). Zbieracz dopisany do `START_LAB.ps1` (podnosi go, gdy brak). B „Fala” 3 tr., −6,91 $, 0 kandydatów; C 0 tr. (BTC 59,7k pod EMA50 H4 60,4k).
+- **Kraken na sucho:** RSI2_H4 otworzył 01.12 SHORT BTC (56038) i SHORT XRP (0,87926), gotówka 539,56 €; M8_D1 bez zmian (SHORT BTC DCH, ETH D15); PAXG bez pozycji.
+- **eToro DEMO** (`"account":"demo"`): GOLD SHORT −14,94 $ (3585,17; SL 3805 / TP 3334). Kontra D1 GBPUSD – brak sygnału. Bez otwarć/zamknięć → arkusz bez zmian.
+
+**Wyłączone (lekcja):** ❌ **wariant M8 H_XAU_M15 (830210)** – 30 tr., −52,08 $, PF 0,87 (< 0,9 po ≥ 20 tr.). Lekcja: sprawdzian 1,01 na M15 to zero zapasu – na żywo realny poślizg i nocne SL-e (00–05 UTC: 6 z 10 ostatnich strat) zjadają cienką przewagę. M15 zostaje w wersjach T_XAU_M15 (PF 0,90, na granicy), TP2 (1,13) i TP3 (1,06). `warianty.json` → aktywny false + opis, kopia .bak_20261202.
+
+**Nowe na demo:** 🆕 **LAB_Pullback_D1** (MT5, magic 830246, XAUUSD + USDJPY) – trend dzienny (zamknięcie vs SMA50) i dokładnie 2 dni zamknięte przeciw trendowi → wejście na pierwszej świecy H1 nowego dnia z trendem; XAU SL 1 / TP 3 ATR dziennego, JPY SL 2 / TP 1 ATRd; ryzyko 0,5%. Backtest: XAU nauka PF 1,25 (n122) → **sprawdzian 2,22 (n54, +37,9R)**, siatka 17/27 (k = 2: 9/9); JPY 1,80 (n112) → 1,70 (n58). Replay logiki bota na ostatnich 6 mies.: XAU 17 sygnałów, +19R, PF 3,37; JPY 16, −0,5R, PF 0,90 (słabiej – obserwuję).
+
+**Nowe pomysły (`narzedzia\backtest_noc15.py`, 180 przebiegów):**
+- **PULLBACK_D1** – złoto ✅ i JPY ✅ (wyżej); srebro 2/27, EUR 3/27, GBP 3/27, AUD 0/27 ❌.
+- **GODZINA (sezonowość godzinowa)** – złoto: 1. godzina po przerwie dziennej LONG, nauka 1,18 (1222) → spr 1,62 (530) ⚠️ kolejka (spread na otwarciu sesji realnie wyższy niż w danych); FX: t ≈ 10 o północy serwera = artefakt rolloveru ❌; srebro 0/3 ❌.
+
+**Lekcje:**
+- Złoto czwarty raz potwierdza „kontynuację”: korekta 2 dni przeciw trendowi to okazja w stronę trendu, nie początek odwrotu.
+- Statystyka „za dobra” (t ≈ 10 dla godziny) na FX to sygnał błędu danych, nie przewagi – takie wyniki odrzucam bez testu na demo.
+
+**Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne: 18 botów + zbieracz memów, wszystkie żyją.
