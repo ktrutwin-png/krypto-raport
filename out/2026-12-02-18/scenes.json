@@ -1,0 +1,153 @@
+{
+ "date": "02.12.2026",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $59,700 ▼1.7% · ETH $1,671 ▼0.8% · GOLD $3,645 ▲0.8% · XRP $0.94 ▼1.4% · FEAR & GREED 11",
+ "licencje": "f1-f3: FLUX.2 (Cloudflare, wlasne, ref. zdjecie szefa); g1-g8: Figma generate_image gpt-image-2.5-flare (wlasne)",
+ "end": {
+  "a": "Day 7.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {
+   "img": "f1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 7.",
+    "*BACK UNDER*",
+    "$60K"
+   ],
+   "chip": "▼ BTC $59.7K",
+   "say": "Day seven. Yesterday I asked which line breaks first. Neither did. Bitcoin slipped back under sixty.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "g1.jpg",
+   "tag": "WEDNESDAY NIGHT",
+   "head": [
+    "HEXA,",
+    "*WHERE ARE WE?*"
+   ],
+   "say": "Hexa, where are we tonight?",
+   "move": "left",
+   "kto": "szef"
+  },
+  {
+   "img": "g2.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$59,700",
+    "*-1.7% TODAY*"
+   ],
+   "note": "ETH $1,671 ▼0.8% · XRP $0.94 ▼1.4%",
+   "anim": {
+    "dir": "down",
+    "label": "$59.7K"
+   },
+   "say": "Bitcoin near fifty nine seven hundred, down one point seven percent. Ether and X R P slipped too.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "g3.jpg",
+   "tag": "HEXA",
+   "head": [
+    "MOSCOW EXCHANGE",
+    "*CRYPTO DEBUT*"
+   ],
+   "note": "~50 BTC & ETH TRADES ON DAY ONE · REPORTEDLY",
+   "say": "The Moscow Exchange opened crypto trading. Reportedly, about fifty trades on day one.",
+   "move": "up",
+   "kto": "hexa"
+  },
+  {
+   "img": "g4.jpg",
+   "tag": "HEXA",
+   "head": [
+    "METAPLANET",
+    "*HEADS TO NASDAQ*"
+   ],
+   "note": "SUPERPLANET · ~2,155 BTC · LISTING DEC 3 · REPORTEDLY",
+   "say": "Metaplanet reportedly took ninety two percent of Superplanet. It lists on Nasdaq tomorrow.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "f2.jpg",
+   "tag": "ME",
+   "head": [
+    "THE RANGE",
+    "*IS NOT A SIGNAL*"
+   ],
+   "say": "A range talks a lot and says little. I write my levels, and I wait.",
+   "move": "right",
+   "kto": "szef"
+  },
+  {
+   "img": "g5.jpg",
+   "tag": "ME",
+   "head": [
+    "HEXA,",
+    "*AND GOLD?*"
+   ],
+   "say": "Hexa, and gold?",
+   "move": "left",
+   "kto": "szef"
+  },
+  {
+   "img": "g6.jpg",
+   "tag": "HEXA",
+   "head": [
+    "GOLD ~$3,645",
+    "*+0.8% TODAY*"
+   ],
+   "note": "DAY HIGH ~$3,678 · ~6% ABOVE THE NOV 25 LOW",
+   "anim": {
+    "dir": "up",
+    "label": "$3,645"
+   },
+   "say": "Gold near three six four five, up almost one percent.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "g7.jpg",
+   "tag": "HEXA",
+   "head": [
+    "FEAR & GREED 11",
+    "*EXTREME FEAR*"
+   ],
+   "note": "BTC ETF ASSETS ~$79.6B · ~$102.8B A MONTH AGO",
+   "say": "Fear and Greed: eleven. Bitcoin E T F assets near eighty billion, from about one hundred three a month ago.",
+   "move": "up",
+   "kto": "hexa"
+  },
+  {
+   "img": "f3.jpg",
+   "tag": "LESSON OF THE DAY",
+   "head": [
+    "NO BREAK,",
+    "*NO TRADE.*"
+   ],
+   "say": "My lesson: no break, no trade. Waiting is a position too.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "g8.jpg",
+   "tag": "WHAT I WATCH NEXT",
+   "head": [
+    "$60K WEEKLY CLOSE:",
+    "*ABOVE OR BELOW?*"
+   ],
+   "note": "🐂 ABOVE $60K · 🐻 BELOW $60K",
+   "say": "Next, the weekly close. Above sixty, or below? This is not financial advice, just data.",
+   "move": "right",
+   "kto": "szef"
+  }
+ ]
+}
