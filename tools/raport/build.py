@@ -102,7 +102,7 @@ s1 = background() + top("◉ LIVE · " + DATE) + f'''
  <div class="lbl" style="margin-top:18px;color:#fbe">{ASOF}</div></div>
 <div class="panel pm" style="top:1010px;left:60px;right:60px;padding:24px 44px;display:flex;justify-content:space-between;align-items:center">
  <div><div class="lbl" style="color:#fbe">BITCOIN</div><div class="orb" style="font-weight:900;font-size:64px">${btc[1]}</div></div>
- <div style="text-align:right"><div class="orb" style="font-weight:900;font-size:50px">{pc(btc[2])}</div><div class="lbl" style="margin-top:6px">ETH ${eth[1]} · {pc(eth[2], False)}</div></div></div>
+ <div style="text-align:right"><div class="orb" style="font-weight:900;font-size:50px">{pc(btc[2])}</div><div class="lbl" style="margin-top:6px">{eth[0]} ${eth[1]} · {pc(eth[2], False)}</div></div></div>
 <div style="position:absolute;top:800px;left:60px">{sp}</div>''' + foot()
 
 # ---------- slajd 2: newsy

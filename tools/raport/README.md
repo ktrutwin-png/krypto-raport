@@ -1,3 +1,8 @@
+# STALA LISTA AKTYWOW - karuzela 10:00 "Crypto & Gold Report" (polecenie szefa 2.12.2026)
+W data.json pole `"coins"` ZAWSZE dokladnie te 8 pozycji, w tej kolejnosci:
+BTC, GOLD (XAU/USD, cena za uncje), XRP, XLM, XDC, ALGO, HBAR, ONDO.
+Bez ETH, BNB, SOL ani innych. Slajd 1 pokazuje BTC + GOLD, slajd 3 tabele wszystkich 8. Ceny: CoinGecko/CoinMarketCap, zloto z rynku spot.
+
 # Evening crypto report (18:00 Amsterdam)
 1. Copy example_data.json to reports/YYYY-MM-DD-18/data.json and fill in fresh numbers (CoinMarketCap) and 3 verified news items.
 2. `python3 tools/raport/build.py reports/YYYY-MM-DD-18/data.json` -> slide1-3.png next to data.json.
