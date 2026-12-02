@@ -108,3 +108,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 
 - 2026-12-02 02:24 PANEL SHEFA (Mózg, zlecenie szefa po teście 022 na 232 wejściach): automatyczny SL – drugi przeskok (przy 3/4 drogi do TP) teraz na 1/4 drogi do TP zamiast 1/2. Pierwszy przeskok (połowa drogi → SL na wejście) bez zmian. Kopia panel_tg.py.bak_20261202, panel zrestartowany (PID 10780), składnia OK.
 - 2026-12-02 03:28 | Rój Hexy: IBKR złoto i Lab memy znów działają
+- 2026-12-02 05:20 | Kopia nocna: bez historii MT5, szybszy ZIP, sprząta (Z062)
