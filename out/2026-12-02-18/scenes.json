@@ -21,7 +21,7 @@
     "$60K"
    ],
    "chip": "▼ BTC $59.7K",
-   "say": "Day seven. Yesterday I asked which line breaks first. Neither did. Bitcoin slipped back under sixty.",
+   "say": "Day seven. Neither line broke. Bitcoin slipped back under sixty.",
    "move": "in",
    "kto": "szef"
   },
@@ -53,18 +53,6 @@
    "kto": "hexa"
   },
   {
-   "img": "g3.jpg",
-   "tag": "HEXA",
-   "head": [
-    "MOSCOW EXCHANGE",
-    "*CRYPTO DEBUT*"
-   ],
-   "note": "~50 BTC & ETH TRADES ON DAY ONE · REPORTEDLY",
-   "say": "The Moscow Exchange opened crypto trading. Reportedly, about fifty trades on day one.",
-   "move": "up",
-   "kto": "hexa"
-  },
-  {
    "img": "g4.jpg",
    "tag": "HEXA",
    "head": [
@@ -83,7 +71,7 @@
     "THE RANGE",
     "*IS NOT A SIGNAL*"
    ],
-   "say": "A range talks a lot and says little. I write my levels, and I wait.",
+   "say": "A range says little. I write my levels, and I wait.",
    "move": "right",
    "kto": "szef"
   },
@@ -122,7 +110,7 @@
     "*EXTREME FEAR*"
    ],
    "note": "BTC ETF ASSETS ~$79.6B · ~$102.8B A MONTH AGO",
-   "say": "Fear and Greed: eleven. Bitcoin E T F assets near eighty billion, from about one hundred three a month ago.",
+   "say": "Fear and Greed: eleven. E T F assets near eighty billion, from one hundred three a month ago.",
    "move": "up",
    "kto": "hexa"
   },
@@ -145,7 +133,7 @@
     "*ABOVE OR BELOW?*"
    ],
    "note": "🐂 ABOVE $60K · 🐻 BELOW $60K",
-   "say": "Next, the weekly close. Above sixty, or below? This is not financial advice, just data.",
+   "say": "Weekly close: above sixty, or below? This is not financial advice, just data.",
    "move": "right",
    "kto": "szef"
   }
