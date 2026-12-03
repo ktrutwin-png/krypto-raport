@@ -1,0 +1,152 @@
+{
+ "date": "03.12.2026",
+ "mood": "tense",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $54,500 ▼8.6% · ETH $1,608 ▼3.4% · GOLD $3,751 ▲2.4% · XRP $0.889 ▼5.0% · FEAR & GREED 8",
+ "licencje": "g1-g8, h1-h4: Figma generate_image gpt-image-2.5-flare (wlasne). FLUX.2 niedostepny (dzienna pula Cloudflare wyczerpana) - szef pokazany od tylu, bez twarzy.",
+ "end": {
+  "a": "Day 8.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {
+   "img": "h1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 8.",
+    "*BITCOIN*",
+    "*UNDER $55K*"
+   ],
+   "chip": "▼ BTC $54.5K",
+   "say": "Day eight. Yesterday's sixty thousand question? Bitcoin broke fifty five.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "g1.jpg",
+   "tag": "THURSDAY EVENING",
+   "head": [
+    "HEXA,",
+    "*WHAT HAPPENED?*"
+   ],
+   "say": "Hexa, what happened?",
+   "move": "left",
+   "kto": "szef"
+  },
+  {
+   "img": "g3.jpg",
+   "tag": "HEXA",
+   "head": [
+    "NSA WARNING",
+    "*ON CRYPTOGRAPHY*"
+   ],
+   "note": "REPORTEDLY: UPGRADE TO QUANTUM-SAFE SECURITY",
+   "say": "The N S A reportedly urged quantum safe encryption, fast. Selling followed.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "g2.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$54,500",
+    "*-8.6% TODAY*"
+   ],
+   "note": "LOW NEAR $52,800 · ETH -3.4% · XRP -5%",
+   "anim": {
+    "dir": "down",
+    "label": "$54.5K"
+   },
+   "say": "Bitcoin near fifty four five hundred, down eight point six percent.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "h4.jpg",
+   "tag": "THE DESK",
+   "head": [
+    "A HEADLINE",
+    "*ABOUT TOMORROW*"
+   ],
+   "say": "A headline about the future moved today's price.",
+   "move": "right",
+   "kto": "szef"
+  },
+  {
+   "img": "g4.jpg",
+   "tag": "HEXA",
+   "head": [
+    "LIQUIDATIONS",
+    "*NEARLY $2B*"
+   ],
+   "note": "FEAR & GREED 8 · EXTREME FEAR",
+   "say": "Liquidations near two billion, reportedly. Fear and greed: eight.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "h3.jpg",
+   "tag": "THE OTHER SIDE",
+   "head": [
+    "AND GOLD,",
+    "*HEXA?*"
+   ],
+   "say": "And gold?",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "g5.jpg",
+   "tag": "HEXA",
+   "head": [
+    "GOLD ~$3,751",
+    "~+2.4% TODAY~"
+   ],
+   "note": "TWO-WEEK HIGH · US JOBS DATA TOMORROW",
+   "anim": {
+    "dir": "up",
+    "label": "$3,751"
+   },
+   "say": "Up two point four, near thirty seven fifty. Jobs data tomorrow.",
+   "move": "left",
+   "kto": "hexa"
+  },
+  {
+   "img": "h2.jpg",
+   "tag": "TODAY'S LESSON",
+   "head": [
+    "RED THIS FAST",
+    "*IS LOUD*"
+   ],
+   "say": "When a chart falls this fast, I don't argue and I don't chase.",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "g6.jpg",
+   "tag": "MY RULE",
+   "head": [
+    "SMALLER SIZE.",
+    "*SAME RULES.*"
+   ],
+   "say": "Swings double, my size goes down. Same rules.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "g8.jpg",
+   "tag": "WHAT I WATCH NEXT",
+   "head": [
+    "$57K BACK",
+    "*OR $52K FIRST?*"
+   ],
+   "note": "🐂 ABOVE $57K  ·  🐻 BELOW $52K",
+   "say": "Fifty seven first, or fifty two? Not financial advice, just data.",
+   "move": "in",
+   "kto": "szef"
+  }
+ ]
+}
