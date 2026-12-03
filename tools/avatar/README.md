@@ -1,3 +1,10 @@
+> **ZAKAZ POWTARZALNOSCI SCEN (szef 3.12.2026 08:46, NAJWAZNIEJSZE):** Dni 5, 6 i 7 zaczynaly sie TAK SAMO (szef z filizanka kawy/herbaty przy oknie), potem biurko, sluchawki na stole, zapisywanie w notesie, patrzenie w obiektyw "jak do zdjecia". To zabija zainteresowanie. Od 3.12:
+> 1. PRZED wygenerowaniem/wyborem scen przeczytaj prompty z 3 poprzednich dni (`tools/avatar/d*.ps1`, ostatnie 3) i NIE powtarzaj ich motywu, kadru ani pozy.
+> 2. Scena OTWIERAJACA za kazdym razem z innej kategorii, rotacyjnie: (a) ruch/w drodze - idzie ulica w deszczu, jedzie autem/metrem, wychodzi z windy; (b) akcja przy rynku - wskazuje na hologram wykresu, rysuje linie POC na ekranie dotykowym; (c) detal - dlonie na klawiaturze, zegarek, oko w odbiciu ekranu; (d) plener - dach, most, port, park noca; (e) kontekst newsa dnia - budynek Fed, skarbiec zlota, hala gieldy, hologram Bitcoina; (f) zycie - gotuje, trening, spacer, gitara, szachy. Zapisz w logu kategorie otwarcia; nastepnego dnia inna.
+> 3. Zakazane jako otwarcie: okno + kubek. Kubek/filizanka max 1 scena na 3 filmy. Sluchawki na stole, pisanie w notesie i "pozowanie do aparatu" - max raz na tydzien.
+> 4. Szef ma byc W AKCJI (robi cos, idzie, reaguje), nie pozuje. Rozne plany: zblizenie, sredni, ogolny, z gory/z dolu, zza plecow.
+> 5. Bank scen: nie uzywaj sceny, ktora byla w ktoryms z 3 ostatnich filmow.
+
 > **SZEF NIE MA KOLCZYKOW (szef 1.12.2026 19:17):** kazdy prompt sceny z szefem MUSI zawierac "no earrings, no ear piercings, no necklaces, no rings" (WYJATEK szef 19:18: elegancki zegarek na nadgarstku mile widziany - "elegant luxury wristwatch", bez widocznego logo/marki). Przed uzyciem obejrzyj uszy na obrazie - kolczyk/czarny pasek przy uchu = wygeneruj od nowa albo nie uzywaj sceny.
 
 # AVATAR SZEFA – bohater Raportu 18:00 (szef 26.11.2026 16:02)
