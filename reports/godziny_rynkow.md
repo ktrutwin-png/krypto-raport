@@ -22,7 +22,7 @@ Bez zmiany czasu w tygodniu 30.11–4.12 (następna: 14.03.2027 USA, 28.03.2027 
 - pn 30.11: 15:45 Chicago PMI, 16:30 Dallas Fed (przemysł); noc: PMI Chin (oficjalny), CPI Niemiec (listopad), PKB Kanady Q3; koniec miesiąca.
 - wt 1.12: 16:00 JOLTS (październik); ISM przemysł (prognoza 55.2, godziny źródło nie podaje), finalny PMI S&P, wydatki budowlane.
 - śr 2.12: ADP (zatrudnienie prywatne).
-- czw 3.12: ISM usługi, wnioski o zasiłek, zamówienia fabryk, Challenger.
+- czw 3.12: 13:30 Challenger, 14:30 wnioski o zasiłek, 16:00 ISM usługi (standardowe godziny publikacji ET 7:30/8:30/10:00 wg kalendarza Siebert „econ numbers 12_01”, dodane 3.12), zamówienia fabryk.
 - pt 4.12: 14:30 NFP listopad (prognoza +90 tys., bezrobocie 4.1%, płace +0.3% m/m), wstępny Uniw. Michigan (grudzień).
 - Fed 8–9.12 (rynek wycenia podwyżkę ~92–95%); BoJ 17–18.12; USD/JPY przy 160 – strefa interwencji.
 Źródła: The Weekend Spread „The Week Ahead: November 30 to December 4” (29.11.2026, czasy ET), Univest „US Markets Week Ahead, 30 November to 4 December 2026”. Godzin ISM, ADP i ISM usługi źródła nie podają.
