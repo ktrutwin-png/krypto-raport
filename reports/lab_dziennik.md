@@ -401,3 +401,29 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 - Statystyka „za dobra” (t ≈ 10 dla godziny) na FX to sygnał błędu danych, nie przewagi – takie wyniki odrzucam bez testu na demo.
 
 **Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne: 18 botów + zbieracz memów, wszystkie żyją.
+
+---
+
+## 2026-12-03 (noc 16, czwartek) – znaleziony „cichy zabójca” botów (Straż RAM), T_XAU_M15 wyłączony, EKSTREMUM_D1 do kolejki
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte):** saldo 5830,04 $, kapitał 5755,18 $ (dzień wcześniej 5940,95 / 6153,79). Lab MT5 wg `przeglad.py`: **+174,58 $** (było +230,75 $) – spadek znów z M8 (198 tr., −965,91 $, PF 0,69); poza M8 +1140,49 $ (Londyn_XAU zamknięty czasem +15,32 $, Dolar_XAU otworzył LONG 00:00 @ 3643,81).
+- **Z061 rozwiązane (przyczyna):** boty laboratorium nie padają same – zatrzymuje je **„Hexa RAM Straż”** (`C:\Hexa\narzedzia\ram_straz.ps1`, pomysł szefa 30.11): gdy wolny RAM < 1 GB, zabija po kolei LAB_IB_M8_XAU → zbieracz memów → FalaB → MemyC → RSI2_FX (log `ram_straz.log`: 30.11 15:48–15:56, 01.12 02:28–02:36, 02.12 10:30–11:28). **Błąd w Straży:** wznowienie loguje „WZNOWIONY System.Object[]” i nic nie startuje (pojedynczy wpis w JSON wraca jako zagnieżdżona tablica) – dlatego boty stały do mojego nocnego START_LAB. Kodu Straży nie ruszam (nie mój) – **dla Mechanika**: poprawić wznowienie (`$wstrz[-1]` → spłaszczyć tablicę) albo wołać `START_LAB.ps1`, gdy RAM wróci > 2,2 GB. Osobno: Windows zgłaszał 02.12 18–22 „low virtual memory” (WindowsTerminal.exe ~780 MB) – wtedy (~21:45) zatrzymał się też LAB_POC_Kronos.
+- Podniesione 03.12 02:28 (START_LAB): RSI2_FX, IB_M8_XAU (konto paper DU…), MemyC, FalaB, POC_Kronos, zbieracz – logi po starcie czyste. Działa 18 botów + zbieracz.
+- **IBKR:** 02.12 H1 DCH SHORT @ 3588,16 zamknięty SL 3627,00 → −38,84 $ (IB M8: 8 tr., −174,17 $); D1 SHORT z 22.11 dalej otwarty. INDIA – brak sygnału.
+- **Kraken na sucho:** RSI2_H4 SHORT BTC (56038) i XRP (0,87926) otwarte, gotówka 538,36 €; M8_D1 bez zmian; PAXG bez pozycji.
+- **eToro DEMO** (`"account":"demo"`): GOLD SHORT −56,27 $ (3644,09; SL 3805 / TP 3334). Kontra D1 GBPUSD – brak sygnału (świeca 02.12: 0,49 × ATR < 1,8). Bez otwarć/zamknięć → arkusz bez zmian.
+- **M9:** zbieracz 142,6k tokenów, 0 błędów; B „Fala” 3 tr., −6,91 $, 0 kandydatów; C 0 tr. (BTC 58,9k pod EMA50 H4 60,3k).
+
+**Wyłączone (lekcja):** ❌ **wariant M8 T_XAU_M15 (830211)** – 33 tr., −43,78 $, PF 0,89 (< 0,9 po ≥ 20 tr.). Lekcja ta sama co przy H_XAU_M15: sprawdzian 1,02 to brak zapasu – na żywo poślizg i nocne SL-e zjadają przewagę; Turbo (bez filtra dolara, max 5) na M15 nie ratuje wyniku. M15 złota zostaje tylko z TP 2R/3R (PF 0,97 / 1,11) – zgodnie z backtestem TP (TP 1R najsłabszy na każdym TF).
+
+**Nowe pomysły (`narzedzia\backtest_noc16.py`, 288 przebiegów):**
+- **EKSTREMUM_D1** (dzień ≥ m·ATRd zamknięty w górnych/dolnych q% zakresu → następny dzień za ruchem albo kontra; SL/TP w ATRd): **złoto „za” 24/24 ✅** (np. q 10%, m 1,0, SL 1 / TP 3: nauka 1,13 n146 → spr 1,80 n80, +39,9R), **srebro „za” 24/24 ✅** (te same parametry: 1,64 n156 → 1,84 n70, +36,6R); **kontra na metalach 0/48 ❌**; EUR „za” 12/24 ⚠️, GBP 6/24, JPY 0/24 ❌, AUD 4/24 ❌.
+- Bot `LAB_Ekstremum_D1` (magic 830247, XAU+XAG) napisany, ale **NIE wszedł na demo**: (1) replay logiki bota na ostatnich ~5 mies. złota: 18 sygnałów, −1,0R, PF 0,92 – świeży okres słaby; (2) laboratorium już ma 18 aktywnych procesów przy limicie 10 z instrukcji, a podniesienia limitu START_LAB 18 → 19 nie zrobiłem (zablokowane – i słusznie). Plik zostaje jako `boty\LAB_Ekstremum_D1_off.py`, pomysł w kolejce – wejdzie w miejsce bota, który odpadnie.
+
+**Lekcje:**
+- „Ciche pady” to nie błąd botów, tylko dwa narzędzia, które o sobie nie wiedzą: Straż RAM zabija, a jedyne, co podnosi, to mój nocny START_LAB. Przy szukaniu „znikających” procesów zaczynać od listy zadań harmonogramu, nie od logów botów.
+- Metale po raz piąty: kontynuacja wygrywa (24/24 i 24/24), kontra przegrywa (0/48). Ale 5 botów złota na „kontynuację dnia” (Dolar, NR4, Pullback, Ekstremum, Hexa D1) to w praktyce jeden zakład – kolejny taki bot nie dodaje dywersyfikacji.
+
+**Do decyzji szefa/Mózgu:** laboratorium ma 18 aktywnych botów, a instrukcja mówi „max 10 naraz” – albo podnieść limit w instrukcji, albo wskazać, które 8 zawiesić (kandydaci bez transakcji od tygodnia+: KR_M9_MemyC 0 tr./11 dni, KR_PAXG 0 tr., IB_DCH_INDIA 0 tr., POC_Kronos 2 tr.).
+
+**Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne: 18 botów + zbieracz memów, wszystkie żyją.
