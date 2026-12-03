@@ -130,3 +130,10 @@ Treść przejrzana przed instalacją (brak pobierania z sieci, kluczy, poleceń 
 | motionsites-web-builder | faa30d5 | ODŁOŻONE – a57e6d2 to przebudowa z nowymi hostami mediów; pełny przegląd w styczniu |
 | pozostałe (threejs, 3d-*, superpowers, pskoett, vyral, trailofbits, emilkowalski, ig-*, no-ai-slop, unlazy, humanizer, bang-motion, img2threejs, taste-skill, find-skills) | – | bez zmian |
 Python botów (nie aktualizujemy bez zgody szefa): MetaTrader5, ccxt, ib_insync – brak nowych wersji; trivy 01.12: 0 HIGH/CRITICAL.
+
+## Mapa kodu – graphify (szef 3.12.2026: „myślałem, że to już dawno używane – może stąd czasem te błędy”)
+- Na serwerze: `C:\Program Files\Python312\Scripts\graphify.exe`. Mapa repo (tylko kod, bez LLM, za darmo): `C:\Hexa\mapa\graphify-out\graph.json` – 4062 węzły, 7393 powiązania (3.12.2026).
+- ZANIM zmienisz cokolwiek w tools/ albo bot/: najpierw zapytaj mapę, zamiast czytać pliki na ślepo:
+  `cd /d C:\Hexa\mapa && graphify query "<czego szukasz>" --budget 800` · `graphify explain "<funkcja/plik>"` · `graphify affected "<plik>"` (co się zepsuje, jeśli to zmienię).
+- Odświeżenie mapy po większych zmianach (Inspektor w niedzielę, ~3 min): `graphify extract C:\Hexa\roj_repo --code-only --out C:\Hexa\mapa`.
+- Dokumenty .md nie są w mapie (wymagałyby płatnego API) – zasady dalej czytamy z README.
