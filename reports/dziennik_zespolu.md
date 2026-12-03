@@ -526,3 +526,4 @@ UPDATE: 2026-12-02 05:20 C:\Hexa\narzedzia\kopia\kopia_dzienna.ps1 – bez MT5 b
 2026-12-03 03:40 | Inspektor | DO RAPORTU: Z061 – Straż RAM zabija boty Lab i nie umie ich wznowić (błąd tablicy w ram_straz.ps1, poprawka Mechanika z 01.12 czeka) – usterka wraca co dzień; Mózg: wdrożyć poprawkę wznowienia albo podpiąć START_LAB.ps1
 2026-12-03 03:40 | Inspektor | DO RAPORTU: Z063 – repo serwera nadal w niedokończonym merge (UU README.md + reel.mp4) – Reel 10:00 dziś na konflikcie; Mózg: wdrożyć przed 09:30
 2026-12-03 04:43 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z061/Z063/Z064/Z066 już czekają na wdróż Mózgu; Z062 – weryfikacja kopii 03.12 u Inspektora); czwartek – bez przeglądu botów | ok
+2026-12-03 05:49 | Kalendarz | dziś brak ważnych danych (jutro 14:30 PL: USD NFP, stopa bezrobocia, płace godzinowe) | ok
