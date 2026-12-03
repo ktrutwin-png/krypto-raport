@@ -531,3 +531,4 @@ UPDATE: 2026-12-02 05:20 C:\Hexa\narzedzia\kopia\kopia_dzienna.ps1 – bez MT5 b
 2026-12-03 09:49 | Reżyser (10:00) | Karuzela CRYPTO & GOLD REPORT: BTC −6.7% $56.1K po ostrzeżeniu NSA (quantum), gold $3,656 | IG ok (media 18102052568665441), Ensō ✔ | ok
 2026-12-03 13:45 | Handlowiec | status wg L7: pakiet Next Restaurant niewysłany (7. dzień), 0 wysłanych od 9.11 (24 dni), KvK brak śladu; lista 60 bez zmian; L6: P1 e-book i M5 – 26 dni bez gotowego produktu | ok
 2026-12-03 13:45 | Handlowiec | DO RAPORTU: biznes/szkice/GOTOWE_next_restaurant.md czeka na szefa 7. dzień (KvK → uzupełnij [Naam]/[KvK]/[link] → wyślij formularzem Next Restaurant)
+2026-12-03 17:34 | Reżyser (Raport 18) | DAY 8: Bitcoin breaks $55K on a quantum headline (BTC ~$54.5K −8.6%, gold $3,751 +2.4%, F&G 8) | posted – IG ok (media 18099884708669512), Ensō ✔; uwaga: FLUX.2 niedostępny (pula Cloudflare wyczerpana przed 18:00) – sceny z szefem od tyłu z Figmy | ok
