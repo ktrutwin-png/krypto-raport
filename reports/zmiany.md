@@ -110,3 +110,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-02 03:28 | Rój Hexy: IBKR złoto i Lab memy znów działają
 - 2026-12-02 05:20 | Kopia nocna: bez historii MT5, szybszy ZIP, sprząta (Z062)
 - 2026-12-03 03:29 | roj: dopisana Tarcza (AgentShield), stany 03.12
+- 2026-12-04 03:45 | roj: +Alarmy panelu, Tarcza po skanie
