@@ -1,35 +1,35 @@
 # Laboratorium – tabela stanu (demo / paper / virtual)
 
-Aktualizacja: 2026-12-03 01:45 UTC
+Aktualizacja: 2026-12-04 01:50 UTC
 
 | Nazwa | Platforma | Magic / clientId | Start | Transakcje (zamkn.) | Wynik | PF | Status | Backtest (spr. PF, n) |
 |---|---|---|---|---|---|---|---|---|
-| LAB_Londyn_XAU | MT5 demo 5058971085 · XAUUSD M15 | 830201 | 2026-11-18 | 6 | +234,01 $ | 4,17 (4/2) | ✅ działa (02.12 LONG zamknięty czasem +15,32 $) | 2,19 (90) |
-| LAB_Donchian_XAG | MT5 demo · XAGUSD H1 | 830202 | 2026-11-18 | 6 | +805,66 $ | 3,13 (5/1) | ✅ działa – kandydat „Silver King” (30.11 LONG z 27.11 zamknięty TP +75,98 $) | 1,50 (94) |
+| LAB_Londyn_XAU | MT5 demo 5058971085 · XAUUSD M15 | 830201 | 2026-11-18 | 7 | +269,41 $ | 4,65 | ✅ działa (03.12 LONG zamknięty czasem +35,40 $) | 2,19 (90) |
+| LAB_Donchian_XAG | MT5 demo · XAGUSD H1 | 830202 | 2026-11-18 | 7 | +876,76 $ | 3,32 | ✅ działa – kandydat „Silver King” (03.12 LONG TP +71,10 $) | 1,50 (94) |
 | LAB_Kontra_FX_off | MT5 demo · EURUSD, USDJPY M15 | 830203 | 2026-11-18 | 0 | 0,00 $ | – | ⏸️ zawieszony 21.11 (0 transakcji, slot dla M8) | 1,32 / 1,36 |
-| LAB_RSI2_FX | MT5 demo · USDJPY, GBPUSD M15 | 830204 | 2026-11-18 | 15 | +56,36 $ | 2,07 | ✅ działa – zatrzymywany przez Straż RAM (30.11, 01.12, 02.12 11:28), podniesiony 03.12 02:28 | 1,37 / 1,10 |
-| LAB_KR_RSI2_H4 | Kraken na sucho · BTC/EUR, XRP/EUR H4 | paper | 2026-11-18 | 3 (+2 otwarte SHORT BTC 56038 / XRP 0,87926 od 01.12) | +48,68 € zamknięte (gotówka 538,36 €) | 7,76 (1/2) | ✅ działa | 1,31 (9) / 1,60 (11) |
+| LAB_RSI2_FX | MT5 demo · USDJPY, GBPUSD M15 | 830204 | 2026-11-18 | 18 | +92,38 $ | 2,76 | ✅ działa (03.12: 3 tr. GBPUSD +36,02 $) | 1,37 / 1,10 |
+| LAB_KR_RSI2_H4 | Kraken na sucho · BTC/EUR, XRP/EUR H4 | paper | 2026-11-18 | 7 | +120,83 € (gotówka 620,83 €; 03.12 SHORT BTC i XRP TP +39,13 / +38,94 €) | – | ✅ działa – 0 otwartych | 1,31 (9) / 1,60 (11) |
 | LAB_IB_RSI2_AUD_off | IBKR paper · AUDUSD M15 | clientId 50 | 2026-11-18 | 0 | 0,00 $ | – | ⏸️ zawieszony 22.11 (0 transakcji w 4 dni, bez werdyktu – slot dla M9 Bot C) | 1,22 (237) |
 | LAB_ET_Kontra_D1 | eToro DEMO · GBPUSD D1 | – | 2026-11-18 | 0 | 0,00 $ | – | ⏳ brak sygnału | 2,16 (7) |
 | LAB_Luka_FX_off | MT5 demo · 4 pary H1 | 830205 | 2026-11-19 | 0 | 0,00 $ | – | ⏸️ zawieszony 24.11 (0 transakcji w 5 dni – bez werdyktu, slot dla M9 Bot B) | 1,87–4,97 |
 | LAB_Kons_H1_off | MT5 demo · USDJPY, EURUSD H1 | 830206 | 2026-11-19 | 1 | −23,51 $ | 0,00 | ⏸️ zawieszony 23.11 (1 transakcja w 4 dni, sygnały blokował limit 30% – bez werdyktu, slot dla M9 Bot A) | 1,78 (68) / 1,69 (72) |
 | LAB_NYFade_off | MT5 demo · XAU/EUR/GBP M15 | 830207 | 2026-11-19 | 0 | 0,00 $ | – | ⏸️ zawieszony 21.11 (0 transakcji – lot > limit 30%, slot dla M8) | 1,44 / 1,58 / 1,57 |
-| LAB_M8_HexaTurbo | MT5 demo · 13 aktywnych wariantów (niżej) | 830210–830228 | 2026-11-20 | 198 (+2 otwarte: HT_XAU_D1 SHORT −74,81 $, XAG M30 LONG) | −965,91 $ (PF 0,69) | 0,69 | ✅ działa – wyłączone H_XAU_M15 (02.12, PF 0,87) i **T_XAU_M15 (03.12, 33 tr., PF 0,89)** | patrz M8 |
+| LAB_M8_HexaTurbo | MT5 demo · 13 aktywnych wariantów (niżej) | 830210–830228 | 2026-11-20 | 219 (+5 otwartych, m.in. HT_XAU_D1 SHORT −168,74 $) | −830,59 $ (PF 0,75) | 0,75 | ✅ działa – wyłączone H_XAU_M15 (02.12, PF 0,87) i **T_XAU_M15 (03.12, 33 tr., PF 0,89)**; 04.12 H_XAG_M30 20 tr. PF 1,21 → zostaje | patrz M8 |
 | LAB_IB_M8_XAU | IBKR paper · XAUUSD H1/H4/D1 (Hexa, 1 oz) | clientId 51 | 2026-11-21 | 8 (02.12 H1 SHORT SL −38,84 $; otwarty D1 SHORT @ 3575,81) | −174,17 $ | 0,42 | ✅ działa – zatrzymany przez Straż RAM 02.12 10:30, podniesiony 03.12 02:28 | patrz M8 |
-| LAB_KR_M8_D1 | Kraken na sucho · BTC/ETH/XRP D1 (500 € wirt./para) | paper | 2026-11-21 | 1 (ETH DCH SL −10,85 €; otwarte SHORT BTC DCH, ETH D15) | −10,85 € + opłaty | 0,00 | ✅ działa | 1,02 / 1,09 / 1,18 |
-| LAB_KR_M9_MemyC | Kraken na sucho · DOGE/SHIB/PEPE/BONK/WIF/FLOKI EUR H4, tylko LONG | paper | 2026-11-22 | 0 | 0,00 € | – | ✅ działa (Straż RAM 02.12 11:24 → podniesiony 03.12; BTC 58,9k pod EMA50 H4 60,3k → filtr blokuje) | 1,51 (35) |
+| LAB_KR_M8_D1 | Kraken na sucho · BTC/ETH/XRP D1 (500 € wirt./para) | paper | 2026-11-21 | 2 (ETH DCH SL −10,85 €; BTC DCH zysk +7,28 €; otwarte: BTC/XRP DCH+D15 od 04.12, ETH D15) | ≈ −3,6 € | 0,67 | ✅ działa | 1,02 / 1,09 / 1,18 |
+| LAB_KR_M9_MemyC | Kraken na sucho · DOGE/SHIB/PEPE/BONK/WIF/FLOKI EUR H4, tylko LONG | paper | 2026-11-22 | 0 | 0,00 € | – | ✅ działa (Straż RAM 02.12 11:24 → podniesiony 03.12; BTC 52,9k pod EMA50 H4 59,0k → filtr blokuje) | 1,51 (35) |
 | LAB_DEX_M9_SnajperA_off | DEX Solana na papierze · nowe tokeny 15–90 min (10 $/transakcja, 500 $ wirt.) | paper | 2026-11-23 | 29 (6 otwartych zamrożonych, wycena ~65 $) | −105,14 $ (kapitał 400,22 $, −20%) | 0,15 (3/29) | ❌ WYŁĄCZONY 25.11 (≥ 20 tr., PF < 0,9); wariant A2 odrzucony na sprawdzianie | replay 3 dni: PF 0,35 (44) |
-| LAB_DEX_M9_FalaB | DEX Solana na papierze · memy ≥ 3 dni, płynność ≥ 250k, mc 5–200 mln, kupno po kapitulacji H1 (10 $/transakcja) | paper | 2026-11-24 | 3 | −6,91 $ | 0,00 | ✅ działa (Straż RAM 02.12 11:22 → podniesiony 03.12) | 1,99 (29) |
-| LAB_ET_M8_XAU_D1 | eToro DEMO · GOLD D1 | poz. 3646949765 | 2026-11-20 | 0 (1 otwarta SHORT @ 3563,87, −56,27 $ przy 3644,09) | 0,00 $ | – | ✅ SL 3805 / TP 3334 | 2,32 (69) |
-| LAB_Dyw_XAU | MT5 demo · XAUUSD H1 (dywergencja złoto–srebro) | 830230 | 2026-11-26 | 2 | +64,83 $ (TP +59,33, czas +5,50) | – (2/0) | ✅ działa | 1,15 (106), siatka 132/144 |
+| LAB_DEX_M9_FalaB | DEX Solana na papierze · memy ≥ 3 dni, płynność ≥ 250k, mc 5–200 mln, kupno po kapitulacji H1 (10 $/transakcja) | paper | 2026-11-24 | 3 (+3 otwarte: CLAUDIA, ANSEM, TROLL) | −6,91 $ | 0,00 | ✅ działa | 1,99 (29) |
+| LAB_ET_M8_XAU_D1 | eToro DEMO · GOLD D1 | poz. 3646949765 | 2026-11-20 | 0 (1 otwarta SHORT @ 3563,87, −122,07 $ przy 3737,88) | 0,00 $ | – | ✅ SL 3805 / TP 3334 | 2,32 (69) |
+| LAB_Dyw_XAU | MT5 demo · XAUUSD H1 (dywergencja złoto–srebro) | 830230 | 2026-11-26 | 3 | +119,95 $ (03.12 LONG +55,12 $) | – (3/0) | ✅ działa | 1,15 (106), siatka 132/144 |
 | LAB_KR_PAXG_LongBezSL | Kraken na sucho · PAXG/EUR H1, tylko LONG, bez SL (pomysł szefa 26.11) | paper | 2026-11-26 | 0 | 0,00 € | – | ✅ działa (dodany w innej sesji na polecenie szefa) | bt H1: 233 tr., 90% traf. |
 | LAB_IB_DCH_INDIA | IBKR paper · INDA DCH H1 (szef 26.11, Indie) | clientId 52 | 2026-11-27 | 0 | 0,00 $ | – | ✅ **wznowiony 02.12** (Gateway znów przyjmuje połączenia) | 611 tr., PF 1,84 |
-| LAB_Dolar_XAU | MT5 demo · XAUUSD H1 (złoto mocno wbrew EURUSD → następny dzień za złotem) | 830231 | 2026-11-30 | 0 (03.12 00:00 LONG @ 3643,81, SL 3610,23 / TP 3710,96) | 0,00 $ | – | ✅ działa | 1,60 (56), siatka 24/27 |
+| LAB_Dolar_XAU | MT5 demo · XAUUSD H1 (złoto mocno wbrew EURUSD → następny dzień za złotem) | 830231 | 2026-11-30 | 1 (LONG z 03.12 TP +67,15 $; 04.12 nowy LONG @ 3729,80) | +67,15 $ | – (1/0) | ✅ działa | 1,60 (56), siatka 24/27 |
 | LAB_NR4_XAU | MT5 demo · XAUUSD H1 (najwęższy dzień z 4 → wybicie następnego dnia z trendem 20 d, SL druga strona dnia, TP 3R) | 830232 | 2026-12-01 | 0 | 0,00 $ | – | ✅ działa (brak sygnału 01.12) | 2,09 (73), nauka 1,53 (153) |
-| LAB_Pullback_D1 | MT5 demo · XAUUSD + USDJPY H1 (trend D1 vs SMA50 + dokładnie 2 dni przeciw trendowi → wejście na 1. świecy dnia z trendem; XAU SL 1 / TP 3 ATRd, JPY SL 2 / TP 1 ATRd) | 830246 | 2026-12-02 | 0 | 0,00 $ | – | ✅ działa – 0 sygnałów (test --raz ok; replay 6 mies.: XAU 17 syg. +19R PF 3,37, JPY 16 syg. −0,5R PF 0,90) | XAU 2,22 (54) / JPY 1,70 (58) |
+| LAB_Pullback_D1 | MT5 demo · XAUUSD + USDJPY H1 (trend D1 vs SMA50 + dokładnie 2 dni przeciw trendowi → wejście na 1. świecy dnia z trendem; XAU SL 1 / TP 3 ATRd, JPY SL 2 / TP 1 ATRd) | 830246 | 2026-12-02 | 0 (04.12 SHORT XAU @ 3729,23, SL 3840,88 / TP 3395,93) | 0,00 $ | – | ✅ działa – pierwszy sygnał (test --raz ok; replay 6 mies.: XAU 17 syg. +19R PF 3,37, JPY 16 syg. −0,5R PF 0,90) | XAU 2,22 (54) / JPY 1,70 (58) |
 
 Wyłączone na stałe: LAB_DEX_M9_SnajperA (25.11 – 29 tr., PF 0,15); warianty M8 H_XAU_M15 (02.12 – 30 tr., PF 0,87) i T_XAU_M15 (03.12 – 33 tr., PF 0,89). Zawieszone (bez lekcji, brak danych): Kontra_FX, NYFade, IB_RSI2_AUD (22.11), Kons_H1 (23.11), Luka_FX (24.11). Kolejka (nie wszedł – limit botów): LAB_Ekstremum_D1_off (noc 16).
-Razem MT5 lab (03.12 01:27 UTC, przeglad.py): **+174,58 $** (M8 198 tr. −965,91 $ PF 0,69; POC szefa 3 tr. +3,14 $; reszta +1137,35 $); konto demo botów (trade_mode DEMO): saldo 5830,04 $, kapitał 5755,18 $; Hexa/Turbo/Indeksy – nietknięte. Aktywne: 18 botów + zbieracz memów (**uwaga: instrukcja mówi max 10 – do decyzji szefa**). 03.12: wyłączony wariant T_XAU_M15; przyczyna „cichych padów” = Straż RAM (ram_straz.ps1) + jej błąd przy wznawianiu.
+Razem MT5 lab (04.12 01:25 UTC, przeglad.py): **+529,13 $** (263 tr.; M8 219 tr. −830,59 $ PF 0,75; POC szefa 7 tr. −42,42 $; reszta +1402,14 $); konto demo botów (trade_mode DEMO): saldo 6210,90 $, kapitał 5973,18 $; Hexa/Turbo/Indeksy – nietknięte. Aktywne: 18 botów + zbieracz memów (**instrukcja: max 10 – nadal do decyzji szefa**). 04.12: werdykt H_XAG_M30 pozytywny; nowy pomysł DZIEN_TYGODNIA odrzucony (to beta trendu złota, nie efekt dnia).
 
 ## M8 – Hexa i Turbo na M15/M30/H1/H4/D1, wszystkie platformy (backtest 20.11.2026)
 
@@ -76,20 +76,20 @@ Wniosek TP: na każdym interwale TP 1R (obecne ustawienie DCH/ASIA od 10.11) daj
 
 **Wyniki na demo (stan 02.12 01:25 UTC, MT5):** H_XAU_M15 30 tr. −52,08 $ PF 0,87 → ❌ **WYŁĄCZONY 02.12**; T_XAU_M15 27 tr. −36,37 $ PF 0,90 (zostaje, na granicy); M15_TP2 / TP3 17 / 13 tr. +16,57 / +5,50 $ PF 1,13 / 1,06; M30 H/T 16 / 16 tr. −23,47 / −31,26 $ PF 0,92 / 0,90; H1 H/T 5 / 7 tr. −38,31 / −135,89 $ PF 0,68 / 0,38; H4 / H4_TP2x2 bez zmian (−279,87 / −190,95 $); XAG M30 16 tr. −32,70 $ PF 0,91; XAG H4 −81,33 $; GBP H4 3 tr. −21,62 $; JPY H1 12 tr. +1,96 $ PF 1,18. **Razem M8 MT5: 169 tr., −899,82 $, PF 0,69.** Wniosek: przewaga M15/M30 z backtestu (spr 1,01–1,28) nie przetrwała 2 tygodni na żywo – wszystkie warianty złota z ≥ 15 tr. mają PF 0,87–1,13.
 
-**Wyniki na demo (stan 30.11 01:27 UTC, MT5):**
+**Wyniki na demo (stan 04.12 01:25 UTC, MT5):**
 
 | Wariant | Magic | Zamkn. | Wynik | PF | Werdykt |
 |---|---|---|---|---|---|
-| H_XAU_M15 / T_XAU_M15 | 830210 / 830211 | **23** / **20** (+1 otw. każdy) | +35,65 / +51,23 $ | **1,12** / **1,20** | ✅ **OBA ZOSTAJĄ** (T_XAU_M15 werdykt 30.11) |
-| H_XAU_M15_TP2 / H_XAU_M15_TP3 | 830225 / 830228 | 11 / 7 | +27,72 / +43,68 $ | 1,26 / 1,99 | ⏳ |
-| H_XAU_M30 / T_XAU_M30 | 830212 / 830213 | 11 / 11 | −6,62 / −6,07 $ | 0,97 / 0,97 | ⏳ (27.11 ASIA LONG SL −54,50 $ każdy) |
-| H_XAU_H1 / T_XAU_H1 | 830214 / 830215 | 3 / 5 | +31,44 / −66,10 $ | 1,62 / 0,55 | ⏳ |
-| HT_XAU_H4 / HT_XAU_D1 / H4_TP2x2 | 830216 / 830217 / 830218 | 3 / 0 / 2 | −279,87 / – / −190,95 $ | 0,00 / – / 0,00 | ⏳ (2 zdarzenia, nie 5 transakcji) |
-| H_XAG_M30 | 830219 | 10 | +41,02 $ | 1,19 | ⏳ |
+| H_XAU_M15 / T_XAU_M15 | 830210 / 830211 | 32 / 33 | −70,03 / −43,78 $ | 0,84 / 0,89 | ❌ WYŁĄCZONE (02.12 / 03.12) |
+| H_XAU_M15_TP2 / H_XAU_M15_TP3 | 830225 / 830228 | **25** / **21** | −1,03 / +6,27 $ | 1,00 / 1,03 | ✅ zostają (na granicy) |
+| H_XAU_M30 / T_XAU_M30 | 830212 / 830213 | **21** / **23** (+1 otw. każdy) | −35,57 / +10,53 $ | 0,91 / 1,03 | ✅ zostają (H na granicy 0,9) |
+| H_XAU_H1 / T_XAU_H1 | 830214 / 830215 | 6 / 10 | −79,44 / −124,22 $ | 0,51 / 0,52 | ⏳ |
+| HT_XAU_H4 / HT_XAU_D1 / H4_TP2x2 | 830216 / 830217 / 830218 | 3 / 0 / 2 | −279,87 / – / −190,95 $ | 0,00 / – / 0,00 | ⏳ (D1 SHORT z 20.11 −168,74 $) |
+| H_XAG_M30 | 830219 | **20** (+1 otw.) | +73,00 $ | **1,21** | ✅ **ZOSTAJE** (werdykt 04.12) |
 | HT_XAG_H4 / HT_XAG_D1 | 830220 / 830221 | 2 / 0 | −81,33 $ / – | 0,00 | ⏳ |
-| HT_GBP_H4 | 830222 | 2 | −17,21 $ | 0,00 | ⏳ |
-| T_JPY_H1 | 830223 | 7 | −0,93 $ | 0,86 | ⏳ |
-| **Razem M8 MT5** | | **119** | **−418,34 $** | rdzeń 0,75 | 4 otwarte (D1 SHORT −117,04 $, M15 H/T LONG po +15,8 $, XAG M30 LONG −15,80 $) |
+| HT_GBP_H4 | 830222 | 4 (+1 otw.) | −17,23 $ | 0,20 | ⏳ |
+| T_JPY_H1 | 830223 | 17 | +3,06 $ | 1,21 | ⏳ |
+| **Razem M8 MT5** | | **219** | **−830,59 $** | 0,75 | 5 otwartych |
 
 30.11: noc 29/30.11 SL na obu M15 (−23,20 $), T_XAU_M15 doszedł do 20 tr. → zostaje. 28.11: piątek 27.11 złoto ~3680 → 3620 → 3660: SL-e M15 (−22 $ ×2), ASIA LONG na M30/H1 (−54,50 $ ×3), XAG M30 −37,35 $; TP: M15_TP2 +46,19 $, TP3 +25,66 $ (trailing). IBKR H4 D15 SL −116,93 $. 27.11: noc z 26 na 27.11 dała 2 SL-e na M15. H_XAU_M15 jako pierwszy przekroczył 20 transakcji – zostaje bez zmian.
 

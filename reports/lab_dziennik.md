@@ -427,3 +427,29 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 **Do decyzji szefa/Mózgu:** laboratorium ma 18 aktywnych botów, a instrukcja mówi „max 10 naraz” – albo podnieść limit w instrukcji, albo wskazać, które 8 zawiesić (kandydaci bez transakcji od tygodnia+: KR_M9_MemyC 0 tr./11 dni, KR_PAXG 0 tr., IB_DCH_INDIA 0 tr., POC_Kronos 2 tr.).
 
 **Najlepszy:** LAB_Donchian_XAG **+805,66 $** (6 tr., PF 3,13). Aktywne: 18 botów + zbieracz memów, wszystkie żyją.
+
+---
+
+## 2026-12-04 (noc 17, piątek) – trzeci werdykt M8 pozytywny (H_XAG_M30 zostaje), złoto +2,4% uratowało część M8, DZIEN_TYGODNIA odrzucony
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte):** saldo 6210,90 $, kapitał 5973,18 $ (dzień wcześniej 5830,04 / 5755,18). Lab MT5 wg `przeglad.py`: **+529,13 $** (było +174,58 $) – 263 zamknięte tr.; M8 219 tr. −830,59 $ PF 0,75 (było 0,69), POC szefa 7 tr. −42,42 $, reszta +1402,14 $.
+- Wczoraj złoto 3644 → ~3750 (+2,4%), srebro w górę: TP na Donchian_XAG (+71,10 $), Dolar_XAU (+67,15 $ – pierwsza transakcja, TP), Dyw_XAU (+55,12 $), Londyn_XAU (czas +35,40 $), RSI2_FX 3 × GBPUSD (+36,02 $). M8: M30 złota i XAG M30 po kilka TP.
+- **Wszystkie procesy żyją** (18 botów + zbieracz, starty z 28.11–03.12) – noc bez interwencji Straży RAM, nic nie podnosiłem.
+- Nowe wejścia 04.12 00:00: Dolar_XAU LONG @ 3729,80 i **Pullback_D1 pierwszy sygnał** – SHORT XAU @ 3729,23 (SL 3840,88 / TP 3395,93). Uwaga: oba boty złota stoją teraz w przeciwnych kierunkach (Dolar = kontynuacja dnia, Pullback = 2 dni przeciw trendowi D1).
+- Drobny błąd: LAB_POC_Kronos_DE40 dostał 03.12 14:15 `10017 Trade disabled` (DE40 na koncie demo bez handlu w tej chwili) – bez skutków, obserwuję.
+- **IBKR** (port 4002 żyje, konto DU…): D1 SHORT @ 3575,81 z 22.11 otwarty (~−160 $ przy 3738), 8 tr. −174,17 $; INDIA – brak sygnału.
+- **Kraken na sucho:** RSI2_H4 – oba SHORT-y (BTC 56038, XRP 0,87926) zamknięte TP 03.12: +39,13 / +38,94 € → gotówka 620,83 € (7 tr.). M8_D1: SHORT BTC DCH zamknięty z zyskiem (+7,28 €), 04.12 nowe SHORT-y BTC i XRP (DCH + D15), ETH D15 otwarty. PAXG – trend H4/D1 nie wzrostowy, bez wejść.
+- **eToro DEMO** (`"account":"demo"`): GOLD SHORT @ 3563,87 → **−122,07 $** (3737,88; SL 3805 już blisko). Kontra D1 GBPUSD – brak sygnału (świeca 03.12: zakres 0,95 × ATR < 1,8). Bez otwarć/zamknięć → arkusz bez zmian.
+- **M9:** zbieracz 158,8k tokenów, 0 błędów; B „Fala” – 3 nowe otwarte (CLAUDIA, ANSEM, TROLL), 3 zamkn. −6,91 $; C 0 tr. (BTC 52,9k pod EMA50 H4 59,0k).
+
+**Werdykty M8:** ✅ **H_XAG_M30 (830219) – 20 tr., +73,00 $, PF 1,21 → ZOSTAJE** (sprawdzian 1,14 – na żywo nawet lepiej). Na granicy, ale > 0,9: H_XAU_M30 21 tr. PF 0,91, TP2 M15 25 tr. PF 1,00, TP3 M15 21 tr. PF 1,03, T_XAU_M30 23 tr. PF 1,03. Wyłączonych dziś: 0.
+
+**Nowy pomysł (`narzedzia\backtest_noc17.py`, 240 przebiegów): DZIEN_TYGODNIA** – wejście na otwarciu wybranego dnia (pon–pt), kierunek long / short / trend (vs SMA20 D1) / kontra, SL 1 ATRd, TP 1 lub 2 ATRd.
+- Złoto long 10/10 ✅, short 0/10, kontra 0/10; srebro long 8/10; USDJPY long 9/10; EURUSD trend 9/10 (najlepszy czw. TP 2: nauka 1,14 → spr 1,23, n 97).
+- **Werdykt: odrzucony, bot nie powstaje.** „Long złota” działa jednakowo w każdy dzień tygodnia (spr PF 1,23–1,89) – to beta hossy złota, a nie efekt dnia; to samo USDJPY. Jedyna rzecz ponad betę: poniedziałek long na GBP/AUD (spr 1,63 / 1,48, n ~100) – za mało, by zająć slot (i tak 18/10 aktywnych).
+
+**Lekcje:**
+- Gdy wszystkie dni tygodnia dają ten sam wynik, „efekt dnia” jest złudzeniem – test musi mieć kontrolę (każdy dzień / każdy kierunek), inaczej mierzy się tylko trend rynku z okresu danych.
+- M8: przewaga na żywo przesuwa się z M15 (oba wyłączone) na M30 srebra – wolniejszy interwał i spokojniejszy instrument lepiej znoszą poślizg nocnych SL-i.
+
+**Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 18 botów + zbieracz memów, wszystkie żyją. Do decyzji szefa – bez zmian: limit 10 botów vs 18 aktywnych.
