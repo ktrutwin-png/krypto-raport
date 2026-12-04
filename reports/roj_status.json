@@ -628,9 +628,9 @@
    "ikona": "🔭",
    "tag": "Learning",
    "nazwa_en": "Morning scout",
-   "teraz_en": "Next scan: weekday morning.",
-   "teraz_pl": "Kolejny przegląd: rano w dzień roboczy.",
-   "ostatnio": "27.11 03:3x – dopisany (zadanie harmonogramu aktywne)"
+   "teraz_en": "Morning scan done: 3 setups logged, weekly accuracy reviewed. Next scan: Monday morning.",
+   "teraz_pl": "Poranny przegląd zrobiony: 3 okazje zapisane, tygodniowa trafność sprawdzona. Kolejny przegląd: poniedziałek rano.",
+   "ostatnio": "04.12 06:5x – 3 okazje (GBP/USD, złoto, BTC), 9 rozliczonych, tygodniowa trafność dopisana"
   },
   {
    "n": "Badacz",
