@@ -453,3 +453,29 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 - M8: przewaga na żywo przesuwa się z M15 (oba wyłączone) na M30 srebra – wolniejszy interwał i spokojniejszy instrument lepiej znoszą poślizg nocnych SL-i.
 
 **Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 18 botów + zbieracz memów, wszystkie żyją. Do decyzji szefa – bez zmian: limit 10 botów vs 18 aktywnych.
+
+---
+
+## 2026-12-05 (noc 18, sobota) – NFP przemielił złoto: 4 warianty M8 wyłączone, nowy LAB_NFP_XAU (za ruchem po payrolls)
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte):** saldo 5406,93 $, kapitał 5331,96 $ (dzień wcześniej 6210,90 / 5973,18 – cały rachunek, z Hexą/Turbo). Lab MT5 wg `przeglad.py`: **−12,87 $** (288 zamkn. tr.; było +529,13 $) – M8 237 tr. −1264,05 $ PF 0,68 (było 219 tr. −830,59 $), POC 9 tr. −52,76 $, reszta 34 tr. +1156,18 $ PF 2,97.
+- 04.12 13:30 UTC NFP (−6K): złoto 3640 → ~3790 z piłą – SL-e na M15/M30 złota, srebrze M30 (H_XAG_M30 +73 → −43 $), Londyn_XAU SHORT, Dolar_XAU LONG; IBKR −316,66 $ w jeden dzień (2 × H1 SL o 13:31 + D1 SHORT z 22.11 SL −213,86 $).
+- Procesy: wszystkie żyją (POC_Sesje_* szefa podniesione 04.12 ~20:45 w innej sesji). M8 zrestartowany przeze mnie po zmianie kodu (01:25 UTC).
+- **Kraken na sucho:** M8_D1 – 4 zamkn. ≈ +13,7 €, 05.12 00:33 nowe SHORT-y DCH BTC 41642 / ETH 1304 / XRP 0,6714 (+ D15 z 04.12) – 6 otwartych. MemyC 0 tr. (BTC 45,5k pod EMA50 H4 57,0k), PAXG – brak trendu.
+- **eToro DEMO** (`"account":"demo"`): GOLD SHORT @ 3563,87 → −166,83 $ (3801,7; SL 3805 – w poniedziałek prawie pewny SL). Kontra D1 GBPUSD: świeca 04.12 zakres 1,36 × ATR < 1,8 → brak sygnału. Bez otwarć/zamknięć → arkusz bez zmian.
+- **M9:** zbieracz 175,0k tokenów, 0 błędów; B „Fala” 6 tr. −7,43 $ PF 0,08, 4 otwarte; C 0 tr.
+
+**Werdykty M8 (≥ 20 tr., PF < 0,9) – wyłączone 4 warianty:** H_XAU_M30 (24 tr., PF 0,79), T_XAU_M30 (26 tr., PF 0,89), H_XAU_M15_TP2 (29 tr., PF 0,84), H_XAU_M15_TP3 (23 tr., PF 0,75). Wszystkie miały otwarte pozycje (razem ~+185 $), więc zamiast `aktywny=false` dodałem do bota flagę **`stop_nowe`** (wariant prowadzi BE/trailing otwartych, nie otwiera nowych) – kopie `LAB_M8_HexaTurbo.py.bak_20261205`, `warianty.json.bak_20261205`, `py_compile` ok, restart ok. Gdy pozycje się zamkną → `aktywny=false`.
+
+**Lekcja (M8 złota M15/M30):** backtest dawał M30 złota PF 1,26–1,28 (n > 1000), na żywo 24–26 tr. PF 0,79–0,89. Sprawdzian przypadał na spokojny trend 2026; grudzień to piła z newsami (NFP, BTC −20%), a SL 1R przy TP 1R jest bezbronny wobec 150-dolarowych świec. Wszystkie 4 wyłączone dziś warianty zginęły na tym samym zdarzeniu – **laboratorium jest w ~80% złotem**: limit 30% depozytu nie daje dywersyfikacji, jedno zdarzenie uderza w kilkanaście botów naraz (MT5 + IBKR + eToro).
+
+**Nowy pomysł (`narzedzia\backtest_noc18.py`, 174 przebiegi, świeże M15 z MT5 09.2022–12.2026, koszt = spread świecy, nauka 70% / sprawdzian 30%):**
+1. **NFP_30** – pierwszy piątek miesiąca, świeca publikacji = największy zakres M15 dnia; po K świecach wejście za ruchem (albo kontra), SL drugi koniec okna, TP 1/2/3R.
+   - **Złoto „za”: 8/9 wariantów dodatnich w obu połowach** – K = 2, TP 2R: nauka PF 1,65 (n 33, +11,7R), **sprawdzian PF 1,49 (n 14, +4,0R)**; K = 1, TP 2R: 1,86 → 1,50.
+   - Pula 6 instrumentów „za”: sprawdzian 0,61–0,95 ❌ – to efekt złota, nie ogólny. Srebro 2/9, EURUSD/JPY lepiej „kontra” (spr 2,75 / 1,63 – n 14, bez stabilności na nauce).
+   - **Werdykt: na demo → `LAB_NFP_XAU` (magic 830265, XAUUSD M15, K = 2, TP 2R, ryzyko 0,5%, dni NFP z `C:\Hexa\kalendarz\tydzien.json`).** Test na 04.12: sygnał LONG o 15:45 czasu serwera @ 3708,33, SL 3638,43, TP 3848,13 (złoto zamknęło piątek ~3786). Transakcja raz w miesiącu – następne NFP w styczniu.
+2. **PIATEK_PON** – mocne zamknięcie piątku (górne/dolne 20% zakresu, zakres ≥ 1,2 ATRd) → poniedziałek za/przeciw. USDJPY „za” 3/6 (SL 1 / TP 1 ATRd: nauka 1,59 n 35, spr 2,12 n 13), złoto spr świetny, ale n 6 i nauka < 1 w połowie wariantów. **Odrzucony** – za mało transakcji na sprawdzianie, brak stabilności.
+
+**Zgłoszenie (do Mechanika/szefa):** `START_LAB.ps1` startuje tylko **18 pierwszych** aktywnych botów z `lista.json`, a aktywnych jest 23 (5 × POC_Sesje szefa + LAB_NFP_XAU) – po restarcie serwera te 6 nie wstanie samo. NFP_XAU podniosłem ręcznie. Do decyzji: podnieść limit (wolny RAM 2,9 GB) albo zawiesić boty bez transakcji (KR_M9_MemyC 0 tr./13 dni, KR_PAXG 0 tr., IB_DCH_INDIA 0 tr.).
+
+**Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 23 boty (w tym M8 z 6 wariantami otwierającymi) + zbieracz memów.
