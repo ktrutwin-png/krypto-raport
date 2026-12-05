@@ -220,6 +220,8 @@ Każda poprawka szefa albo błąd, który wrócił ≥ 2 razy, staje się tu sta
 - 2026-12-05 – YouTube, X i Facebook są WSTRZYMANE decyzją szefa (25.11) – brak publikacji tam to nie błąd, nie zgłaszać (Z045 zamknięte) – wszyscy
 - 2026-12-05 – Push w ustawieniach zadań (Z017/Z038): przełącznika nie ma w aplikacji na telefonie; w tym tygodniu 0 pushy – zamknięte bez skutków. Gdy przyjdzie push z cichego zadania, Mózg tworzy to zadanie od nowa z notifications wyłączonymi – Inspektor, Mózg
 - 2026-12-05 – Trading szefa oceniamy TYLKO wg aktualnej metody POC / Volume Profile i reguł panelu z plan_boty.md (sekcja Bot Szefa); stare reguły z 7.11 i „skalping bez SL” są archiwum – Analityk, Mechanik, Laboratorium, Badacz
+- 2026-12-06 – Każda zmiana w jednym miejscu (nowa nazwa procesu/pliku/konta albo decyzja szefa, np. 5.12 wstrzymanie zakupów krypto) = w tym samym przebiegu przegląd promptów WSZYSTKICH zadań w list_triggers i poprawa tych, które mówią po staremu – wróciło 2× (Z043 stare nazwy Hexa/Turbo u Mechanika 24.11 i 05.12; Z070 briefing dalej „KUP BTC”) – Mózg
+- 2026-12-06 – Skrypty pracujące na repo serwera C:\Hexa\krypto-raport NIE używają „git stash/stash pop”; przed pull: commit własnych zmian albo pliki robocze poza repo – konflikt wrócił 2× (Z063: 01.12 i 05.12) – Reżyser, Mechanik, Mózg
 
 ## 🐛 BUG-HUNTER (szef 25.11.2026 „bierz”) – kontrola własnego kodu
 Skill: `.claude/skills/bug-hunter` (codexstar69/bug-hunter v3.2.1, MIT; sprawdzony – sieć tylko context7 do dokumentacji). Domyślnie TYLKO skan i raport (Hunter → Skeptic → Referee), bez edycji.
