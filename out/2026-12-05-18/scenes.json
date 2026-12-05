@@ -1,6 +1,6 @@
 {
  "date": "05.12.2026",
- "mood": "tense",
+ "mood": "gold",
  "handle": "@erl.grey83",
  "style": "news",
  "dis": "Not financial advice - real market data",
@@ -12,27 +12,141 @@
   "c": "Follow the journey"
  },
  "scenes": [
-  {"img": "h1.jpg", "tag": "THE TRADER'S DIARY", "head": ["DAY 10.", "*BITCOIN*", "*NEAR $42K*"], "chip": "▼ 17% IN 24H",
-   "say": "Day ten. Yesterday I asked: fifty five, or fifty? Fifty broke. It's Saturday, and Bitcoin sits near forty two thousand.", "move": "in", "kto": "szef"},
-  {"img": "g2.jpg", "tag": "SATURDAY NIGHT", "head": ["HEXA,", "*WHAT HAPPENED?*"],
-   "say": "Hexa, what happened today?", "move": "out", "kto": "szef"},
-  {"img": "g3.jpg", "tag": "HEXA", "head": ["BTC ~$42,200", "*-17% IN 24H*"], "chip": "▼ 29% IN 7 DAYS", "note": "LOWEST SINCE EARLY 2024 (REPORTEDLY)",
-   "say": "Bitcoin is near forty two thousand two hundred. Down about seventeen percent in a day, almost thirty in a week. Reportedly the lowest since early twenty twenty four.", "move": "in", "anim": {"dir": "down", "label": "$42,200"}, "kto": "hexa"},
-  {"img": "g1.jpg", "tag": "HEXA", "head": ["LIQUIDATIONS", "*OVER $7B*", "*IN TWO DAYS*"], "note": "QUANTUM-SECURITY FEARS CITED · FEAR & GREED 2",
-   "say": "Reports count over seven billion dollars in liquidations in two days. Quantum security fears are cited again. Fear and Greed reads two.", "move": "right", "kto": "hexa"},
-  {"img": "k.jpg", "tag": "MY SIDE OF THE DESK", "head": ["NOT HERE", "*TO GUESS*", "*THE BOTTOM*"],
-   "say": "I'm not here to guess the bottom. Hexa, and the rest of the market?", "move": "left", "kto": "szef"},
-  {"img": "g5.jpg", "tag": "HEXA", "head": ["ETH ~$1,290", "*XRP ~$0.71*"], "chip": "▼ 17% · ▼ 12%",
-   "say": "Ethereum near twelve ninety, down seventeen percent. X R P about seventy one cents, down twelve.", "move": "in", "kto": "hexa"},
-  {"img": "c1.jpg", "tag": "SAFE HAVEN?", "head": ["AND GOLD,", "*HEXA?*"],
-   "say": "And gold?", "move": "out", "kto": "szef"},
-  {"img": "g4.jpg", "tag": "HEXA", "head": ["GOLD ~$3,790", "*BARELY MOVED*"], "chip": "▲ 0.2%",
-   "say": "Gold near three thousand seven hundred ninety. Up about point two percent. Barely moved.", "move": "in", "kto": "hexa"},
-  {"img": "h2.jpg", "tag": "TODAY'S LESSON", "head": ["DRAW THE LINE", "*BEFORE*", "*YOU ACT*"],
-   "say": "My lesson. When price falls this fast, I draw my line first, then I act. Never the other way round.", "move": "left", "kto": "szef"},
-  {"img": "g6.jpg", "tag": "AFTER THE STORM", "head": ["STORMS PASS.", "*RULES STAY.*"],
-   "say": "Storms pass. Rules stay. Tonight I protect my calm, not my ego.", "move": "right", "kto": "szef"},
-  {"img": "g7.jpg", "tag": "WHAT I WATCH NEXT", "head": ["WEEKLY CLOSE:", "~ABOVE $45K~ 🐂", "*OR UNDER $40K* 🐻"],
-   "say": "Next, Sunday's weekly close. Back above forty five, or under forty? This is not financial advice, just data.", "move": "out", "kto": "szef"}
+  {
+   "img": "h1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 10.",
+    "*BITCOIN*",
+    "*NEAR $42K*"
+   ],
+   "chip": "▼ 17% IN 24H",
+   "say": "Day ten. Yesterday: fifty five or fifty? Fifty broke.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "g2.jpg",
+   "tag": "SATURDAY NIGHT",
+   "head": [
+    "HEXA,",
+    "*WHAT HAPPENED?*"
+   ],
+   "say": "Hexa, what happened?",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "g3.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$42,200",
+    "*-17% IN 24H*"
+   ],
+   "chip": "▼ 29% IN 7 DAYS",
+   "note": "LOWEST SINCE EARLY 2024 (REPORTEDLY)",
+   "say": "Bitcoin near forty two thousand. Down seventeen percent today, almost thirty this week.",
+   "move": "in",
+   "anim": {
+    "dir": "down",
+    "label": "$42,200"
+   },
+   "kto": "hexa"
+  },
+  {
+   "img": "g1.jpg",
+   "tag": "HEXA",
+   "head": [
+    "LIQUIDATIONS",
+    "*OVER $7B*",
+    "*IN TWO DAYS*"
+   ],
+   "note": "QUANTUM-SECURITY FEARS CITED · FEAR & GREED 2",
+   "say": "Over seven billion in liquidations in two days, reportedly. Fear and Greed: two.",
+   "move": "right",
+   "kto": "hexa"
+  },
+  {
+   "img": "k.jpg",
+   "tag": "MY SIDE OF THE DESK",
+   "head": [
+    "NOT HERE",
+    "*TO GUESS*",
+    "*THE BOTTOM*"
+   ],
+   "say": "I won't guess the bottom. The rest, Hexa?",
+   "move": "left",
+   "kto": "szef"
+  },
+  {
+   "img": "g5.jpg",
+   "tag": "HEXA",
+   "head": [
+    "ETH ~$1,290",
+    "*XRP ~$0.71*"
+   ],
+   "chip": "▼ 17% · ▼ 12%",
+   "say": "Ether near twelve ninety. X R P, seventy one cents.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "c1.jpg",
+   "tag": "SAFE HAVEN?",
+   "head": [
+    "AND GOLD,",
+    "*HEXA?*"
+   ],
+   "say": "And gold?",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "g4.jpg",
+   "tag": "HEXA",
+   "head": [
+    "GOLD ~$3,790",
+    "*BARELY MOVED*"
+   ],
+   "chip": "▲ 0.2%",
+   "say": "Gold near thirty seven ninety. Barely moved.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "h2.jpg",
+   "tag": "TODAY'S LESSON",
+   "head": [
+    "DRAW THE LINE",
+    "*BEFORE*",
+    "*YOU ACT*"
+   ],
+   "say": "Lesson: draw the line first. Then act.",
+   "move": "left",
+   "kto": "szef"
+  },
+  {
+   "img": "g6.jpg",
+   "tag": "AFTER THE STORM",
+   "head": [
+    "STORMS PASS.",
+    "*RULES STAY.*"
+   ],
+   "say": "Storms pass. Rules stay.",
+   "move": "right",
+   "kto": "szef"
+  },
+  {
+   "img": "g7.jpg",
+   "tag": "WHAT I WATCH NEXT",
+   "head": [
+    "WEEKLY CLOSE:",
+    "~ABOVE $45K~ 🐂",
+    "*OR UNDER $40K* 🐻"
+   ],
+   "say": "Sunday close: above forty five, or under forty? Not financial advice, just data.",
+   "move": "out",
+   "kto": "szef"
+  }
  ]
 }
