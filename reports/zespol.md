@@ -215,6 +215,9 @@ Każda poprawka szefa albo błąd, który wrócił ≥ 2 razy, staje się tu sta
 - 2026-11-29 – Po ręcznym restarcie procesu, który ma też pętlę .bat/Straż: zatrzymać stary PID i sprawdzić Get-CimInstance, że został JEDEN egzemplarz (bez sierot) – Mechanik, Mózg (Z036 → Z058 wrócił)
 - 2026-11-29 – Stan IB Gateway oceniać próbą NOWEGO połączenia API (np. connect z innym clientId), nie samym portem 4002 w stanie Listen – wraca 2× (Z032, Z056) – Mechanik, Inspektor, Strażnik, Laboratorium
 
+- 2026-12-05 – Gotowa naprawa (restart procesu, poprawka w pliku z kopią .bak, usunięcie duplikatu procesu) jest WDRAŻANA OD RAZU przez Mechanika/Mózg, bez czekania na „wdróż” szefa (szef 15.11 „naprawiaj od razu” i 5.12 „uporządkuj i napraw wszystko”). Na decyzję szefa czekają tylko: prawdziwe pieniądze, NOWE boty składające zlecenia, wydatki i nieodwracalne kasowanie danych – Mechanik, Mózg, Inspektor
+- 2026-12-05 – YouTube, X i Facebook są WSTRZYMANE decyzją szefa (25.11) – brak publikacji tam to nie błąd, nie zgłaszać (Z045 zamknięte) – wszyscy
+- 2026-12-05 – Push w ustawieniach zadań (Z017/Z038): przełącznika nie ma w aplikacji na telefonie; w tym tygodniu 0 pushy – zamknięte bez skutków. Gdy przyjdzie push z cichego zadania, Mózg tworzy to zadanie od nowa z notifications wyłączonymi – Inspektor, Mózg
 - 2026-12-05 – Trading szefa oceniamy TYLKO wg aktualnej metody POC / Volume Profile i reguł panelu z plan_boty.md (sekcja Bot Szefa); stare reguły z 7.11 i „skalping bez SL” są archiwum – Analityk, Mechanik, Laboratorium, Badacz
 
 ## 🐛 BUG-HUNTER (szef 25.11.2026 „bierz”) – kontrola własnego kodu
