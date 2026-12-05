@@ -14,6 +14,8 @@ Agenci w chmurze nie mają skilli z serwera, dlatego tu leżą ich kopie (licenc
 | `ig-reel`, `ig-caption` (serwer, 22.11) | hook mówiony + ekranowy (26 formuł, ocena hookscore.py), pierwsza linia opisu | Reżyser, Social Media |
 | `animate`, `improve-animations`, `review-animations`, `apple-design` (serwer, 29.11, emilkowalski/skills) | dokładne krzywe/czasy animacji UI, audyt i przegląd ruchu, zasady interfejsu w stylu Apple | agent strony, ORB, Reżyser (plansze HTML) |
 | `diagram-design` (serwer, 29.11) | 52 typy diagramów jako czysty HTML+SVG (architektura, przepływ, oś czasu), lokalne `self_check.py` | Mózg (/brain/), Reżyser (plansze „jak to działa”) |
+| `hallmark` (serwer, 06.12, Nutlope/hallmark) | „podłoga” przeciw wyglądowi z AI (16 twardych zasad), 50+ motywów, 21 układów; lint `node C:\Users\Administrator\.claude\skills\hallmark\scripts\sloplint.mjs <plik> --render` przed publikacją; `/hallmark audit <ścieżka>`. NIE uruchamiać `install-hook.mjs`, bez `TOGETHER_API_KEY` | agent strony, ORB, Reżyser (plansze HTML) |
+| `youtube-seo` (serwer, 06.12) | z SRT filmu: 2 tytuły, opis z rozdziałami `00:00`, JSON-LD VideoObject | Reżyser, Social Media (YouTube) |
 
 Do tego (już opisane gdzie indziej): sceny 3D `tools/3d/README.md` (rozkaz R14), `impeccable` + `design-taste-frontend` + `no-ai-slop` (serwer `C:\Users\Administrator\.claude\skills\`), rembg (wycinanie tła, serwer `C:\Hexa\grafika\.venv`).
 
