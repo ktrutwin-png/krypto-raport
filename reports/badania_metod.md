@@ -86,3 +86,48 @@ SL: ekstremum manipulacji / knot świecy wejścia / stały 2, 3, 5, 8 $; TP: POC
 - Żaden z 8 najlepszych wariantów nie utrzymał zysku na teście (PF na teście 0,49–0,92).
 - Ciasne stopy (2–3 $) najgorsze: szum złota wybija je zanim ruch dojdzie do celu.
 Werdykt: przewaga z 1. połowy to najpewniej warunki rynku (inny reżim), nie trwała cecha wzoru. Dalej: więcej historii (3+ lata) i filtr reżimu (trend dzienny, zmienność), dopiero potem ponowny test.
+
+
+## 2026-12-05 – Trend/kanały/sezonowość na H1 (XAUUSD, XAGUSD; 17 lat: 10.2009–04.12.2026) + filtr trendu D1 dla VP_RETEST
+Dane: terminal MT5 botów, H1 i D1 (~100 tys. świec H1 na rynek – pierwszy test na ponad 3 latach, obejmuje 2011, 2013, 2020 i 2022). Czas: serwer − 1 h = Amsterdam.
+Koszty na transakcję: XAU 0,40 $, XAG 0,040 $ (spread + poślizg). **Swap za noc NIE jest liczony** (ważne dla metod trendowych trzymających kilka dni). SL ma pierwszeństwo w świecy, luka przez SL = wyjście po otwarciu.
+Poza próbą (OOS) = 01.12.2025–04.12.2026; parametr wybierany tylko na danych sprzed OOS; walk‑forward kotwiczony (parametr z lat < Y, test w roku Y, 2019–2026). R = wielokrotność ryzyka; %/rok i max DD przy ryzyku 1%/transakcję.
+Skrypty: C:\Hexa\quant\badania\ (pobierz_h1.py, badacz_2026_12_05.py, badacz_1205.log, wyniki_2026-12-05.json).
+
+| Metoda | Rynek | Parametr | n (całość/OOS) | Trafność | PF całość | PF OOS | PF walk‑fwd | lat z PF>1 | Max DD | %/rok | Werdykt |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Donchian 55 H1 + trend D1 (EMA50) + trailing kanał 27** | **XAU** | **SL 2 ATR** | **953/60** | **31,1%** | **1,25** | **1,53** | **1,26** | **12/18** | **−51%** | **+9,3** | **PRZESZŁA warunkowo (DEMO, ryzyko 0,5%)** |
+| Donchian 20/55 + trend D1 (pozostałe warianty) | XAU | 20×2, 20×3, 55×3 | 1935/1873/857 | 35–37% | 1,09–1,23 | – | – | – | −46…−71% | +3,8…+6,5 | gorsze od 55×2 |
+| Donchian 55 H1 + trend D1 | XAG | SL 3 ATR | 825/51 | 31,8% | 1,01 | 1,98 | 1,05 | 9/18 | −55% | +0,2 | ODRZUCONA |
+| Keltner (EMA20 ± k·ATR) wybicie + trend D1 | XAU | k = 2,0 | 1477/87 | 33,7% | 1,12 | 1,41 | 1,21 | 10/18 | −49% | +6,0 | ODRZUCONA |
+| Keltner wybicie + trend D1 | XAG | k = 2,5 | 901/70 | 31,2% | 0,90 | 0,99 | 0,86 | 7/18 | −138% | −3,7 | ODRZUCONA |
+| Bollinger 20/2 powrót do średniej, tylko gdy ADX D1 < 20 | XAU | SL 2,5 ATR | 1644/48 | 51,0% | 0,81 | 0,64 | 0,78 | 3/17 | −157% | −8,8 | ODRZUCONA |
+| Bollinger powrót do średniej, ADX D1 < 20 | XAG | SL 2,5 ATR | 1676/71 | 49,3% | 0,54 | 1,20 | 0,58 | 1/18 | −427% | −24,5 | ODRZUCONA |
+| Sezonowość dzień tyg. × godzina (sloty z t>2,5 tylko z lat wcześniejszych) | XAU | – | 4035/232 | 42,0% | 0,73 | 1,01 | 0,81 | 2/15 | −344% | −21,4 | ODRZUCONA |
+| Sezonowość dzień tyg. × godzina | XAG | – | 3817/318 | 20,7% | 0,18 | 0,91 | 0,22 | 0/15 | – | −106 | ODRZUCONA |
+| **VP_RETEST_XAU tylko zgodnie z trendem D1 (EMA50)** | **XAU** | **brak nowego parametru** | **127/27** | **70,1%** | **1,82** | **2,51** | – | **5/5** | **−8,7%** | **+8,2** | **PRZESZŁA – filtr do VP_RETEST (Z057)** |
+| VP_RETEST_XAU przeciw trendowi D1 | XAU | – | 100/21 | 57,0% | 1,19 | 1,52 | – | 4/5 | −6,5% | +2,0 | słabsza połowa |
+
+Wnioski (1 zdanie na metodę):
+- **Donchian 55 XAU: trend‑following na złocie ma przewagę na 17 latach (PF 1,25 całość, 1,53 poza próbą, 1,26 walk‑forward), ale kosztem długich serii strat (2021–2023 PF 0,7–0,8, max DD −51R) – tylko DEMO, ryzyko 0,5%, i sprawdzić wpływ swapu.**
+- Donchian XAG: na srebrze ten sam system jest ≈ zero (PF 1,01, WF 1,05), zysk tylko w 2011, 2020 i 2025–26 – odrzucona; **uwaga dla Laboratorium: dobry wynik LAB_Donchian_XAG („Silver King”, +876 $) przypada na dobry okres srebra; w 17 latach H1 Donchian na XAG przeważnie nie zarabiał – nie zwiększać ryzyka na podstawie 7 transakcji.**
+- Keltner XAU: dubluje Donchiana, ale słabiej (PF 1,12 < 1,2 na całości) – odrzucona.
+- Keltner XAG: traci – odrzucona.
+- Bollinger MR (oba): powrót do średniej w „bocznym” rynku (ADX<20) traci w niemal każdym roku – złoto i srebro na H1 to rynki trendu, nie powrotu – odrzucona (zgodne z RSI z 3.11).
+- Sezonowość (oba): godziny „mocne” w przeszłości nie powtarzają się w kolejnych latach, a koszt zjada ruch jednej świecy (na srebrze koszt ≈ 0,5–0,8 ATR H1) – odrzucona.
+- **VP_RETEST + trend D1: wybranie tylko transakcji zgodnych z dziennym trendem podnosi PF z 1,50 do 1,82 (OOS 2,51), każdy rok > 1,1, a filtr ma stałą EMA50 (nic nie strojone) – proponujemy go jako wariant C w Laboratorium obok VP_RETEST bez filtra.**
+Uczciwie: VP_RETEST z filtrem to 127 transakcji w 4,25 roku (~30/rok) i dalej pochodzi z podziału zrobionego po obejrzeniu wyników (28.11) – dlatego tylko DEMO. Kronos na XAGUSD/BTC (kolejka szefa) – w tym przebiegu nie liczony (≈1h40 CPU na rynek, przy braku przewagi na XAU niski priorytet); zostaje w kolejce.
+
+### Gotowe reguły – DONCHIAN55_TRAIL_XAU (dla Laboratorium MT5, DEMO)
+1. Rynek XAUUSD, świece H1. Filtr: wczorajsze zamknięcie D1 > EMA50(D1) → tylko LONG; < EMA50 → tylko SHORT.
+2. Wejście: zamknięcie świecy H1 powyżej najwyższego szczytu 55 poprzednich świec H1 (LONG) / poniżej najniższego dołka (SHORT); zlecenie po otwarciu następnej świecy. Maks. 1 pozycja.
+3. SL początkowy = 2 × ATR(14) z H1 w chwili sygnału.
+4. Wyjście: trailing stop = najniższy dołek ostatnich 27 świec H1 (LONG) / najwyższy szczyt 27 świec (SHORT), przesuwany tylko w stronę zysku. Brak TP, brak wyjścia czasowego (pozycja może trzymać przez noc i weekend).
+5. Ryzyko 0,5% na transakcję (historyczny max DD −51R → ok. −25% przy 0,5%).
+6. Oczekiwania z testu: ~56 transakcji/rok, trafność ~31%, średni zysk +2,7R, średnia strata −0,96R, PF ~1,25; serie 10+ strat są normalne. Ocena po 60 transakcjach demo; dodatkowo zmierzyć realny swap.
+7. Różnica wobec obecnego DCH w Hexie: kanał 55 zamiast 20, filtr D1 EMA50 zamiast EMA100 z 4×, wyjście trailing zamiast TP 1R (TP 1R w lab_tabela był najsłabszy na każdym interwale).
+
+### Gotowe reguły – VP_RETEST_XAU wariant C (filtr trendu D1)
+Reguły 1–7 z sekcji 2026-11-28 bez zmian + warunek: LONG tylko gdy wczorajsze zamknięcie D1 > EMA50(D1), SHORT tylko gdy < EMA50. Oczekiwania: ~30 transakcji/rok, trafność ~70%, PF ~1,8, max DD ~9% przy 1% ryzyka.
+
+Następne kandydaty (kolejka): Kronos XAGUSD/BTC (szef), Donchian XAU z TP 2–3R zamiast trailingu (porównanie z Lab), wpływ swapu na Donchian XAU (dane swapu z symbol_info), VP_RETEST na złocie z M5 po uzupełnieniu historii.
