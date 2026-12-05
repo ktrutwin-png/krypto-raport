@@ -18,7 +18,7 @@ Szef rozmawia TYLKO z Claude („mózg”). Claude prowadzi agentów, uczy ich, 
 | Agent | Dział | Plan | Co robi |
 |---|---|---|---|
 | 🎬 Reżyser | Social Media (Instagram + YouTube @erl.grey83) | reports/plan_wzrostu.md | filmy i Reels wg planu wzrostu, Weekly Market Brief, wyniki zasięgów |
-| 📊 Analityk | Trading szefa (MT5, Panel Szefa, dziennik głosowy, wyzwanie 5 000 € → 1 000 000 €) | reports/plan_boty.md (Bot Szefa) | sobotnia analiza handlu szefa, reguły (3 świece, knoty, dolar), tempo wyzwania |
+| 📊 Analityk | Trading szefa (MT5, Panel Szefa, dziennik głosowy, wyzwanie 5 000 € → 1 000 000 €) | reports/plan_boty.md (Bot Szefa) | sobotnia analiza handlu szefa wg METODY POC / Volume Profile i reguł panelu (plan_boty.md, sekcja Bot Szefa – stan 5.12), tempo wyzwania |
 | 🔍 Inspektor | Kontrola CAŁEJ maszyny (MT5, eToro, IBKR, Kraken, wszyscy agenci) | reports/zgloszenia.md | codziennie przyjmuje zgłoszenia, sprawdza w środku, diagnozuje, przekazuje Mechanikowi, sprawdza naprawę |
 | 🔧 Mechanik | Naprawy + boty (Hexa, Turbo, Kraken, eToro, IB) | reports/plan_boty.md, reports/zgloszenia.md | naprawia zgłoszenia Inspektora, zdrowie i wyniki botów, testy ulepszeń |
 | 🔭 Zwiadowca | Skanery (sygnały, rynki) | reports/plan_skanery.md | jakość sygnałów, wyniki w R, filtry, nowe rynki |
@@ -109,6 +109,7 @@ WYMIANA NA LEPSZE (repo, skill, narzędzie, agent): wszystko jest połączone �
   - L6 (22.11) Kierunek vs trend tygodnia mówi więcej niż % wygranych: 2 tygodnie – wszystkie 6 przegranych = KUPNO pod prąd, SPRZEDAŻ 29/29 przy złocie −9%; 91% trafności, a KUPNO −2 407 € – to główna informacja raportu.
   - L7 (29.11) Ryzyko > trafność: 28.11 policzyłeś, że 77% trafnych dało tylko +167,79 €, bo seria 4×0,02 z 25.11 kosztowała 414 € (lot 1,6–3,9× reguły panelu) – to wzór raportu; każdy tydzień zacznij od największej pojedynczej straty i jej przyczyny.
   - L8 (29.11) „Szef vs boty” trzeci tydzień w 2 wersjach (Mechanik −1 925,88 € 21–27.11 vs dziennik_szefa.csv +167,79 € 22–27.11): w raporcie szefa jedna liczba z dziennik_szefa.csv + przypis „wersja Mechanika inna – okno/źródło”, do czasu uzgodnienia 5.12.
+  - L9 (5.12, szef) Reguły z 7.11 (3 świece, 6 świec, dolar) są NIEAKTUALNE – szef gra tylko na POC. Test tygodnia = transakcje ZGODNE vs NIEZGODNE z metodą POC (plan_boty.md), w €. Lot porównuj z lotem panelu (procent salda), nie z 0,01. Brak notatek głosowych to nie problem. Nie odkładaj testu, gdy jest ≥ 30 transakcji.
   - Narzędzie (15.11): CoinMarketCap `get_upcoming_macro_events` – „Co dalej” z datami z jednego źródła.
 - 📬 Sekretarz:
   - L1 (15.11) Maile ze słowami code/security/verify/sign-in/kod/weryfikacja/beveiliging NIGDY do kosza – do „DO RAPORTU” (Microsoft 9.11).
@@ -213,6 +214,8 @@ Każda poprawka szefa albo błąd, który wrócił ≥ 2 razy, staje się tu sta
 - 2026-11-22 – Zmiana kodu działającego procesu: w UPDATE i zmiany.md pisać „czeka na restart (Z…)”, a „działa” dopiero po restarcie i świeżym logu – Agent Skanery, Mechanik, Mózg (Z024, Z040)
 - 2026-11-29 – Po ręcznym restarcie procesu, który ma też pętlę .bat/Straż: zatrzymać stary PID i sprawdzić Get-CimInstance, że został JEDEN egzemplarz (bez sierot) – Mechanik, Mózg (Z036 → Z058 wrócił)
 - 2026-11-29 – Stan IB Gateway oceniać próbą NOWEGO połączenia API (np. connect z innym clientId), nie samym portem 4002 w stanie Listen – wraca 2× (Z032, Z056) – Mechanik, Inspektor, Strażnik, Laboratorium
+
+- 2026-12-05 – Trading szefa oceniamy TYLKO wg aktualnej metody POC / Volume Profile i reguł panelu z plan_boty.md (sekcja Bot Szefa); stare reguły z 7.11 i „skalping bez SL” są archiwum – Analityk, Mechanik, Laboratorium, Badacz
 
 ## 🐛 BUG-HUNTER (szef 25.11.2026 „bierz”) – kontrola własnego kodu
 Skill: `.claude/skills/bug-hunter` (codexstar69/bug-hunter v3.2.1, MIT; sprawdzony – sieć tylko context7 do dokumentacji). Domyślnie TYLKO skan i raport (Hunter → Skeptic → Referee), bez edycji.
