@@ -570,3 +570,4 @@ UPDATE: 2026-12-04 04:50 C:\Hexa\narzedzia\kopia\kopia_dzienna.ps1 – nowe wykl
 2026-12-05 19:20 | Inspektor | DO RAPORTU: Z043 wróciło – prompt Mechanika nadal sprawdza Hexa/Turbo po starych nazwach (launch_demo_625, state_demo_10013544792), ten sam błąd co 22 h przestoju 22.11 – Mózg: poprawić prompt trig_01QZGt2c
 2026-12-05 19:20 | Inspektor | DO RAPORTU: Z069 – 5 zadań z zakazem pushy ma włączone powiadomienia (Inspektor, Mechanik, Weekly Brief, Reel 10:00, Raport 18) + nowy Alarm XRP 0,50 € z pushem co 6 h poza listą wyjątków CISZY – Mózg: wyłączyć push w 5 zadaniach; Alarm XRP potwierdzić z szefem i dopisać wyjątek
 2026-12-05 19:20 | Inspektor | DO RAPORTU: zmiany.md – brak linii dla wdrożeń 05.12 (porządek Z042–Z066, Z059 nowe zadanie kopii, LAB_KR_FALA_D1, wyłączenie Kronos/PAXG) – Mózg: dopisać, żeby szef widział je w porannej sekcji ZMIANY
+2026-12-05 21:01 | Przygody Hexy | #3 opublikowany na IG (media 18086033543342861) | ok
