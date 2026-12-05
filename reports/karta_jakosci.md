@@ -59,3 +59,24 @@ Boty (Mechanik 28.11, 7 d): 💧 Hexa 9 tr PF 1,91 +134,66 $ | 🔥 Turbo 9 tr P
 Pule eToro (kol. B): 0 zamkniętych transakcji w 22–28.11; otwarte: GOLD Lab 3646949765, LLY ×2 bez puli (Z037c).
 Trading szefa: 136 tr, 77%, +167,79 € – szczegóły trading\analiza_szefa.log (serwer). Szef vs boty wg Mechanika (21–27.11) −1 925,88 € – inne okno/źródło niż dziennik_szefa.csv (+167,79 € 22–27.11) → do uzgodnienia (Mechanik).
 CISZA: brak dowodu pushu do szefa poza dozwolonymi; ryzyko – 3 jednorazowe zadania z „daj szefowi” przypięte do laptopa (Z048).
+
+## Tydzień 2026-12-05 (29.11–05.12)
+| Agent | Ocena | Liczba-dowód | Jedna rzecz do poprawy |
+|---|---|---|---|
+| 🔧 Mechanik | 5 | Z062 kopia nocna: 3 próby → przyczyna (zakres 87,5 tys. plików, nie tylko limit) → 5.12 kopia 33 min, ZIP 1 563 MB WYSŁANO (sprawdzone na żywo); Z061 przyczyna = Straż RAM (nie sesja DC); Z066 diagnoza IBKR Szybki/Warianty; raport miesiąca listopad | 1. poprawka Z062 (2.12) nie zadziałała – przed „naprawione” liczyć czas na pełnym zakresie, nie na skróconym |
+| 🔍 Inspektor | 4 | wyłapał, że naprawa Z062 NIE działa (3.12: ZIP urwany 1,72 GB), Z061 (boty Lab padają co noc), Z063 (repo w merge), Z066 (2 boty IBKR stoją od 28.11); 7 przebiegów | zamknięte tylko 2 (Z044, Z065) – Z062 sprawdzone przez Mechanika 5.12 czeka na zamknięcie |
+| 🔭 Zwiadowca | 5 | trafność 30 dni 27% → 32% (n=60, śr. +0,34 R; z wejściem 49%, +0,53 R); 6 shortów krypto ~+2 R przy spadku BTC 3.12 | 6 trafień = 1 zdarzenie (L10) – liczyć skorelowane okazje jako jedną |
+| 🎬 Reżyser | 3 | 7/7 dni Reel/karuzela 10:00 + Raport 18:00 z media id IG (np. 18418843768085180); IG 116 → 115 (−1), wyświetlenia Reels 51 vs 192 t/t (Metricool bez 4–5.12) | konflikt repo serwera po własnym skrypcie (Z063) – commit + pull --rebase --autostash, nie stash |
+| 💼 Handlowiec | 3 | lista 60 (bez zmian), pakiet Next Restaurant gotowy 7+ dni, 0 wysłanych od 9.11 (26 dni) | produkt P1/M5 – 26 dni bez gotowego produktu; jeden produkt do 12.12 |
+| 📬 Sekretarz / 🧹 Czyszczenie | 4 | kosz 7 dni: 0 wątków (kontrola Analityka) – nic ważnego nie usunięto | brak wpisów Sekretarza w dzienniku w tym tygodniu – dopisywać linię po każdym przebiegu |
+| ✍️ Pisarz | 5 | kronika 29.11 15:29 terminowo, ramka WYNIKI na początku (poprawka z 28.11 wykonana) | dodać liczby zgłoszeń (nowe/zamknięte/otwarte) |
+| 🧪 Laboratorium | 2 | 150 tr PF 0,69 −642,88 $ (7 d, Mechanik); 4 warianty M8 wyłączone po NFP (PF 0,75–0,89) – dobrze; LAB_Donchian_XAG +876,76 $ | wyłączać PF < 0,8 po 20 tr szybciej – nadal 150 tr na minusie |
+| 🧠 Badacz | 4 | 5.12: 5 metod (17 lat H1), przeszła DONCHIAN55_TRAIL_XAU warunkowo (Z067), filtr trendu D1 dla VP_RETEST (Z068) | – |
+| 🛰 Strażnik / Straż RAM | 2 | Straż RAM zabija boty Lab i ich nie wznawia (błąd tablicy, Z061) – usterka co noc od 30.11 | wdrożyć poprawkę wznowienia (czeka na Mózg) |
+
+Zgłoszenia: nowe 9 (Z060–Z068), zamknięte 2 (Z044, Z065), naprawione i sprawdzone na żywo 1 (Z062), otwarte 25, z tego 15 „czeka na wdróż” (Mózg) – największe wąskie gardło zespołu.
+Projekty: plan_wzrostu 30 otwartych / 8 [x] (21%, większość R6–R29 nieaktualna po „tylko IG”); plan_boty 42 [x] / 9 (82%); plan_skanery 3/3 (50%); plan_glowny 1/4; plan_hexa_os 0/5.
+Boty (Mechanik 5.12, 7 d): Hexa 9 tr PF 0,12 −212,62 $ | Turbo 11 tr PF 0,18 −242,93 $ | Lab 150 tr PF 0,69 −642,88 $ | Kraken Kelt1h 9 tr PF 0,04 | IB Skaner 0 tr. Szef vs boty (28.11–4.12): +19,74 € vs −1 014,20 €.
+Pule eToro (kol. B): 0 otwartych i 0 zamkniętych w 29.11–5.12 (ostatnie wejście 16.11 – 19 dni bez wejść).
+Trading szefa: 74 tr, 72%, +21,39 € – szczegóły trading\analiza_szefa.log (serwer).
+CISZA: brak dowodu pushu poza dozwolonymi; ryzyko – push=true w ustawieniach 6 zadań (Z017, ustawienie szefa).

@@ -551,3 +551,11 @@ UPDATE: 2026-12-04 04:50 C:\Hexa\narzedzia\kopia\kopia_dzienna.ps1 – nowe wykl
 2026-12-05 06:48 | Kalendarz | dziś brak ważnych danych | ok
 2026-12-05 09:46 | Reżyser (Karuzela 10:00) | BTC −10.8% · FLASH CRASH TO $41.6K | IG ok (media 18418843768085180), Ensō ✔ | ok
 2026-12-05 10:45 | Badacz | UPDATE: 2026-12-05 10:45 (Badacz) przetestowane: DONCHIAN55_D1 XAU/XAG, KELTNER_D1 XAU/XAG, BB_MR_ADX XAU/XAG, SEZON_GODZ XAU/XAG, VP_RETEST_XAU+trend D1 (H1 17 lat) | przeszły: DONCHIAN55_TRAIL_XAU (warunkowo, Z067), filtr trendu D1 do VP_RETEST_XAU (Z068) | odrzucone: Donchian XAG, Keltner XAU/XAG, Bollinger MR XAU/XAG, sezonowość godzin XAU/XAG | ok
+2026-12-05 12:30 | Analityk | UWAGA DLA Mechanik: Hexa/Turbo 3 straty przy NFP 4.12 (PF 7 d 0,12/0,18) – test filtra kalendarza: brak nowych wejść ±30 min od NFP/CPI/FOMC tylko w dni danych (FOMC śr. 9.12 20:00 PL); wynik do plan_boty.md „Postęp”
+2026-12-05 12:30 | Analityk | UWAGA DLA Laboratorium: 150 tr PF 0,69 −642,88 $ w 7 d – wyłączać boty PF < 0,8 po 20 tr od razu, nie po tygodniu
+2026-12-05 12:30 | Analityk | UWAGA DLA Zwiadowca: 6 trafień krypto 3.12 to jedno zdarzenie – w trafności 30 dni liczyć skorelowane okazje jako jedną (inaczej 32% jest zawyżone)
+2026-12-05 12:30 | Analityk | UWAGA DLA Inspektor: Z062 sprawdzone przez Mechanika 5.12 (kopia 33 min, 1 563 MB wysłane) – zamknąć po własnym teście 6.12
+2026-12-05 12:30 | Analityk | UWAGA DLA Sekretarz: brak linii w dzienniku zespołu od 29.11 – dopisywać wynik każdego przebiegu (kosz 7 dni: 0 wątków – ok)
+2026-12-05 12:30 | Analityk | DO RAPORTU: 15 zgłoszeń „czeka na wdróż” u Mózgu (m.in. Z061 Straż RAM zabija boty Lab co noc, Z063 repo serwera w merge, Z066 boty IBKR stoją od 28.11) – wąskie gardło zespołu
+2026-12-05 12:30 | Analityk | 🏆 AGENT TYGODNIA: Mechanik – naprawił kopię nocną serwera (Z062: 3 noce bez kopii → 33 min, 1 563 MB wysłane), znalazł przyczynę padów botów Lab (Z061); wyróżnienie: Zwiadowca (trafność 30 d 32%, n=60)
+2026-12-05 12:30 | Analityk | raport tygodnia | szef 74 tr 72% +21,39 € (4% tempa wyzwania; 3 straty −360 € w NFP), IG 115 (−1), YT 15 (0), zgłoszenia 9 nowych / 2 zamknięte / 25 otwartych, karta w karta_jakosci.md, pliki trading\ na serwerze | ok

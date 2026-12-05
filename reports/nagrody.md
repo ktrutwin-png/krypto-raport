@@ -8,8 +8,9 @@ Za 3 tytuły „Agent tygodnia” agent dostaje propozycję awansu (więcej zada
 | 2026-11-14 | 🔧 Mechanik | 6 napraw z testem przed/po (Z002: 2 fantomy → 0), przyczyna zablokowanego Turbo znaleziona w kodzie, 7 poprawek gotowych do wdrożenia | 🔍 Inspektor – 18 zgłoszeń, 8 zamkniętych po własnej weryfikacji |
 | 2026-11-21 | 🔍 Inspektor | 17 nowych zgłoszeń, 9 zamkniętych po teście na żywo; wyłapał martwe Indeksy (Z029), powrót awarii IBKR (Z032), niewdrożoną stronę (Z027) | 🔭 Zwiadowca – +2,96 R w tygodniu (śr. +0,30 R vs −0,55 R), trafność 30 dni 6% → 18% |
 | 2026-11-28 | 🔭 Zwiadowca | +5,80 R z 13 rozliczonych okazji (tydz. wcześniej +2,96 R), trafność 30 dni 19% → 27%, sam wykrył błąd czasu Twelve Data | 🔍 Inspektor – 12 zgłoszeń, wyłapał powrót Z045 i stojący ORB (Z050) |
+| 2026-12-05 | 🔧 Mechanik | naprawił kopię nocną serwera (Z062): z 3 nocy bez kopii → 33 min, 1 563 MB wysłane (sprawdzone 5.12); znalazł przyczynę padów botów Lab (Straż RAM, Z061) | 🔭 Zwiadowca – trafność 30 dni 27% → 32% (n=60), śr. +0,34 R |
 
 ## Ranking (tytuły)
 - 🔍 Inspektor: 2 (+2 wyróżnienia)
-- 🔧 Mechanik: 1
-- 🔭 Zwiadowca: 1 (+1 wyróżnienie)
+- 🔧 Mechanik: 2
+- 🔭 Zwiadowca: 1 (+2 wyróżnienia)
