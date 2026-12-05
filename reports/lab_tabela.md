@@ -22,7 +22,7 @@ Aktualizacja: 2026-12-05 02:40 UTC
 | LAB_DEX_M9_FalaB | DEX Solana na papierze · memy ≥ 3 dni, płynność ≥ 250k, mc 5–200 mln, kupno po kapitulacji H1 (10 $/transakcja) | paper | 2026-11-24 | 6 (+4 otwarte: pippin, Fartcoin, ACT, SPX) | −7,43 $ | 0,08 | ✅ działa | 1,99 (29) |
 | LAB_ET_M8_XAU_D1 | eToro DEMO · GOLD D1 | poz. 3646949765 | 2026-11-20 | 0 (1 otwarta SHORT @ 3563,87, −166,83 $ przy 3801,7) | 0,00 $ | – | ✅ SL 3805 / TP 3334 | 2,32 (69) |
 | LAB_Dyw_XAU | MT5 demo · XAUUSD H1 (dywergencja złoto–srebro) | 830230 | 2026-11-26 | 5 | +132,63 $ | 3,29 | ✅ działa | 1,15 (106), siatka 132/144 |
-| LAB_KR_PAXG_LongBezSL | Kraken na sucho · PAXG/EUR H1, tylko LONG, bez SL (pomysł szefa 26.11) | paper | 2026-11-26 | 0 | 0,00 € | – | ✅ działa (dodany w innej sesji na polecenie szefa) | bt H1: 233 tr., 90% traf. |
+| LAB_KR_PAXG_LongBezSL | Kraken na sucho · PAXG/EUR H1, tylko LONG, bez SL (pomysł szefa 26.11) | paper | 2026-11-26 | 0 | 0,00 € | – | ❌ WYŁĄCZONY 5.12 (szef: złoto na Krakenie odrzucone – koszty) | bt H1: 233 tr., 90% traf. |
 | LAB_IB_DCH_INDIA | IBKR paper · INDA DCH H1 (szef 26.11, Indie) | clientId 52 | 2026-11-27 | 0 | 0,00 $ | – | ✅ **wznowiony 02.12** (Gateway znów przyjmuje połączenia) | 611 tr., PF 1,84 |
 | LAB_Dolar_XAU | MT5 demo · XAUUSD H1 (złoto mocno wbrew EURUSD → następny dzień za złotem) | 830231 | 2026-11-30 | 2 (04.12 LONG SL) | +20,05 $ | 1,43 | ✅ działa | 1,60 (56), siatka 24/27 |
 | LAB_NR4_XAU | MT5 demo · XAUUSD H1 (najwęższy dzień z 4 → wybicie następnego dnia z trendem 20 d, SL druga strona dnia, TP 3R) | 830232 | 2026-12-01 | 0 | 0,00 $ | – | ✅ działa (brak sygnału 01.12) | 2,09 (73), nauka 1,53 (153) |
