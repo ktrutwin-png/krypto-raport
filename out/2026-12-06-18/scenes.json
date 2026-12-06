@@ -30,7 +30,7 @@
    "say": "Big green day, extreme fear. The market changed its mood. My rules didn't.", "move": "out", "kto": "szef"},
   {"img": "s11.jpg", "tag": "WHAT I WATCH NEXT", "head": ["TONIGHT:", "*THE WEEKLY*", "*CANDLE CLOSES*"],
    "say": "Tonight the weekly candle closes. That close matters more than today's jump.", "move": "left", "kto": "szef"},
-  {"img": "s12.jpg", "tag": "YOUR CALL", "head": ["$50K 🐂", "*OR $40K 🐻*", "*FIRST?*"],
+  {"img": "s12.jpg", "tag": "YOUR CALL", "head": ["$50K", "*OR $40K*", "*FIRST?*"],
    "say": "So, fifty thousand first, or forty? Tell me below. This is not financial advice, just data.", "move": "in", "kto": "szef"}
  ]
 }
