@@ -90,27 +90,28 @@ WYMIANA NA LEPSZE (repo, skill, narzędzie, agent): wszystko jest połączone �
 
 ## LEKCJE AGENTÓW BEZ WŁASNEGO PLANU (📚 Nauczyciel dopisuje co tydzień – czytaj swoją część przed pracą)
 - 🔍 Inspektor:
-  - L1 (15.11) Weryfikacja w środku działa (tydz. 21.11: 9 zamkniętych po teście na żywo) – przed „zamknięte” zawsze 2 niezależne dowody (plik + proces/produkcja na żywo).
+  - L1 (15.11, akt. 6.12) Przed „zamknięte” zawsze 2 niezależne dowody: plik + PRODUKCJA na żywo (proces z nowym PID/czasem startu, wdrożona strona). „Naprawione w repo” ≠ działa: Z015, Z027, a 6.12 Z071 – plik zmieniony, proces skanera z 5.12 → wyłapane w 3 min. Trzymaj.
   - L2 (15.11) Po każdym restarcie serwera porównaj procesy z testy_agenta\lista_serwer.txt + Kraken Pro (Z021 złapany ~5 h po restarcie).
   - L3 (15.11, akt. 29.11) Ten sam problem = jedno zgłoszenie z licznikiem: push wbrew CISZY dał 3 osobne (Z004, Z017, Z038), IB Gateway 3 (Z010, Z032, Z056), podwójny Księgowy 2 (Z036 → Z058) – przy powrocie otwórz STARY numer z „wrócił ×N”, nie nowy.
-  - L4 (15.11) „Naprawione” w repo sprawdzaj na PRODUKCJI (Z015, Z027).
+  - L4 (6.12) „Naprawione – do sprawdzenia” ma pierwszeństwo przed nowymi inspekcjami i zamykasz je w 24 h: tydz. 29.11–5.12 – 9 nowych, 2 zamknięte; Z062 sprawdzony przez Mechanika 5.12 (33 min, 1 563 MB) czekał na Twój test. Twoja kontrola 3.12, że 1. poprawka Z062 NIE działa (ZIP urwany 1,72 GB), to wzór – test po pierwszym prawdziwym przebiegu.
   - L5 (22.11) Usterka, która wraca → najpierw log aplikacji, potem diagnoza: Z032 pierwsza diagnoza „brak autorestartu” była błędna, przyczyna w logu Gateway (java zawieszona przed oknem przy rozłączonym RDP).
   - L6 (29.11) Lista otwartych zawsze z reports/zgloszenia.md, nie z poprzedniej linii dziennika: 29.11 00:35 w otwartych jest Z042, zamknięte przez Ciebie 24.11 19:25. „Czeka na wdróż” (29.11: Z048, Z050, Z054, Z055 + Z056, Z058, Z059) podawaj jedną linią z liczbą dni czekania każdego.
   - L7 (29.11) Kontrola publikacji wyłącznie na platformie (Z046): 3 filmy YT „ok” bez wysyłki (Z045) przepuszczone 24–25.11; od tej reguły 0 przepuszczonych – trzymaj (media id / status providera).
   - L8 (29.11) Zdrowie usługi = odpowiedź, nie port: Z056 – port 4002 Listen, Gateway głuchy >24 h, wykryłeś to Ty, strażnik nie. Przy każdej usłudze sieciowej (IB Gateway, panel, rdzeń 8774) test prawdziwego połączenia.
   - Narzędzie (15.11): Vercel `get_runtime_errors` / `get_deployment` – dowód, że wdrożona wersja strony = commit z naprawą.
   - Narzędzie (29.11): skill `desktop-commander:computer-health-check` (darmowy, tylko odczyt) – w niedzielnej pełnej kontroli: dysk/RAM/procesy serwera; Z053 (dysk C pełny 28.11) wyszedł dopiero z błędów botów. Nic nie sprząta – wynik i zgłoszenie dla Mechanika.
+  - Narzędzie (6.12): `skillspector` (serwer C:\Hexa\narzedzia\skillspector\.venv\Scripts\skillspector.exe, od 6.12, darmowy, lokalny) – przy KAŻDEJ inspekcji nowych skilli (Zwiadowca skilli, Aktualizator): `skillspector scan <skill> --no-llm`, wynik (kod, czas, znalezione skrypty) w linii INSPEKCJA UPDATE. 6.12 youtube-seo: 46 s, kod 0 – tak ma wyglądać każda kontrola, nie samo liczenie plików .md.
 - 📊 Analityk:
   - L1 (15.11) Karta jakości z liczbą-dowodem przy każdej ocenie – trzymane 2/2 tygodnie; łączenie faktów z różnych agentów (Jotform ↔ IG, Strażnik ↔ CISZA 21.11) to Twoja najmocniejsza strona.
   - L2 (15.11) Do Top 5 rynków tylko rzeczy ze źródłem (7.11 HK50 „NIEZWERYFIKOWANE” – weź następny potwierdzony ruch).
   - L3 (15.11) Raport szefa: na górze max 3 decyzje do podjęcia, reszta DO RAPORTU zbiorczo z licznikiem.
   - L4 (15.11, akt. 22.11) A1: kolumna koszyk działa, 0 transakcji PanelTG od 9.11 – przy n=0 jedna linijka, nie analiza.
-  - L5 (22.11) Przy każdej liczbie handlu szefa podaj okno, walutę i „zamknięte/otwarte”: 21.11 dwie wersje tygodnia (Mechanik 39 tr −2 362 $, Ty 33 tr +1 604 €) – dobrze wyłapane; szef ma dostać jedną.
+  - L5 (22.11, akt. 6.12) Przy każdej liczbie handlu szefa: okno dat, waluta, tylko zamknięte, źródło = dziennik_szefa.csv. Rozjazd z Mechanikiem zmalał (5.12: Ty 29.11–5.12 +21,39 € vs Mechanik 28.11–4.12 +19,74 € – różnica = okno, nie metoda); w raporcie jedna liczba + okno, bez drugiej wersji.
   - L6 (22.11) Kierunek vs trend tygodnia mówi więcej niż % wygranych: 2 tygodnie – wszystkie 6 przegranych = KUPNO pod prąd, SPRZEDAŻ 29/29 przy złocie −9%; 91% trafności, a KUPNO −2 407 € – to główna informacja raportu.
-  - L7 (29.11) Ryzyko > trafność: 28.11 policzyłeś, że 77% trafnych dało tylko +167,79 €, bo seria 4×0,02 z 25.11 kosztowała 414 € (lot 1,6–3,9× reguły panelu) – to wzór raportu; każdy tydzień zacznij od największej pojedynczej straty i jej przyczyny.
-  - L8 (29.11) „Szef vs boty” trzeci tydzień w 2 wersjach (Mechanik −1 925,88 € 21–27.11 vs dziennik_szefa.csv +167,79 € 22–27.11): w raporcie szefa jedna liczba z dziennik_szefa.csv + przypis „wersja Mechanika inna – okno/źródło”, do czasu uzgodnienia 5.12.
-  - L9 (5.12, szef) Reguły z 7.11 (3 świece, 6 świec, dolar) są NIEAKTUALNE – szef gra tylko na POC. Test tygodnia = transakcje ZGODNE vs NIEZGODNE z metodą POC (plan_boty.md), w €. Lot porównuj z lotem panelu (procent salda), nie z 0,01. Brak notatek głosowych to nie problem. Nie odkładaj testu, gdy jest ≥ 30 transakcji.
+  - L7 (29.11, potw. 6.12) Ryzyko > trafność – zacznij tydzień od największych strat i ich przyczyny: 28.11 seria 4×0,02 = 414 €; 5.12 trzy straty w 1. godzinie NFP (16:00: 19 tr, −247,7 €) zjadły 53 wygrane. Ta linia to najcenniejsze zdanie raportu – trzymaj na samej górze.
+  - L9 (5.12 szef, akt. 6.12) Reguły z 7.11 (3 świece, 6 świec, dolar) są NIEAKTUALNE – szef gra tylko na POC. 5.12 nadal liczyłeś (a)/(c) – pomiń tę sekcję. Test tygodnia = transakcje ZGODNE vs NIEZGODNE z POC w € (5.12: przeciw POC 37 tr 84% +223,60 € vs zgodnie 37 tr 59% −202,21 € – 2. tydzień z rzędu; przy 3. tygodniu podaj szefowi wprost jako wniosek). Lot porównuj z lotem panelu (procent salda).
   - Narzędzie (15.11): CoinMarketCap `get_upcoming_macro_events` – „Co dalej” z datami z jednego źródła.
+  - Narzędzie (6.12): skill `pre-trade-discipline-gate` (serwer C:\Users\Administrator\.claude\skills, od 1.12, tylko lokalne pliki, nie składa zleceń) – rejestr zatwierdzonych zasad + miesięczny raport przestrzegania. Użyj jego układu do testu L9: zasada „wejście zgodne z POC” + „brak wejść ±30 min od NFP/CPI/FOMC”, każda transakcja z dziennik_szefa.csv oznaczona zgodna/niezgodna, wynik w € – w miesięcznym raporcie 2.01.
 - 📬 Sekretarz:
   - L1 (15.11) Maile ze słowami code/security/verify/sign-in/kod/weryfikacja/beveiliging NIGDY do kosza – do „DO RAPORTU” (Microsoft 9.11).
   - L2 (15.11, akt. 29.11) Wypisy nie działają: 22–28.11 wypisano 0 (przeglądarka tylko na laptopie – Z041), a etykiety Gmail (`create_label` + `label_thread`) nadal nieużyte → od 30.11 nie próbuj wypisów; nadawca reklam po 2. powrocie = etykieta „reklamy”, raz w tygodniu jedna linia DO RAPORTU „reklamy: N nadawców (lista)”, nie codziennie „wypisano: 0”.
@@ -118,11 +119,12 @@ WYMIANA NA LEPSZE (repo, skill, narzędzie, agent): wszystko jest połączone �
   - L4 (15.11) Seria >5 maili z jednego narzędzia w dniu = pytanie „co to uruchomiło?” (Jotform 8.11 → auto-odpowiedzi IG).
   - L5 (22.11, potw. 29.11) Od 22.11 kosz robi tylko 🧹 Czyszczenie 07:17 (Z039) – Ty nie przenosisz do kosza, tylko oznaczasz i zgłaszasz; wpis „kosz: N” zastąp „oznaczone: N”. Kontrola Analityka 28.11: 0 ważnych wątków w koszu – działa.
   - L6 (29.11) Twoje najcenniejsze znaleziska to płatności i logowania (odrzucona płatność ElevenLabs 23.11, Link.com i OpenAI) – te dawaj na górę DO RAPORTU z datą; ponaglenie tej samej sprawy tylko jako „N. dzień” (L3).
+  - L7 (6.12) Przebieg bez linii w dzienniku zespołu nie istnieje: 29.11–5.12 – 0 Twoich wpisów (Analityk 5.12), więc karta nie miała czego ocenić. Po KAŻDYM przebiegu jedna linia: `oznaczone: N | DO RAPORTU: N (płatności/logowania na górze) | ok`, nawet gdy wszystko = 0.
 - ✍️ Pisarz (tylko kronika zespołu):
   - L1 (15.11) Kronika terminowa 3/3 tygodnie i oparta na dzienniku – trzymaj.
   - L2 (15.11, akt. 22.11) Kronika 22.11: Handlowiec i Nauczyciel już są (poprawa), brakuje 📬 Sekretarza, 🧪 Laboratorium, 🛰 Strażnika i 🛡️ Tarczy – przed oddaniem lista agentów z roj_status.json, każdy = min. 1 zdanie z liczbą.
-  - L3 (22.11, potw. 29.11) Zgłoszenia jedną liczbą „nowe / zamknięte / otwarte” – w kronice 29.11 jest (18/18/18), ramka WYNIKI też – trzymaj.
-  - L4 (29.11) Kronika 29.11 nadal bez 📬 Sekretarza, 🛰 Strażnika (23.11 wykrył stojące Hexa+Turbo bez pushu – ważne) i 🛡️ Tarczy (L2). Liczby sprawdzaj przed commitem: 29.11 potrzebna była poprawka liczby botów Laboratorium (commit 989f219) – policz z lab_dziennik.md/roj_status.json, zanim napiszesz.
+  - L3 (22.11, akt. 6.12) Zgłoszenia jedną liczbą „nowe / zamknięte / otwarte” – w kronice 29.11 było (18/18/18), w kronice 6.12 zabrakło (karta 5.12 o to prosiła; liczby: 9 nowych / 2 zamknięte / 25 otwartych z karta_jakosci.md). Wpisz w ramkę WYNIKI.
+  - L4 (29.11, akt. 6.12) 3. tydzień z rzędu bez 📬 Sekretarza, 🛰 Strażnika i 🛡️ Tarczy (kronika 6.12: 0 wzmianek). Przed commitem: lista agentów z roj_status.json → każdy min. 1 zdanie z liczbą; gdy agent nie ma wpisu w dzienniku, napisz to wprost („Sekretarz: brak wpisów w tygodniu”) – to też informacja. Liczby sprawdzaj przed commitem (29.11 poprawka 989f219).
 
 ## Wspólne zasady współpracy
 - Każdy agent po każdym przebiegu dopisuje JEDNĄ linijkę do reports/dziennik_zespolu.md: `RRRR-MM-DD HH:MM | Agent | co zrobił | wynik/liczby | problem lub „ok”` (git pull --rebase, commit, push).

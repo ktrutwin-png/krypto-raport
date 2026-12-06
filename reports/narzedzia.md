@@ -52,3 +52,11 @@ Wszystkie klucze szefa: C:\Hexa\sejf\ na serwerze, spis w SPIS.md (bez wartości
 - skill desktop-commander:computer-health-check (darmowy, tylko odczyt) | dysk/RAM/procesy serwera raz w tygodniu – po Z053 (dysk C pełny 28.11) | 🔍 Inspektor (niedziela), 🔧 Mechanik (sobota) | 29.11.2026
 - Pozostałe nowe skille z 29.11 (animate, apple-design, diagram-design, humanizer) – humanizer już w zespol.md; animate/apple-design/diagram-design bez realnego zadania przy zamrożonych formatach – nie przydzielone (zasada „mało, ale najlepsze”).
 - WebSearch 29.11 (Freqtrade, Instagram Reels): brak nowego darmowego narzędzia z realnym zyskiem – 0 propozycji DO RAPORTU w tym tygodniu.
+
+## Przegląd Nauczyciela 06.12.2026 (nazwa | do czego | komu | od kiedy)
+- skill drawdown-circuit-breaker (serwer, Aktualizator 1.12, lokalny, nie handluje) | wzór „bezpiecznika” – policzenie reguły zawieszenia wariantu (PF<0,8 po ≥20 tr) i serii strat Hexa/Turbo na historii | 🔧 Mechanik (L14, L5) | 06.12.2026
+- skill pre-trade-discipline-gate (serwer, Aktualizator 1.12, lokalny) | rejestr zasad + raport przestrzegania – transakcje szefa zgodne/niezgodne z POC i „bez wejść ±30 min od NFP/CPI/FOMC” | 📊 Analityk (L9) | 06.12.2026
+- skillspector (C:\Hexa\narzedzia\skillspector\.venv, Zwiadowca skilli 6.12, lokalny) | statyczny skan każdego nowego skilla przed „ok” | 🔍 Inspektor | 06.12.2026
+- Pozostałe nowe z 1.12/6.12 (crypto-regime-analyzer, playwright-cli, web-design-guidelines, social, hallmark, youtube-seo) – bez realnego zadania przy zamrożonych formatach i wstrzymanym YT; nie przydzielone.
+- PROPOZYCJA (DO RAPORTU): wbudowany asystent AI Instagrama do analizy Reelsów (IG, od 10.2026, w aplikacji, bez instalacji i kosztów) | szef raz w tygodniu pyta go o Diary 18:00 w teście 3 – druga opinia do werdyktu Laboratorium 13.12 | 🎬 Reżyser, 🧪 Laboratorium | koszt 0 (tylko aplikacja szefa). Źródło: petapixel.com 01.10.2026.
+- WebSearch 06.12 (Freqtrade): brak nowego wydania z realnym zyskiem dla Kelt1h/Ema4h – 0 propozycji.

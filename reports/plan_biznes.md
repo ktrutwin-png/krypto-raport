@@ -39,10 +39,10 @@ Zasada: agenci PRZYGOTOWUJĄ (oferty, produkty, szkice wiadomości); szef wysył
 - L1 (15.11, potw. 19.11) Handlowiec: nowe firmy tylko z publicznym kanałem (Fresha/Treatwell/IG/formularz) – 19.11 +10 firm, wszystkie z kanałem; 9 bez kanału „pominięte”. Trzymaj.
 - ~~L2 (15.11) Reel-przykład na początku przebiegu~~ – zadziałało: 16.11 „dagmenu” (16,5 s) i 19.11 warsztat (17,2 s). Zasada zostaje: brakujący element oferty robisz jako pierwszy.
 - L3 (15.11) Handlowiec: każda cena/pakiet ze źródłem i datą (Searchlab/FlowHunt) – oferta oceniona 4/5.
-- L4 (15.11, akt. 29.11) Pisarz/e-book P1: otwarty 22 dni bez startu (brak biznes/ebook/) – zacznij od spisu treści (8–10 tytułów po 1 linijce) w jednym przebiegu, lekcja 1 w następnym.
+- L4 (15.11, akt. 6.12) Pisarz/e-book P1: otwarty 29 dni bez startu (brak biznes/ebook/), Handlowiec liczy zwłokę 26 dni (3.12) – zacznij od spisu treści (8–10 tytułów po 1 linijce) w jednym przebiegu, lekcja 1 w następnym; karta 5.12: jeden produkt do 12.12.
 - L6 (22.11) Handlowiec: „produkty 2–5 niegotowe” powtórzone w 4/4 przebiegach – to nie Twoja blokada (M5 Mechanik, P1 Pisarz); pisz raz w tygodniu z liczbą dni zwłoki.
 - ~~L5 (22.11) Jeden pakiet „gotowe do wysłania”~~ – zrobione 26.11 (GOTOWE_next_restaurant.md, 1 linia DO RAPORTU). Zostaje jako wzór: następny pakiet dopiero, gdy ten wyjdzie.
-- L7 (29.11) Zasada główna szefa (26.11: „czy to zbliża do życia z tradingu w 2027?”): lista 60 firm, 1 pakiet gotowy, 0 wysłanych od 9.11 → nie rozbudowuj listy ponad 60 i nie rób nowych Reeli-przykładów, dopóki pierwszy pakiet nie wyjdzie; przebieg = sprawdzenie, czy szef wysłał/KvK + jedna linia statusu z liczbą dni czekania.
+- L7 (29.11, potw. 6.12) Zasada główna szefa (26.11: „czy to zbliża do życia z tradingu w 2027?”): lista 60 firm, 1 pakiet gotowy, 0 wysłanych od 9.11 → nie rozbudowuj listy i nie rób nowych Reeli-przykładów, dopóki pierwszy pakiet nie wyjdzie; przebieg = sprawdzenie, czy szef wysłał/KvK + jedna linia statusu z liczbą dni czekania. Stosowane 2/2 przebiegi (30.11, 3.12: „7. dzień”) – trzymaj, krótko.
 
 ## Lista oczekująca: publiczne repo marki (decyzja szefa 13.11.2026)
 - Idea: oddać społeczności coś w zamian — publikować wybrane narzędzia jako open source pod marką Erl.grey83.

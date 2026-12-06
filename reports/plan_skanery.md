@@ -10,7 +10,7 @@ Mózg (Claude) wydaje rozkazy i kontroluje wyniki; agent odpowiada za wykonanie.
 - [ ] Z4 (9.11, PILNE) Fałszywy sygnał: 9.11 17:05 skaner_dzienny wysłał „SPRZEDAŻ USDJPY (DON) – cena przebiła minimum z 55 dni (152.888)”, a cena była ~158.16 (minimum NIE przebite). Znajdź przyczynę (warunek DON, indeksy świec, dane D1 z MT5, tekst powodu), dopisz test, który by to złapał, i zgłoś poprawkę Mechanikowi przez Inspektora. Do czasu naprawy – sygnały DON z dopiskiem „do weryfikacji”. Szef: „zapisać w dzienniku agenta, który był za to odpowiedzialny”.
 - [x] Z3 (7.11) Po każdym przebiegu jedna linijka w reports/dziennik_zespolu.md.
 ## LEKCJE (📚 Nauczyciel dopisuje co tydzień – czytaj przed pracą i stosuj)
-- L1 (15.11, akt. 29.11) R okazji z wejściem raportuj osobno od „brak wejścia” – działa: 30 dni n=41, trafność 27%, z wejściem n=24: 46%, +0,31 R; tydzień 22–28.11 +5,80 R (agent tygodnia). Trzymaj.
+- L1 (15.11, akt. 6.12) R okazji z wejściem raportuj osobno od „brak wejścia” – działa: 30 dni n=60, z wejściem n=39: 49%, +0,53 R (4.12). Trzymaj.
 - L2 (22.11, potw. 29.11) Strefa bliżej ceny działa: 16–20.11 8 z 19 bez wejścia → 27.11 tylko 1 z 7 rozliczonych bez wejścia (+0,19 R). Zostaje ≤0,3 ATR (wstępne, n=7).
 - L3 (15.11, potw. 22.11) Tylko „z trendem” (D1 pod/nad SMA20/50/200): od 11.11 trafność 26%, +0,35 R vs 30 dni łącznie 18% – trzymaj.
 - L4 (15.11) Skala pewności nie kalibruje (obie „3” z 9.11 = −1 R). Co piątek tabela pewność → wynik; jeśli 3 nie bije 2 przy n≥10, zmień kryteria.
@@ -18,8 +18,9 @@ Mózg (Claude) wydaje rozkazy i kontroluje wyniki; agent odpowiada za wykonanie.
 - L6 (15.11, akt. 22.11) Decyzje o CFG skanera D1 tylko z rankingu historii: XAU SMA +1,65 R (n79), XAG SMA +0,94 R; usunięty USDJPY DON short; 22.11 filtr zmienności F4 dla US30 RSI2 +0,103 → +0,147 R (n84, obie połowy lepsze, Z040). sygnaly_wyniki.csv n=3 – za mało na wnioski.
 - L7 (15.11) Każdy warunek wybicia na ticku najpierw waliduje tick (ask>0, ask≥bid, spread ≤0,5%) – fantom USDJPY 9.11 (Z002).
 - L8 (22.11) Serie „Authorization failed” MT5 (9× 17–21.11) same wracają w 2–8 min – to MetaQuotes-Demo, nie BŁĄD; „BŁĄD:” w dzienniku dopiero przy przerwie > 15 min.
-- L9 (29.11) Czas źródła sprawdzaj drugim źródłem przed każdą tabelą godzin: Twelve Data 1h dawało UTC+11 (Z044, wykryte przez Ciebie na Yahoo) – tabele z 23.11 do przeliczenia 30.11; okno 14–17 (n=21, +0,33 R) potwierdź dopiero po przeliczeniu.
-- L10 (29.11) Sygnały skanera D1 na skorelowanych indeksach = jedno ryzyko: US500 RSI2 i US30 RSI2 z 17.11 oba −1,0 R tego samego dnia (23.11); sygnaly_wyniki.csv n=3, śr. −0,47 R. W raporcie licz je jako 1 zdarzenie; filtr „max 1 indeks US naraz” to HIPOTEZA do backtestu (bt_ranking), zmiana CFG tylko przez Z-zgłoszenie (wstępne, n=2).
+- L9 (29.11, potw. 6.12) Czas źródła sprawdzaj drugim źródłem przed każdą tabelą godzin: Twelve Data 1h dawało UTC+11 (Z044); po przeliczeniu na Yahoo 1h okno 14–17 się utrzymało (z wejściem 57%, +0,69 R, n=21, 2.12) – Z044 zamknięte. Reguła zostaje dla każdego nowego źródła.
+- L10 (29.11, akt. 6.12) Skorelowane sygnały = JEDNO zdarzenie, także w okazjach: 6 shortów krypto ~+2 R z 3.12 10:00 podbiło trafność 30 dni z 25% do 32% (Analityk 5.12: zawyżone); US500+US30 RSI2 z 17.11 oba −1 R 23.11. W trafności i R licz grupę z jednego ruchu/dnia jako 1 (podaj obie liczby: surową i „po zdarzeniach”). Filtr „max 1 indeks US naraz” – nadal HIPOTEZA do bt_ranking.
+- L11 (6.12) „Działa po restarcie” piszesz dopiero, gdy PID skanera się zmienił: 6.12 UPDATE Z071 mówił „działa po restarcie”, a proces był z 5.12 12:45 (Inspektor, 3 min później) – i godzina wpisu 14:40/14:45 była późniejsza niż commit 14:19. Do restartu status „czeka na restart (Z0xx)”; godzina wpisu = godzina z zegara serwera.
 
 ## UMIEJĘTNOŚCI I NARZĘDZIA (🔭 Zwiadowca)
 - Narzędzia: skanery na laptopie (skaner_dzienny.py, ib_skaner.py), sygnaly_wyniki.csv, MT5 historia, Twelve_Data.
