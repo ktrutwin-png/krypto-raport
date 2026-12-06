@@ -20,3 +20,10 @@
 - Klucz: rsi2-filtr-zmiennosci
 - Powtórzenia: 1
 - Status: nowy
+
+### L-20261206-01 [skaner] „Lot na 1%: 0.0” przy szerokim SL to nie błąd skanera
+- Co się stało: sygnał USDJPY DON 1.12 podał „Lot na 1% (1245): 0.0” – SL 2.971 (≈297 pipsów) × 1 lot ≈ 1850 $, a 1% konta = 12,45 $ → 0.0067 lota, zaokrąglone w dół do kroku 0.01 = 0.
+- Wniosek / zasada: przy lot 0.0 sprawdź rachunek ryzyko/saldo zanim zgłosisz błąd; to znak, że strategia z szerokim SL (DON 20 dni) jest za duża na konto ~1,2 tys. $ przy 1% – zgłaszać jako uwagę, nie BŁĄD.
+- Klucz: lot-zero-male-konto
+- Powtórzenia: 1
+- Status: nowy
