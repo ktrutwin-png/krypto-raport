@@ -17,7 +17,7 @@ Szef rozmawia TYLKO z Claude („mózg”). Claude prowadzi agentów, uczy ich, 
 
 | Agent | Dział | Plan | Co robi |
 |---|---|---|---|
-| 🎬 Reżyser | Social Media (Instagram + YouTube @erl.grey83) | reports/plan_wzrostu.md | filmy i Reels wg planu wzrostu, Weekly Market Brief, wyniki zasięgów |
+| 🎬 Reżyser | Social Media (Instagram + YouTube @erl.grey83) | reports/plan_wzrostu.md | filmy i Reels wg planu wzrostu, ~~Weekly Market Brief~~ (WYŁĄCZONY – szef 6.12.2026), wyniki zasięgów |
 | 📊 Analityk | Trading szefa (MT5, Panel Szefa, dziennik głosowy, wyzwanie 5 000 € → 1 000 000 €) | reports/plan_boty.md (Bot Szefa) | sobotnia analiza handlu szefa wg METODY POC / Volume Profile i reguł panelu (plan_boty.md, sekcja Bot Szefa – stan 5.12), tempo wyzwania |
 | 🔍 Inspektor | Kontrola CAŁEJ maszyny (MT5, eToro, IBKR, Kraken, wszyscy agenci) | reports/zgloszenia.md | codziennie przyjmuje zgłoszenia, sprawdza w środku, diagnozuje, przekazuje Mechanikowi, sprawdza naprawę |
 | 🔧 Mechanik | Naprawy + boty (Hexa, Turbo, Kraken, eToro, IB) | reports/plan_boty.md, reports/zgloszenia.md | naprawia zgłoszenia Inspektora, zdrowie i wyniki botów, testy ulepszeń |

@@ -588,3 +588,4 @@ UPDATE: 2026-12-06 00:31 (Zwiadowca skilli) nowe: hallmark (Nutlope ★67k, desi
 2026-12-06 05:50 | Kalendarz | dziś brak ważnych danych | ok
 2026-12-06 09:49 | Reżyser | Weekly Market Brief: WEEK IN MARKETS: BITCOIN −24% · GOLD +4% (50 scen, 5:13, Ensō ✔, IG media 18150229213574123) | IG ok | ok (uwaga: w kontenerze brakowało piper-tts – doinstalowane pip)
 2026-12-06 10:06 | Reżyser (Karuzela 10:00, ręcznie) | CRYPTO & GOLD REPORT 6 DEC 2026: BTC −3.0% · ALGO +16.9% · F&G 2 | IG ok (media 18402715990203296), Ensō ✔ | ok
+2026-12-06 10:23 | Mózg | Instagram: tylko 10/18/sob 21 – wyłączone: (brak – zadania nie dało się zmienić w przebiegu automatycznym; do wyłączenia: Weekly Market Brief; Krypto Reel 10:00 → dopisać niedzielę; YouTube Shorts już nieaktywny) | BŁĄD: brak zgody na edycję zadań

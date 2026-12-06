@@ -3,6 +3,7 @@
 > Szef 1.12.2026 18:32: "zostajemy przy tym, co teraz ustalilismy, nic nie poprawiamy - skupiam sie tylko na tradingu". Stare zasady przeniesione do ARCHIWUM_zasady_do_01-12-2026.md - NIE stosowac. Zmiana tylko na wyrazne polecenie szefa.
 
 ## Uklad dnia (staly od 2.12.2026)
+- **Szef 6.12.2026 09:57: Instagram = TYLKO 10:00 karuzela codziennie (także niedziela), 18:00 raport codziennie, sobota 21:00 Przygody Hexy. Weekly, Shorts i wszystko inne – WYŁĄCZONE.** (Niedzielny Weekly Market Brief – NIEAKTUALNE, nie publikować.)
 - **10:00 - karuzela "CRYPTO & GOLD REPORT"** (bez glosu, bez filmu)
 - **18:00 - pelny raport dnia** (film z szefem + glos Hexy)
 - **Sobota 21:00 - serial Hexy** (tools/hexa_seria/, bez zmian)

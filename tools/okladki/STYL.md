@@ -31,7 +31,7 @@ Szablon: wzor_okladki.html (podmień bg, teksty), render Playwright 1080x1080 (f
 - Różne ujęcia w jednym filmie: inne kadry, kolory, obiekty (wykresy, ludzie, miasta, giełdy, symbole), nie 3× ta sama moneta.
 - Lektor: domyślnie polski/angielski Piper (pl_PL-darkman-medium / en_US-joe), czyta i dopowiada wyjaśnienia.
 - Ruch obowiązkowy (szef 10.11): każda scena się rusza (zoom/przesuw, przejścia slide, animowane napisy) – jakość grafik jak dotąd, tylko bez powtórek.
-- Te zasady (świeże grafiki, ruch, lektor) obowiązują tak samo na YouTube: Shorts, Weekly Market Brief i miniatury (szef 10.11).
+- Te zasady (świeże grafiki, ruch, lektor) obowiązują tak samo na YouTube: Shorts, Weekly Market Brief i miniatury (szef 10.11). [NIEAKTUALNE od 6.12.2026: Shorts i Weekly wyłączone]
 - Monety 3D (szef 10.11): na stronie są prawdziwe monety WebGL (site/index.html, three.js). Reżyser może używać tych samych monet 3D jako ruchomych elementów w Reels/Shorts (render przez Playwright z przezroczystym tłem) – BTC w oryginalnych kolorach, pozostałe jako symbole w metalu.
 - Wdrożenie strony: edytuj site/index.html, commit+push, potem redeploy na Vercel (build pobiera z repo po SHA: index.html + assets/zloto3d.mp4/.jpg – nowe pliki z site/assets trzeba dopisać do pętli w buildCommand). Przed wdrożeniem: audyt skillem impeccable + sprawdzenie playwright (bez poziomego przewijania na 390px).
 
