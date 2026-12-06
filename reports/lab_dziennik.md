@@ -479,3 +479,28 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 **Zgłoszenie (do Mechanika/szefa):** `START_LAB.ps1` startuje tylko **18 pierwszych** aktywnych botów z `lista.json`, a aktywnych jest 23 (5 × POC_Sesje szefa + LAB_NFP_XAU) – po restarcie serwera te 6 nie wstanie samo. NFP_XAU podniosłem ręcznie. Do decyzji: podnieść limit (wolny RAM 2,9 GB) albo zawiesić boty bez transakcji (KR_M9_MemyC 0 tr./13 dni, KR_PAXG 0 tr., IB_DCH_INDIA 0 tr.).
 
 **Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 23 boty (w tym M8 z 6 wariantami otwierającymi) + zbieracz memów.
+
+---
+
+## 2026-12-06 (noc 19, niedziela) – rynki zamknięte; nowy bot poza złotem: LAB_TOM_IDX (przełom miesiąca na indeksach)
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte):** saldo 5406,93 $, kapitał 5331,96 $ – bez zmian od piątku. Lab MT5 wg `przeglad.py`: **−12,87 $** (288 zamkn. tr.; M8 237 tr. −1264,05 $ PF 0,68; POC 9 tr. −52,76 $; reszta +1156,18 $ PF 2,97). Otwarte: HT_XAU_D1 SHORT −217,22 $ (SL 3804,70), Pullback_D1 SHORT −57,31 $, 4 warianty M8 `stop_nowe` ≈ +185 $, H_XAG_M30 +15,20 $, T_JPY_H1 −0,93 $.
+- Procesy: 23 boty laboratorium + zbieracz żyją (lista w `C:\Hexa\lab\stan_noc19.txt`); IB Gateway przyjmuje na 4002 (IB_M8_XAU i IB_DCH_INDIA połączone 05.12 21:00).
+- **Kraken na sucho:** M8_D1 4 zamkn. +13,27 €, 6 SHORT-ów (D15 BTC/ETH/XRP na BE, DCH od 05.12); FALA_D1 (szef) – pierwsza pozycja: LONG ALGO @ 0,13056 (06.12 00:03); MemyC 0 tr. (BTC 43,1k pod EMA50 H4 54,1k).
+- **eToro DEMO** (`"account":"demo"` w odpowiedzi): GOLD SHORT @ 3563,87 → −161,99 $ (3794,8; SL 3805). Weekend – brak świecy D1 GBPUSD, bez otwarć/zamknięć → arkusz bez zmian.
+- **M9:** zbieracz 190,9k tokenów, 0 błędów; B „Fala” 9 tr. −10,92 $ PF 0,06 (1 otwarta), C 0 tr.
+
+**Werdykty:** brak (w weekend nic się nie zamknęło; FalaB 9/20 tr.). Wyłączonych: 0.
+
+**Nowy pomysł (`narzedzia\backtest_noc19.py`, 144 przebiegi + kontrola, MT5 M15 07.2022–12.2026, koszt = spread świecy):** odpowiedź na lekcję z NFP („lab w ~80% złotem”) – szukam przewagi na indeksach.
+1. **TOM (przełom miesiąca)** – LONG na otwarciu przedostatniego (k−2) lub ostatniego (k−1) dnia handlowego miesiąca, SL 0,5/1 ATRd, TP 0,5/1/1,5 ATRd. **Z kontrolą**: ta sama reguła w każdy inny dzień.
+   - k−2, SL 1 / TP 1,5 ATRd: US500 nauka 1,19 (35) → **spr 1,30 (15)**; USTEC 1,19 → **1,31**; US30 1,38 → 1,00; DE40 0,91 → 1,50; UK100 1,44 → 0,93. **Kontrola na sprawdzianie: 0,69–0,99** (zwykły dzień traci) → przełom miesiąca naprawdę różni się od zwykłego dnia, a nie jest betą hossy.
+   - k−1 niestabilny (nauka < 1 na większości indeksów). Złoto TOM świetne (spr 3,0–4,3), ale kontrola też dodatnia (1,1–1,3) i to znów złoto → pominięte celowo.
+   - **Werdykt: na demo → `LAB_TOM_IDX` (magic 830266, US500 + USTEC M15, k−2, SL 1 / TP 1,5 ATRd, ryzyko 0,5%, 1 wejście/mies./instrument).** DE40 pominięty (03.12 „Trade disabled” 10017 dla Kronos_DE40). Test na historii: sygnały 29.09, 29.10, 27.11 na obu indeksach; następny: **30.12.2026**. `py_compile` ok, proces żyje, dopisany do `lista.json` (kopia `.bak_20261206`).
+2. **KRYPTO_WEEKEND** (ruch BTC w weekend → poniedziałek na indeksach) – **niewykonany**: na koncie MT5 nie ma symbolu BTCUSD. Do powtórki na danych Kraken w następnej nocy.
+
+**Lekcje:**
+- Każdy test „kalendarzowy” robić z kontrolą (ten sam warunek na pozostałych dniach) – noc 17 pokazała złudzenie „efektu dnia”, dziś kontrola potwierdziła, że TOM na indeksach to coś więcej niż trend.
+- n ≈ 15 transakcji na sprawdzianie na instrument to mało; TOM jest tani (raz w miesiącu, mała stawka), więc idzie na demo jako zbieracz danych, nie jako pewniak.
+
+**Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 24 boty (w tym nowy TOM_IDX) + zbieracz memów. **START_LAB.ps1 nadal startuje tylko 18 pierwszych** – po restarcie serwera NFP_XAU i TOM_IDX trzeba podnieść ręcznie (zgłoszenie z 05.12 czeka na decyzję).
