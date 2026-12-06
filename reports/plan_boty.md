@@ -167,3 +167,5 @@ Wykonawca: 🧪 Laboratorium. M8 ma pierwszeństwo, ale KROK 0 z M9 uruchom od r
 - 2026-11-28 04:55 Mechanik (sob., tydz. 3): Z051/Z052 naprawione (README Reela i zmiany.md w UTF-8, jeden blok 10:00); nowe Z053 (dysk C pełny w nocy) i Z054 (podwójna pętla Indeksów → wdróż). Karta 7d: Hexa 9 tr PF 1,91 +134,66 $, Turbo 9 tr PF 3,35 +233,88 $, Lab 119 tr PF 0,77 −518,57 $, Kelt1h 8 tr PF 0,04 −45,98 €; szef vs boty 21–27.11: −1925,88 € vs −137,20 €. Testy: brak (n<30 na nowym koncie; filtry testuje Lab M8).
 - 2026-11-29 04:52 Mechanik (nd): Z056/Z058/Z059 sprawdzone na serwerze → gotowe poprawki, czeka na wdróż Mózgu; IB Gateway odrzuca nowe połączenia API (test TCP) mimo Listen 4002
 - 2026-12-04 04:50 | Mechanik: Z062 – kopia nocna bez klonów repo/przeglad/SDK (C:\Hexa 5,91→2,07 GB, 87,5→22,6 tys. plików, test robocopy /L), weryfikacja 05.12 03:30
+
+- 2026-12-06 04:46 Mechanik (nd): Z043/Z063/Z069/Z070 – wszystkie poza granicami (prompty/flagi zadań, git stash drop zablokowany ponownie) → gotowe poprawki, czeka na wdróż Mózgu; Z070 pilne przed briefingiem 08:00
