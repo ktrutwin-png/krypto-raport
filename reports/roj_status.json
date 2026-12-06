@@ -46,7 +46,7 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "05.12 03:3x – rój zgodny: nowe zadanie „Kwanty niedziela” (BTC/XRP), nowy bot Lab NFP_XAU; 23/23 botów Lab żyje",
+   "ostatnio": "06.12 03:2x – rój zgodny: nowe zadania Alarm XRP i Kontrola kopii, nowe boty Lab TOM_IDX i KR_FALA_D1; 23/23 botów Lab żyje",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
@@ -60,7 +60,7 @@
   {
    "n": "Skanery",
    "s": "praca",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "agent",
    "en": "Watches gold, indices and crypto 24/7 and logs setups. It only observes and reports – it never places trades.",
    "gdzie": "Server",
@@ -130,7 +130,7 @@
   {
    "n": "Hexa 💧",
    "s": "praca",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Calm gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -142,7 +142,7 @@
   {
    "n": "Turbo 🔥",
    "s": "praca",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Aggressive gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -154,7 +154,7 @@
   {
    "n": "Indeksy",
    "s": "praca",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Index bot (DAX ETF, SPY)",
    "gdzie": "MetaTrader 5 demo",
@@ -166,7 +166,7 @@
   {
    "n": "Panel",
    "s": "czeka",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Private Telegram panel for the owner's own manual trades",
    "gdzie": "Telegram",
@@ -179,7 +179,7 @@
    "n": "Kraken Keltner 1h",
    "s": "praca",
    "opis": "bot krypto Freqtrade, wybicie z kanału Keltnera 1h z wolumenem, 10 par EUR (na sucho, od 18.11).",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Crypto Keltner breakout, 1h, 10 EUR pairs",
    "gdzie": "Freqtrade dry-run",
@@ -192,7 +192,7 @@
    "n": "Kraken EMA 4h",
    "s": "praca",
    "opis": "bot krypto Freqtrade, przecięcie EMA9/21 nad EMA200 na 4h, 10 par EUR (na sucho, od 18.11).",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Crypto EMA crossover in trend, 4h, 10 EUR pairs",
    "gdzie": "Freqtrade dry-run",
@@ -205,7 +205,7 @@
    "n": "IB Skaner",
    "s": "praca",
    "opis": "obserwuje rynek przez Interactive Brokers i szuka sygnałów.",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Market scanner",
    "gdzie": "Interactive Brokers paper",
@@ -453,7 +453,7 @@
    "n": "Laboratorium",
    "s": "praca",
    "opis": "Laboratorium: odważne boty testowe na demo/paper (MT5, Kraken na sucho, IBKR paper).",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze",
+   "ostatnio": "06.12 03:2x – proces działa na serwerze",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
@@ -476,7 +476,7 @@
    "nazwa_en": "Silver King 🥈",
    "teraz_en": "Running on silver (XAG/USD H1), waiting for the market to open.",
    "teraz_pl": "Działa na srebrze (XAG/USD H1), czeka na otwarcie rynku.",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze"
+   "ostatnio": "06.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Lab PAXG long",
@@ -490,7 +490,7 @@
    "nazwa_en": "Gold PAXG long",
    "teraz_en": "Waiting for gold signals to agree.",
    "teraz_pl": "Czeka, aż sygnały na złoto się zgodzą.",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze"
+   "ostatnio": "06.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Kraken RSI2 H4",
@@ -504,7 +504,7 @@
    "nazwa_en": "Kraken RSI2 4h",
    "teraz_en": "Watching 4-hour candles for a dip.",
    "teraz_pl": "Obserwuje świece 4 h pod spadek.",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze"
+   "ostatnio": "06.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Kraken M8 D1",
@@ -518,7 +518,7 @@
    "nazwa_en": "Kraken M8 daily",
    "teraz_en": "Waiting for the daily candle to close.",
    "teraz_pl": "Czeka na zamknięcie świecy dziennej.",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze"
+   "ostatnio": "06.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "IBKR M8 XAU",
@@ -532,35 +532,35 @@
    "nazwa_en": "IBKR gold M8",
    "teraz_en": "Back online – following gold on the IBKR paper account.",
    "teraz_pl": "Znów działa – śledzi złoto na koncie paper IBKR.",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze"
+   "ostatnio": "06.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Lab MT5",
    "s": "praca",
    "typ": "bot",
-   "en": "Test bots on MT5 demo: London-session gold, RSI2 forex, gold–silver divergence, dollar-vs-gold, narrow-range gold breakout, daily pullback and M8 variants of Hexa/Turbo, plus a new gold bot that trades only around US jobs data (NFP).",
-   "pl": "Boty testowe na MT5 demo: złoto w sesji londyńskiej, RSI2 forex, dywergencja złoto–srebro, dolar vs złoto, wybicie wąskiego zakresu na złocie, cofnięcie na D1 i warianty M8 Hexy/Turbo, plus nowy bot na złoto grający tylko wokół danych NFP.",
+   "en": "Test bots on MT5 demo: London-session gold, RSI2 forex, gold–silver divergence, dollar-vs-gold, narrow-range gold breakout, daily pullback and M8 variants of Hexa/Turbo, plus a new gold bot that trades only around US jobs data (NFP) and a month-turn bot on US stock indices.",
+   "pl": "Boty testowe na MT5 demo: złoto w sesji londyńskiej, RSI2 forex, dywergencja złoto–srebro, dolar vs złoto, wybicie wąskiego zakresu na złocie, cofnięcie na D1 i warianty M8 Hexy/Turbo, plus nowy bot na złoto grający tylko wokół danych NFP oraz bot przełomu miesiąca na indeksach USA.",
    "gdzie": "MetaTrader 5 demo",
    "ikona": "🧪",
    "tag": "Markets",
    "nazwa_en": "Lab MT5 set",
-   "teraz_en": "All test bots running, incl. the new NFP gold bot added after the jobs-report losses.",
-   "teraz_pl": "Działają wszystkie boty testowe, w tym nowy LAB_NFP_XAU (dodany po stratach na NFP).",
-   "ostatnio": "05.12 03:3x – 23/23 aktywnych botów Lab ma procesy; nowy NFP_XAU (05.12); Pullback_D1, POC, Dolar, NR4, Dyw, Londyn działają"
+   "teraz_en": "All test bots running, incl. the new month-turn bot on US500/USTEC.",
+   "teraz_pl": "Działają wszystkie boty testowe, w tym nowy LAB_TOM_IDX (przełom miesiąca US500/USTEC).",
+   "ostatnio": "06.12 03:2x – 23/23 aktywnych botów Lab ma procesy; nowy TOM_IDX (06.12), KR_FALA_D1 działa"
   },
   {
    "n": "Lab memy i Indie",
    "s": "praca",
    "typ": "bot",
-   "en": "Paper test bots: memecoin trend on Kraken, a memecoin dip-buyer on Solana (paper only) and an India ETF trend bot on IBKR paper.",
-   "pl": "Boty testowe na papierze: trend memecoinów na Krakenie, kupowanie spadków memów na Solanie (tylko papier) i bot trendu na ETF Indii na IBKR paper.",
+   "en": "Paper test bots: memecoin trend on Kraken, a memecoin dip-buyer on Solana (paper only), a daily wave bot on Kraken and an India ETF trend bot on IBKR paper.",
+   "pl": "Boty testowe na papierze: trend memecoinów na Krakenie, kupowanie spadków memów na Solanie (tylko papier), bot fali D1 na Krakenie i bot trendu na ETF Indii na IBKR paper.",
    "gdzie": "Kraken · Solana · IBKR paper",
    "ikona": "🧪",
    "tag": "Markets",
    "nazwa_en": "Lab memes & India",
-   "teraz_en": "All three paper test bots are running again.",
-   "teraz_pl": "Wszystkie trzy boty testowe na papierze znów działają.",
-   "ostatnio": "04.12 03:4x – MemyC, FalaB i IB Indie mają procesy"
+   "teraz_en": "All four paper test bots are running.",
+   "teraz_pl": "Wszystkie cztery boty testowe na papierze działają.",
+   "ostatnio": "06.12 03:2x – MemyC, FalaB, KR_FALA_D1 i IB Indie mają procesy"
   },
   {
    "n": "Księgowy",
@@ -574,7 +574,7 @@
    "nazwa_en": "Bookkeeper",
    "teraz_en": "Sorting today's notifications.",
    "teraz_pl": "Porządkuje dzisiejsze powiadomienia.",
-   "ostatnio": "05.12 03:3x – proces działa na serwerze"
+   "ostatnio": "06.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Laboratorium treści",
@@ -741,8 +741,36 @@
    "ikona": "🛡️",
    "tag": "Owner",
    "nazwa_en": "Quantum watch",
-   "teraz_en": "Waiting for Sunday morning – first check on 6 December.",
-   "teraz_pl": "Czeka na niedzielny poranek – pierwsze sprawdzenie 6.12."
+   "teraz_en": "First Sunday check runs this morning.",
+   "teraz_pl": "Pierwsze niedzielne sprawdzenie dziś rano."
+  },
+  {
+   "n": "Alarm XRP",
+   "s": "czeka",
+   "typ": "agent",
+   "ostatnio": "06.12 03:2x – dopisany (zadanie harmonogramu od 05.12, co 6 h)",
+   "en": "Checks one coin's price every 6 hours and alerts the owner only when it crosses a set level.",
+   "pl": "Co 6 godzin sprawdza cenę jednej monety i daje znać właścicielowi tylko po przekroczeniu ustalonego progu.",
+   "gdzie": "Server",
+   "ikona": "🔔",
+   "tag": "Owner",
+   "nazwa_en": "Price alert",
+   "teraz_en": "Watching the price level; quiet unless it is crossed.",
+   "teraz_pl": "Pilnuje progu ceny; milczy, dopóki nie zostanie przekroczony."
+  },
+  {
+   "n": "Kontrola kopii",
+   "s": "czeka",
+   "typ": "agent",
+   "ostatnio": "06.12 03:2x – dopisany (zadanie harmonogramu od 05.12, 1. dnia miesiąca)",
+   "en": "Once a month checks that backups are complete and restorable and runs a dependency security scan.",
+   "pl": "Raz w miesiącu sprawdza, czy kopie zapasowe są kompletne i da się je odtworzyć, oraz robi skan bezpieczeństwa bibliotek.",
+   "gdzie": "Server",
+   "ikona": "💾",
+   "tag": "Control",
+   "nazwa_en": "Backup check",
+   "teraz_en": "Waiting for the 1st of next month.",
+   "teraz_pl": "Czeka na 1. dzień następnego miesiąca."
   }
  ]
 }
