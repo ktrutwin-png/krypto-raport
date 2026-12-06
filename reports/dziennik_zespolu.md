@@ -587,3 +587,4 @@ UPDATE: 2026-12-06 00:31 (Zwiadowca skilli) nowe: hallmark (Nutlope ★67k, desi
 2026-12-06 04:46 | Mechanik | DO RAPORTU: poprawka dla harmonogramu: push=false w 5 zadaniach CISZY (Z069) i nowe nazwy Hexa/Turbo w prompcie Mechanika (Z043), przyczyna/test: list_triggers 05–06.12
 2026-12-06 05:50 | Kalendarz | dziś brak ważnych danych | ok
 2026-12-06 09:49 | Reżyser | Weekly Market Brief: WEEK IN MARKETS: BITCOIN −24% · GOLD +4% (50 scen, 5:13, Ensō ✔, IG media 18150229213574123) | IG ok | ok (uwaga: w kontenerze brakowało piper-tts – doinstalowane pip)
+2026-12-06 10:06 | Reżyser (Karuzela 10:00, ręcznie) | CRYPTO & GOLD REPORT 6 DEC 2026: BTC −3.0% · ALGO +16.9% · F&G 2 | IG ok (media 18402715990203296), Ensō ✔ | ok
