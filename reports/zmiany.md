@@ -116,3 +116,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-05 21:01 | Hexa #3 na Instagramie
 - 2026-12-06 00:55 | Inspektor: 2 nowe REGUŁY Z POPRAWEK – zmiana w jednym miejscu = przegląd promptów wszystkich zadań (Z043, Z070); bez git stash na repo serwera (Z063)
 - 2026-12-06 03:28 | roj: +Alarm XRP, Kontrola kopii, Lab TOM_IDX/FALA_D1
+- 2026-12-06 09:26 | szef: (1) raport 18:00 – avatar szefa BEZ zegarka (tools/avatar + tools/reel README); (2) /brain/ – zapalone klocki serialu klikalne, prowadza do Reela odcinka na IG (01 DgCen9Qggm5, 02 DgTECvEoVFC, 03 DglFnZcB5ia); kolejne klocki: data-ig po publikacji (hexa_seria README)

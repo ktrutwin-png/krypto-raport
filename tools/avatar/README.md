@@ -5,7 +5,7 @@
 > 4. Szef ma byc W AKCJI (robi cos, idzie, reaguje), nie pozuje. Rozne plany: zblizenie, sredni, ogolny, z gory/z dolu, zza plecow.
 > 5. Bank scen: nie uzywaj sceny, ktora byla w ktoryms z 3 ostatnich filmow.
 
-> **SZEF NIE MA KOLCZYKOW (szef 1.12.2026 19:17):** kazdy prompt sceny z szefem MUSI zawierac "no earrings, no ear piercings, no necklaces, no rings" (WYJATEK szef 19:18: elegancki zegarek na nadgarstku mile widziany - "elegant luxury wristwatch", bez widocznego logo/marki). Przed uzyciem obejrzyj uszy na obrazie - kolczyk/czarny pasek przy uchu = wygeneruj od nowa albo nie uzywaj sceny.
+> **SZEF NIE MA KOLCZYKOW (szef 1.12.2026 19:17):** kazdy prompt sceny z szefem MUSI zawierac "no earrings, no ear piercings, no necklaces, no rings" + "no wristwatch, bare wrists, no bracelets" (szef 6.12.2026 09:21: "sciagnij zegarek z mojego nadgarstka, nie wyglada fajnie" - ZEGAREK ZAKAZANY, uchyla wyjatek z 1.12 19:18; dotyczy tez ujec samej dloni - zadnych "dlon z zegarkiem"; zegarek na nadgarstku = scena do wymiany). Przed uzyciem obejrzyj uszy na obrazie - kolczyk/czarny pasek przy uchu = wygeneruj od nowa albo nie uzywaj sceny.
 
 # AVATAR SZEFA – bohater Raportu 18:00 (szef 26.11.2026 16:02)
 Wzór postaci: `marka/Erl_avatar.jpg` (i na serwerze C:\Hexa\generatory\szef_avatar.jpg). NIE zmieniać wyglądu.
