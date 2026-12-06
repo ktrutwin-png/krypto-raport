@@ -115,3 +115,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-05 03:35 | roj: +Kwanty niedziela, Lab NFP_XAU, 23/23 botów
 - 2026-12-05 21:01 | Hexa #3 na Instagramie
 - 2026-12-06 00:55 | Inspektor: 2 nowe REGUŁY Z POPRAWEK – zmiana w jednym miejscu = przegląd promptów wszystkich zadań (Z043, Z070); bez git stash na repo serwera (Z063)
+- 2026-12-06 03:28 | roj: +Alarm XRP, Kontrola kopii, Lab TOM_IDX/FALA_D1
