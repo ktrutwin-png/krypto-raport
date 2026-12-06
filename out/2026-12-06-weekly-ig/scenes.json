@@ -1,0 +1,557 @@
+{
+ "date": "WEEK 49 · 30.11–04.12.2026",
+ "mood": "tense",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "ticker": "BTC $43,700 ▼26% W/W · ETH $1,390 ▼16% · GOLD $3,790 ▲3.7% · S&P 500 7,297 0.0% · NASDAQ 24,187 ▲0.2% · DOW 50,761 0.0% · BRENT $91.44 ▼4.2% · WTI $83.07 0.0% · US 10Y 5.02% ▲9BP · VIX 21.7 · USD/CNY 6.67",
+ "scenes": [
+  {
+   "img": "liquidation_cascade_01.jpg",
+   "chap": "WEEK 49 · 2026",
+   "head": [
+    "BITCOIN −24%",
+    "*GOLD +4%*",
+    "$7B+ LIQUIDATED"
+   ],
+   "tag": "WEEKLY MARKET BRIEF",
+   "say": "Bitcoin crashed twenty four percent in five days. Gold rose about four percent.",
+   "move": "in"
+  },
+  {
+   "img": "gold_vs_crypto_hero_01.jpg",
+   "chap": "WEEK 49 · 2026",
+   "head": [
+    "$7 BILLION",
+    "*WIPED OUT IN 2 DAYS*"
+   ],
+   "say": "And more than seven billion dollars in leveraged crypto bets were wiped out in just two days.",
+   "move": "left"
+  },
+  {
+   "img": "penthouse_window_diary_01.jpg",
+   "chap": "WEEK 49 · 2026",
+   "head": [
+    "WEEK 49",
+    "*30 NOV – 4 DEC*"
+   ],
+   "sub": "5 MINUTES · 9 STORIES",
+   "say": "Your week in markets. A crypto crash, a quantum scare, and a Fed hike on the way. Facts, not hype.",
+   "move": "out"
+  },
+  {
+   "img": "gold_rally_stairs_holo_01.jpg",
+   "chap": "01 · GOLD",
+   "head": [
+    "GOLD ~$3,790",
+    "~+4% ON THE WEEK~"
+   ],
+   "anim": {
+    "dir": "up",
+    "label": "$3,790"
+   },
+   "say": "Gold first. It ended the week near thirty seven ninety an ounce, up about four percent.",
+   "move": "up"
+  },
+  {
+   "img": "goldbars_macro_sunset_01.jpg",
+   "chap": "01 · GOLD",
+   "head": [
+    "TUE LOW $3,571",
+    "*THE WEEK'S FLOOR*"
+   ],
+   "say": "The week's low came on Tuesday, around thirty five seventy one an ounce.",
+   "move": "right"
+  },
+  {
+   "img": "trading_floor_gold_01.jpg",
+   "chap": "01 · GOLD",
+   "head": [
+    "+$200",
+    "*FROM TUESDAY'S LOW*"
+   ],
+   "note": "WEAK JOBS · LOWER YIELDS FRIDAY",
+   "say": "From there it climbed more than two hundred dollars, helped on Friday by a weak jobs report and a dip in yields.",
+   "move": "down"
+  },
+  {
+   "img": "gold_up_btc_down_holo_01.jpg",
+   "chap": "01 · GOLD",
+   "head": [
+    "GOLD UP,",
+    "*BITCOIN DOWN*"
+   ],
+   "chip": "GAP: ~28 POINTS",
+   "say": "The gap with bitcoin: about twenty eight points. Gold acted like a safe haven. Bitcoin did not.",
+   "move": "in"
+  },
+  {
+   "img": "gold_mountain_peak_city_01.jpg",
+   "chap": "01 · GOLD",
+   "head": [
+    "2ND WEEKLY GAIN",
+    "*IN A ROW*"
+   ],
+   "say": "That's gold's second weekly gain in a row, after nearly four percent last week.",
+   "move": "left"
+  },
+  {
+   "img": "gold_bar_marble_flat_line_01.jpg",
+   "chap": "01 · GOLD",
+   "head": [
+    "KEY LEVELS",
+    "*$3,570 · $3,800*"
+   ],
+   "note": "SUPPORT · RESISTANCE",
+   "say": "Levels to watch: thirty five seventy below, and the thirty eight hundred zone above.",
+   "move": "out"
+  },
+  {
+   "img": "china_pagoda_gold_vault_01.jpg",
+   "chap": "02 · CHINA",
+   "head": [
+    "24 MONTHS",
+    "*OF GOLD BUYING*"
+   ],
+   "sub": "PEOPLE'S BANK OF CHINA",
+   "say": "Now China. Its central bank has added gold for twenty four straight months, according to official data.",
+   "move": "up"
+  },
+  {
+   "img": "china_bonds_dissolving_shanghai_01.jpg",
+   "chap": "02 · CHINA",
+   "head": [
+    "US BONDS $564B",
+    "*LOWEST SINCE 2008*"
+   ],
+   "note": "CHINA'S HOLDINGS · SEPTEMBER DATA",
+   "say": "China's holdings of US Treasuries fell to about five hundred sixty four billion, reportedly the lowest since two thousand eight.",
+   "move": "right"
+  },
+  {
+   "img": "yuan_coin_balanced_blade_01.jpg",
+   "chap": "02 · CHINA",
+   "head": [
+    "YUAN 6.67",
+    "*PER DOLLAR*"
+   ],
+   "chip": "FLAT ON THE WEEK",
+   "say": "The yuan barely moved, holding near six point six seven per dollar.",
+   "move": "down"
+  },
+  {
+   "img": "trade_truce_hourglass_port_01.jpg",
+   "chap": "02 · CHINA",
+   "head": [
+    "US–CHINA TRUCE",
+    "*ENDS JAN 10*"
+   ],
+   "say": "And the clock is ticking. The US China trade truce runs until January tenth.",
+   "move": "in"
+  },
+  {
+   "img": "gold_flat_floor_holo_01.jpg",
+   "chap": "02 · CHINA",
+   "head": [
+    "25TH MONTH?",
+    "*DATA DUE ~DEC 7*"
+   ],
+   "say": "China's November reserve data is due around Monday. Will the gold streak reach twenty five?",
+   "move": "left"
+  },
+  {
+   "img": "exchange_facade_flatline_01.jpg",
+   "chap": "03 · USA",
+   "head": [
+    "S&P 500 7,297",
+    "*FLAT ON THE WEEK*"
+   ],
+   "say": "To the US. The S and P five hundred closed at seventy two ninety seven, flat for the week.",
+   "move": "out"
+  },
+  {
+   "img": "jobs_icons_fading_holo_01.jpg",
+   "chap": "03 · USA",
+   "head": [
+    "PAYROLLS −6,000",
+    "*A GAIN WAS EXPECTED*"
+   ],
+   "chip": "▼ NOVEMBER JOBS",
+   "say": "Friday's jobs report was a shock: minus six thousand jobs in November. Economists expected a gain.",
+   "move": "up"
+  },
+  {
+   "img": "empty_office_night_rain_01.jpg",
+   "chap": "03 · USA",
+   "head": [
+    "UNEMPLOYMENT 4.0%",
+    "*WAGES +3% Y/Y*"
+   ],
+   "note": "SLOWEST WAGE GROWTH SINCE 2021",
+   "say": "Unemployment dipped to four percent, partly as the workforce shrank. Wage growth slowed to three percent.",
+   "move": "right"
+  },
+  {
+   "img": "ai_chip_red_fracture_macro_01.jpg",
+   "chap": "03 · USA",
+   "head": [
+    "NVIDIA −7.8%",
+    "*FILING DELAYED*"
+   ],
+   "anim": {
+    "dir": "down",
+    "label": "−7.8%"
+   },
+   "say": "Then tech cracked. Nvidia fell almost eight percent on Friday after delaying its quarterly filing.",
+   "move": "down"
+  },
+  {
+   "img": "candles_tight_range_macro_01.jpg",
+   "chap": "03 · USA",
+   "head": [
+    "NASDAQ −2.4%",
+    "*ON FRIDAY ALONE*"
+   ],
+   "sub": "WEEK: +0.2%",
+   "say": "The Nasdaq dropped two point four percent on Friday and ended the week up just zero point two percent.",
+   "move": "in"
+  },
+  {
+   "img": "bond_weight_yield_up_holo_01.jpg",
+   "chap": "03 · USA",
+   "head": [
+    "10Y YIELD 5.02%",
+    "*+9 BP ON THE WEEK*"
+   ],
+   "say": "The ten year Treasury yield rose nine basis points to five point zero two percent.",
+   "move": "left"
+  },
+  {
+   "img": "central_bank_marble_rain_night_01.jpg",
+   "chap": "04 · THE FED",
+   "head": [
+    "LAST DECISION",
+    "*OF 2026*"
+   ],
+   "sub": "WEDNESDAY · DEC 9",
+   "say": "Which brings us to the Fed. Its last decision of the year comes on Wednesday, December ninth.",
+   "move": "out"
+  },
+  {
+   "img": "clarity_odds_dome_holo_01.jpg",
+   "chap": "04 · THE FED",
+   "head": [
+    "HIKE ODDS",
+    "*~92–97%*"
+   ],
+   "note": "CME FEDWATCH · +0.25 PT",
+   "say": "Futures price a quarter point hike at roughly ninety two to ninety seven percent, per CME FedWatch.",
+   "move": "up"
+  },
+  {
+   "img": "rate_valve_tighten_gauge_holo_01.jpg",
+   "chap": "04 · THE FED",
+   "head": [
+    "HIKING",
+    "*INTO JOB LOSSES?*"
+   ],
+   "say": "The tension: a hike right after job losses. Analysts say one weak report won't change this decision.",
+   "move": "right"
+  },
+  {
+   "img": "btc_coin_rain_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "BTC $45,500",
+    "*−24% IN 5 DAYS*"
+   ],
+   "anim": {
+    "dir": "down",
+    "label": "$45.5K"
+   },
+   "say": "Now bitcoin. It closed Friday near forty five thousand five hundred, down about twenty four percent in a week.",
+   "move": "down"
+  },
+  {
+   "img": "btc_breaks_60k_laser_holo_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "MONDAY: $61.5K",
+    "*THEN THE FLOOR BROKE*"
+   ],
+   "say": "On Monday it still traded above sixty one thousand. Then the floor gave way.",
+   "move": "in"
+  },
+  {
+   "img": "quantum_lock_btc_holo_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "QUANTUM SCARE",
+    "*NSA · CISA · WHITE HOUSE*"
+   ],
+   "say": "The trigger, reportedly: US agencies urged a faster move to post quantum cryptography. Officials said there's no immediate threat.",
+   "move": "left"
+  },
+  {
+   "img": "dormant_vault_coins_awake_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "OLD WALLETS",
+    "*WAKE UP*"
+   ],
+   "note": "SATOSHI-ERA COINS MOVED",
+   "say": "Then several Satoshi era wallets, dormant for over a decade, suddenly moved coins.",
+   "move": "out"
+  },
+  {
+   "img": "bitcoin_coin_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "BELOW $50K",
+    "*FIRST TIME IN 2 YEARS*"
+   ],
+   "say": "On Thursday bitcoin fell below fifty thousand for the first time in about two years.",
+   "move": "up"
+  },
+  {
+   "img": "leverage_chains_snapping_macro_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "$7B+",
+    "*LIQUIDATED IN 2 DAYS*"
+   ],
+   "chip": "~84% WERE LONGS",
+   "say": "Leverage did the rest. Over seven billion dollars in positions were liquidated in two days, mostly longs.",
+   "move": "right"
+  },
+  {
+   "img": "thin_orderbook_holo_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "WEEKEND LOW",
+    "*UNDER $42K*"
+   ],
+   "anim": {
+    "dir": "down",
+    "label": "$43.7K"
+   },
+   "say": "Over the weekend it briefly slipped below forty two thousand. Right now it trades near forty three thousand seven hundred.",
+   "move": "down"
+  },
+  {
+   "img": "etf_assets_draining_holo_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "ETFS −$1.8B",
+    "*IN ONE WEEK*"
+   ],
+   "note": "MOSTLY BLACKROCK'S IBIT · FARSIDE",
+   "say": "US spot bitcoin ETFs lost about one point eight billion dollars this week, most of it from BlackRock's fund.",
+   "move": "in"
+  },
+  {
+   "img": "btc_treasury_underwater_holo_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "STRATEGY",
+    "*~40% UNDER COST*"
+   ],
+   "sub": "852,500 BTC · AVG $75,424",
+   "say": "Strategy, the biggest corporate holder, sits about forty percent below its average cost.",
+   "move": "left"
+  },
+  {
+   "img": "fear_dial_macro_red_01.jpg",
+   "chap": "05 · BITCOIN",
+   "head": [
+    "FEAR & GREED",
+    "*SINGLE DIGITS*"
+   ],
+   "say": "The crypto Fear and Greed index fell to single digits. Extreme fear.",
+   "move": "out"
+  },
+  {
+   "img": "eth_long_tower_collapse_holo_01.jpg",
+   "chap": "06 · CRYPTO",
+   "head": [
+    "ETH ~$1,400",
+    "*−15% ON THE WEEK*"
+   ],
+   "anim": {
+    "dir": "down",
+    "label": "$1,400"
+   },
+   "say": "Ether fell about fifteen percent to around fourteen hundred, briefly under thirteen hundred.",
+   "move": "up"
+  },
+  {
+   "img": "etf_glass_cylinder_trading_floor_01.jpg",
+   "chap": "06 · CRYPTO",
+   "head": [
+    "ETH ETFS",
+    "*−$365M*"
+   ],
+   "sub": "WEEKLY OUTFLOW",
+   "say": "Spot ether ETFs saw about three hundred sixty five million dollars of outflows.",
+   "move": "right"
+  },
+  {
+   "img": "hack_vault_frozen_01.jpg",
+   "chap": "06 · CRYPTO",
+   "head": [
+    "APECHAIN HACK",
+    "*~$9.9M*"
+   ],
+   "say": "In security news, ApeChain was reportedly exploited for nearly ten million dollars through a bug in its yield mechanism.",
+   "move": "down"
+  },
+  {
+   "img": "phone_wallet_cracked_lock_holo_01.jpg",
+   "chap": "06 · CRYPTO",
+   "head": [
+    "HYDRATION",
+    "*~$2.2M DRAINED*"
+   ],
+   "say": "And Polkadot based Hydration reportedly lost about two point two million in a price manipulation attack.",
+   "move": "in"
+  },
+  {
+   "img": "btc_code_shield_holo_01.jpg",
+   "chap": "06 · CRYPTO",
+   "head": [
+    "DEVS' ANSWER:",
+    "*QUANTUM PLAN BY JANUARY*"
+   ],
+   "say": "Bitcoin Core contributors say they'll draft post quantum proposals by the end of January.",
+   "move": "left"
+  },
+  {
+   "img": "tokenized_tbill_inflow_river_holo_01.jpg",
+   "chap": "07 · TOKENIZATION",
+   "head": [
+    "+$164M",
+    "*INTO TOKENIZED T-BILLS*"
+   ],
+   "say": "Tokenization, the quiet winner. Tokenized Treasuries pulled in about one hundred sixty four million dollars this week.",
+   "move": "out"
+  },
+  {
+   "img": "towers_chained_data_blocks_01.jpg",
+   "chap": "07 · TOKENIZATION",
+   "head": [
+    "$12–15B",
+    "*MARKET SIZE*"
+   ],
+   "note": "BLACKROCK · ONDO · CIRCLE · FRANKLIN",
+   "say": "The market is estimated at twelve to fifteen billion dollars, led by BlackRock, Ondo, Circle and Franklin.",
+   "move": "up"
+  },
+  {
+   "img": "etf_vault_still_full_holo_01.jpg",
+   "chap": "07 · TOKENIZATION",
+   "head": [
+    "CRASH WEEK,",
+    "*YIELD STILL PULLS MONEY*"
+   ],
+   "say": "In a crash week, on chain cash that pays yield kept attracting money.",
+   "move": "right"
+  },
+  {
+   "img": "oil_droplet_red_chart_macro_01.jpg",
+   "chap": "08 · OIL",
+   "head": [
+    "BRENT $91.44",
+    "*−4.2% ON THE WEEK*"
+   ],
+   "anim": {
+    "dir": "down",
+    "label": "$91.44"
+   },
+   "say": "Oil. Brent fell about four percent to ninety one forty four a barrel.",
+   "move": "down"
+  },
+  {
+   "img": "pumpjacks_night_plain_01.jpg",
+   "chap": "08 · OIL",
+   "head": [
+    "WTI ~$83",
+    "*FLAT*"
+   ],
+   "sub": "RISING US SUPPLY",
+   "say": "WTI was flat near eighty three dollars, as rising US supply weighed on prices.",
+   "move": "in"
+  },
+  {
+   "img": "tanker_strait_storm_night_01.jpg",
+   "chap": "08 · OIL",
+   "head": [
+    "HORMUZ RISK",
+    "*STILL THERE*"
+   ],
+   "say": "That outweighed the ongoing disruption risk around the Strait of Hormuz, at least for now.",
+   "move": "left"
+  },
+  {
+   "img": "week_ahead_three_cards_holo_01.jpg",
+   "chap": "NEXT WEEK",
+   "head": [
+    "NEXT WEEK",
+    "*FED · CPI · BROADCOM*"
+   ],
+   "say": "Next week, three big dates for your calendar.",
+   "move": "out"
+  },
+  {
+   "img": "btc_vs_gold_countdown_holo_01.jpg",
+   "chap": "NEXT WEEK",
+   "head": [
+    "WED DEC 9",
+    "*FED DECISION*"
+   ],
+   "note": "BROADCOM & ADOBE EARNINGS AFTER CLOSE",
+   "say": "Wednesday: the Fed decision at two p.m. Eastern. Broadcom and Adobe report after the close.",
+   "move": "up"
+  },
+  {
+   "img": "hot_cool_buttons_holo_01.jpg",
+   "chap": "NEXT WEEK",
+   "head": [
+    "THU DEC 10",
+    "*US CPI*"
+   ],
+   "say": "Thursday: November inflation. Hot or cool, it sets the tone for January.",
+   "move": "right"
+  },
+  {
+   "img": "btc_crossroads_fear_gauge_holo_01.jpg",
+   "chap": "NEXT WEEK",
+   "head": [
+    "BTC ~$42K",
+    "*FLOOR OR TRAPDOOR?*"
+   ],
+   "say": "And for bitcoin, one question. Does forty two thousand hold?",
+   "move": "down"
+  },
+  {
+   "img": "crystal_ball_mood_not_future_hall_01.jpg",
+   "chap": "YOUR CALL",
+   "head": [
+    "BTC BACK ABOVE $50K",
+    "*BY CHRISTMAS?*"
+   ],
+   "sub": "YES OR NO · COMMENTS",
+   "say": "Your turn. Bitcoin back above fifty thousand by Christmas, yes or no? Tell me in the comments.",
+   "move": "in"
+  },
+  {
+   "img": "coffee_sunset_closed_laptop_01.jpg",
+   "chap": "SEE YOU SUNDAY",
+   "head": [
+    "FOLLOW",
+    "*@ERL.GREY83*"
+   ],
+   "sub": "DAILY CRYPTO & GOLD IN 30 SECONDS",
+   "say": "Follow at erl grey eighty three for daily crypto and gold in thirty seconds. See you next Sunday. This is not financial advice, just data.",
+   "move": "left"
+  }
+ ]
+}
