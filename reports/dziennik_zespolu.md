@@ -586,3 +586,4 @@ UPDATE: 2026-12-06 00:31 (Zwiadowca skilli) nowe: hallmark (Nutlope ★67k, desi
 2026-12-06 04:46 | Mechanik | DO RAPORTU: poprawka dla repo serwera + Raportu 18: git stash drop stash@{0} (DAY 6, nieaktualny) i w prompcie trig_01LztEnP „pull --rebase --autostash” zamiast stash pop, przyczyna/test: konflikt 01.12 i 05.12 17:40, drop zablokowany 02.12 i 06.12
 2026-12-06 04:46 | Mechanik | DO RAPORTU: poprawka dla harmonogramu: push=false w 5 zadaniach CISZY (Z069) i nowe nazwy Hexa/Turbo w prompcie Mechanika (Z043), przyczyna/test: list_triggers 05–06.12
 2026-12-06 05:50 | Kalendarz | dziś brak ważnych danych | ok
+2026-12-06 09:49 | Reżyser | Weekly Market Brief: WEEK IN MARKETS: BITCOIN −24% · GOLD +4% (50 scen, 5:13, Ensō ✔, IG media 18150229213574123) | IG ok | ok (uwaga: w kontenerze brakowało piper-tts – doinstalowane pip)
