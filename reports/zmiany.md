@@ -127,3 +127,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 
 - 2026-12-06 14:37 — Panel TG: 🔍 OCENA po 1. zamkniętej świecy M15 za POC (max 1 ATR od POC, jak AUTO); włączony trailing jak w bocie dla wszystkich pozycji panelu (po zysku = 1× SL → SL na wejście, potem 2× ATR(M15) za ceną, tylko w stronę zysku). Decyzja szefa po bt: z trailingiem +5774 $ / obsunięcie 985 $. Backup panel_tg.py.bak_trailing_20261206.
 - 2026-12-06 14:49 — Panel TG: 🔍 OCENA ma filtr trendu 2h (EMA20/50) jak AUTO; sygnał pod prąd = OBSERWUJ. Bt 3 lata (AUTO, trailing): 1h +5484 $/obs. 1137, **2h +5774/985**, 4h +3653/1778, bez filtra +5453/1494 — zostaje 2h.
+- 2026-12-06 14:52 — **ZAMROŻENIE PANELU TG do 31.12.2026** (decyzja szefa): żadnych zmian w ustawieniach AUTO/OCENA/trailing/SL/TP/filtrów do końca roku. Tylko naprawa awarii.
