@@ -9,6 +9,14 @@
 - Szef 1.12 18:35: bez testu i porownywania statystyk - uklad zostaje, nie wracamy do tematu.
 - Publikujemy TYLKO na Instagramie (Windsor, konto erl.grey83). Brak YouTube/X/Facebook to nie blad.
 
+## TEST 18:00 "HOOK + OKLADKA + SZKIELET" (szef 6.12.2026 09:03: "Tak testujemy") - pon 7.12 do nd 13.12.2026
+Wylacznie raport 18:00. Styl, kolory, glos (Christopher/Sonia), postacie, tla, Enso, opis i 10:00 - BEZ ZMIAN. Zmieniamy tylko pakowanie i strukture.
+1. OBIETNICA (staly naglowek w glowie kazdego odcinka): "Every evening at 6: what really moved gold, the dollar and crypto today - in one minute, facts only - plus one step of our build toward freedom."
+2. HOOK (pierwsze 2 s, glos + duzy napis na ekranie): napisz 3 hooki, wybierz 1. Kazdy otwiera luke ciekawosci, ktorej nie da sie zamknac bez ogladania; NIE zdradza odpowiedzi (zle: "Gold fell 1% because of the Fed"; dobrze: "One sentence from the Fed moved gold 40 dollars. Here it is."). Mechanizm codziennie inny: pon pytanie, wt kontrast (wszyscy myslali X, stalo sie Y), sr liczba, czw blad/pulapka, pt stawka (co sie stanie, jesli...), sob "sprawdzamy wczorajsze", nd zagadka tygodnia. Zakaz clickbaitu i nieprawdy - hook musi sie sprawdzic w filmie.
+3. OKLADKA (klatka okladki IG): jeden obiekt, jeden punkt skupienia, mocny kontrast z tlem, max 4 slowa duzym krojem, kolor zgodny z klimatem marki; nie powtarzac kompozycji z poprzedniego dnia.
+4. SZKIELET (50-70 s): 0-3 s hook + pierwsza obietnica odpowiedzi; 3-15 s otwarte pytanie nr 1 (np. "but the dollar did something stranger"); ok. 45% filmu RE-HOOK (nowa luka zanim uwaga spadnie); zamkniecie petli w kolejnosci; lekcja dnia 1 zdanie; KONIEC = zapowiedz jutra jednym zdaniem (co sprawdzimy jutro), zeby nastepny odcinek byl "must".
+5. POMIAR: przed 1. odcinkiem testu zapisz w reports/test_18_hooki.md wyniki odcinkow 18:00 z 30.11-6.12 z Windsor (instagram: views/plays, reach, sredni czas ogladania, zapisy, udostepnienia). Po kazdym odcinku testu dopisz te same liczby + uzyty hook i mechanizm. Nd 13.12 wieczorem: porownanie tydzien do tygodnia, prostymi liczbami; DO RAPORTU w dzienniku zespolu jedna linia z werdyktem (zostaje / wraca stare). Po tescie zostaje tylko to, co dalo lepsze liczby.
+
 ## 10:00 - karuzela CRYPTO & GOLD REPORT
 - Wzor 1:1: reports/2026-10-27-18/ (slide1-3.jpg + caption.txt), styl "SYSTEM ONLINE / NEON MARKET FEED", 3 slajdy 1080x1350:
   1) PRZEGLAD - zloto (XAU) i BTC duze karty, XRP/XLM/XDC i reszta w tabelce 24h, dolar (DXY), total market cap, dominacja BTC, Fear&Greed;
