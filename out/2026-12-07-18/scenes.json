@@ -1,0 +1,42 @@
+{
+ "date": "07.12.2026",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $47,600 ▲2.5% · ETH $1,472 ▲2.5% · GOLD $3,760 ▼0.8% · XRP $0.80 ▲2.6% · FEAR & GREED 3",
+ "licencje": "s1, s3, s4, s6, s7, s9, s11: Figma generate_image gpt-image-2.5-flare (wlasne, 07.12, bank d12_faceless_s*); s2 d8_faceless_g7, s5 d8_faceless_g3, s8 d8_faceless_g5 (Figma, wlasne, bank); s10 d7_notebook_amber, s12 d7_morning_city: FLUX.2 [dev] Cloudflare z referencja szef_zdjecie.jpg (wlasne, bank). FLUX.2 dzis niedostepny (pula Cloudflare 10k wyczerpana o 17:01).",
+ "end": {
+  "a": "Day 12.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {"img": "s1.jpg", "tag": "THE TRADER'S DIARY", "head": ["DAY 12.", "*WHY IS EVERYONE*", "*WATCHING WEDNESDAY?*"],
+   "say": "Day twelve. Bitcoin is up more than fifteen percent from the weekend low. So why is everyone watching Wednesday?", "move": "in", "kto": "szef"},
+  {"img": "s2.jpg", "tag": "YESTERDAY'S QUESTION", "head": ["$50K OR $40K?", "*NEITHER. YET.*"],
+   "say": "Yesterday I asked: fifty or forty first? Neither. Yet.", "move": "out", "kto": "szef"},
+  {"img": "s3.jpg", "tag": "MONDAY NIGHT", "head": ["HEXA,", "*WHERE ARE WE?*"],
+   "say": "Hexa, where are we tonight?", "move": "in", "kto": "szef"},
+  {"img": "s4.jpg", "tag": "HEXA", "head": ["BTC ~$47,600", "*+2.5% TODAY*"], "chip": "▼ 19% IN 7 DAYS",
+   "note": "WEEKEND LOW NEAR $41K (REPORTEDLY LOWEST SINCE 2024)",
+   "say": "Bitcoin near forty seven six. Up two and a half percent today, still down nineteen on the week.", "move": "right",
+   "anim": {"dir": "up", "label": "$47,600"}, "kto": "hexa"},
+  {"img": "s5.jpg", "tag": "HEXA", "head": ["ENCRYPTION FEARS", "*EASED*"], "note": "COINDESK, COINTELEGRAPH (REPORTEDLY)",
+   "say": "Reportedly, the encryption worries eased over the weekend.", "move": "left", "kto": "hexa"},
+  {"img": "s6.jpg", "tag": "THE REAL QUESTION", "head": ["AND", "*WEDNESDAY?*"],
+   "say": "And Wednesday?", "move": "out", "kto": "szef"},
+  {"img": "s7.jpg", "tag": "HEXA", "head": ["FED DECISION", "*WEDNESDAY*"], "note": "MARKETS REPORTEDLY BRACE FOR A HIKE · US CPI ON THURSDAY",
+   "say": "The Fed decides on Wednesday. Markets reportedly brace for a rate hike. Inflation data comes Thursday.", "move": "in", "kto": "hexa"},
+  {"img": "s8.jpg", "tag": "HEXA", "head": ["GOLD ~$3,760", "*ETH ~$1,472*"], "chip": "▼ 0.8% · ▲ 2.5%",
+   "say": "Gold, three seven sixty, down almost one percent. Ether, fourteen seventy, up two and a half.", "move": "right", "kto": "hexa"},
+  {"img": "s9.jpg", "tag": "HEXA", "head": ["FEAR & GREED: 3", "*EXTREME FEAR*"], "note": "XRP ~$0.80 ▲2.6% · BTC ETF ASSETS ~$70B (CMC)",
+   "say": "Fear and Greed: three. Still extreme fear.", "move": "in", "kto": "hexa"},
+  {"img": "s10.jpg", "tag": "TODAY'S LESSON", "head": ["I DON'T TRADE", "*THE NEWS*"],
+   "say": "Big events make big candles. I don't trade the news. I trade my line after it.", "move": "left", "kto": "szef"},
+  {"img": "s11.jpg", "tag": "WHAT I WATCH NEXT", "head": ["WEDNESDAY:", "*THE CANDLE*", "*AFTER THE FED*"],
+   "say": "Wednesday, I watch the candle that closes after the Fed. Not the first spike.", "move": "out", "kto": "szef"},
+  {"img": "s12.jpg", "tag": "YOUR CALL", "head": ["$50K", "*OR $45K*", "*FIRST?*"],
+   "say": "Fifty first, or forty five? Tell me below. This is not financial advice, just data.", "move": "in", "kto": "szef"}
+ ]
+}
