@@ -620,3 +620,4 @@ UPDATE: 2026-12-07 04:52 C:\Hexa\finanse\revolut_powiad.py (serwer): blokada jed
 Szef ogłasza konkurs: najlepszy bot trafi do PANELU SZEFA.
 Czołówka: 💧 Hexa, 🔥 Turbo, 🦊 Lis (Golden Fox).
 Zasady: liczą się wyniki na żywo do 31.12.2026 (zysk, obsunięcie, stabilność), potem walk-forward. Wybór i ewentualna wymiana w panelu dopiero po zakończeniu zamrożenia (od 1.01.2027).
+Od szefa: miejsce w moim panelu to wyróżnienie — osobiście będę go używał codziennie.
