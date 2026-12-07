@@ -621,3 +621,4 @@ Szef ogłasza konkurs: najlepszy bot trafi do PANELU SZEFA.
 Czołówka: 💧 Hexa, 🔥 Turbo, 🦊 Lis (Golden Fox).
 Zasady: liczą się wyniki na żywo do 31.12.2026 (zysk, obsunięcie, stabilność), potem walk-forward. Wybór i ewentualna wymiana w panelu dopiero po zakończeniu zamrożenia (od 1.01.2027).
 Od szefa: miejsce w moim panelu to wyróżnienie — osobiście będę go używał codziennie.
+2026-12-07 09:46 | Reżyser (Karuzela 10:00) | BTC +10.1% · XRP +8.3% · FEAR & GREED 4 | IG ok (media 17921204799497105), Ensō ✔ | ok
