@@ -156,3 +156,5 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 
 - 2026-12-07: IG karuzela "XRPL quantum test" (4 slajdy, posty/2026-12-07-xrpl-quantum), opublikowana, media id 18168148555494921. Źródło CoinDesk 7.12.2026.
 - 2026-12-07 — Rozliczenie miesiąca (7.11–7.12) przez Mózg: sekcje „Wyniki po miesiącu” w plan_wzrostu, plan_boty, plan_skanery (IG 101→116, YT 7→15; Hexa/Turbo PF 1,37/1,51; skaner 4 ulepszenia, śr. −0,47 R przy n=3).
+
+- 2026-12-07: Lab krypto: dane 15m Binance (BTC/XRP/ALGO od 06.2023, ONDO od 04.2025) w C:\Hexa\lab\krypto; test 6 strategii z materialow szefa x trend EMA x TF wejscia x SL/TP (test1/test2). Najlepsze: wybicie+wolumen 1h SL3ATR/TP3R (+89R/1102 transakcji) i POC dzienny przeciecie 1h SL3/TP3 (+85R/719). Nic nie wdrozone.
