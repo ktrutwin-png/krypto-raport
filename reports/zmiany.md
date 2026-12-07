@@ -151,3 +151,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-06 22:52 — Na prośbę szefa (idzie spać): automat C:\Hexa\lab\zamknij_shorty.py zamyka jego 2 ręczne shorty XAUUSD bez SL (konto demo 10013544792, tickety 153013278767 0,05 lota @3710,9 i 153013376616 0,02 lota @3721,83; o 22:50 razem ok. −508 $) po otwarciu rynku o 00:00 NL, gdy spread ≤0,60 $ (maks. 20 min czekania). Log: C:\Hexa\lab\logi\zamknij_shorty.log.
 - 2026-12-07 03:29 | rój: −RSI2 H4, −PAXG; IBKR Szybki/Warianty znów praca
 - 2026-12-07 03:29 | plan: sobota MYTH vs FACT → LIQUIDATION MAP
+- 2026-12-07 04:52 | Księgowy: blokada 1 kopii (po restarcie)
