@@ -153,3 +153,5 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-07 03:29 | plan: sobota MYTH vs FACT → LIQUIDATION MAP
 - 2026-12-07 04:52 | Księgowy: blokada 1 kopii (po restarcie)
 - 2026-12-07 05:05 — Shorty szefa zamknięte 7.12 00:00:03 NL po ask 3809,30: #153013278767 −492,00 $, #153013376616 −174,94 $ (razem −666,94 $); saldo demo 510,70 $. **Błąd automatu (Claude)**: o 23:00 przyszedł tick bez handlu (No prices, 1400 prób), więc zegar 20 min czekania na spread wystartował za wcześnie i przy prawdziwym otwarciu o 00:00 zamknął od razu przy spreadzie 18,70 $ — koszt spreadu ok. 130 $ ponad normalny. Lekcja: czekać na pierwszą udaną transakcję / mierzyć czas od realnego otwarcia, nie od pierwszego ticka.
+
+- 2026-12-07: IG karuzela "XRPL quantum test" (4 slajdy, posty/2026-12-07-xrpl-quantum), opublikowana, media id 18168148555494921. Źródło CoinDesk 7.12.2026.
