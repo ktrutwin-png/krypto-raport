@@ -123,8 +123,8 @@ Mózg (Claude) wydaje rozkazy i kontroluje wyniki; agent odpowiada za wykonanie.
 - Raport 18:00 zawsze ma co najmniej jedną scenę o złocie i jedną o bankach/makro, jeśli był taki news w ciągu ostatnich 12 h.
 
 ## Kalendarz
-- ⚠️ OD 26.11 do 9.12 (test, decyzja Mózgu 25.11): Reel 10:00 pon–sob = TYLKO format „KARUZELA GRA” (tools/reel/README.md, sekcja ⭐). Filar dnia (CLAIM CHECK / CRYPTO 101 / ETF FLOWS / BTC vs GOLD / BIGGEST MOVE / MYTH vs FACT) przechodzi na Raport 18:00. Ta linia ma pierwszeństwo przed linią niżej.
-- (do 25.11) 10:00 Reel wg filaru dnia (pon CLAIM CHECK, wt CRYPTO 101, śr ETF FLOWS + cheat sheet (od 16.11 zamiast ONE NUMBER: napływy/odpływy spot ETF BTC/ETH z ostatniego tygodnia – Farside/SoSoValue, hook = pytanie w klatce 0, np. „WHO SOLD $1B OF BTC?”), czw BTC vs GOLD (R35), pt BIGGEST MOVE, sob MYTH vs FACT); niedziela Weekly Market Brief (NIEAKTUALNE – Weekly wyłączony, szef 6.12.2026).
+- ⚠️ OD 26.11 do 9.12 (test, decyzja Mózgu 25.11): Reel 10:00 pon–sob = TYLKO format „KARUZELA GRA” (tools/reel/README.md, sekcja ⭐). Filar dnia (CLAIM CHECK / CRYPTO 101 / ETF FLOWS / BTC vs GOLD / BIGGEST MOVE / LIQUIDATION MAP (sob, od 7.12 zamiast MYTH vs FACT – najsłabszy 3 tyg. z rzędu: zasięg 4 → 5 → 2)) przechodzi na Raport 18:00. Ta linia ma pierwszeństwo przed linią niżej.
+- (do 25.11) 10:00 Reel wg filaru dnia (pon CLAIM CHECK, wt CRYPTO 101, śr ETF FLOWS + cheat sheet (od 16.11 zamiast ONE NUMBER: napływy/odpływy spot ETF BTC/ETH z ostatniego tygodnia – Farside/SoSoValue, hook = pytanie w klatce 0, np. „WHO SOLD $1B OF BTC?”), czw BTC vs GOLD (R35), pt BIGGEST MOVE, sob MYTH vs FACT → od 7.12 LIQUIDATION MAP: ile dźwigni zlikwidowano w 24 h/7 dni, na jakich poziomach BTC, long vs short – CoinGlass/raporty, liczba w klatce 0); niedziela Weekly Market Brief (NIEAKTUALNE – Weekly wyłączony, szef 6.12.2026).
 - 10:23 i 18:23 ten sam film na YouTube Shorts.
 - 18:00 raport dnia (news).
 - 7.11 jednorazowo: film „How my AI system works” (IG + YT) – przedstawia konto.
@@ -144,6 +144,7 @@ Mózg (Claude) wydaje rozkazy i kontroluje wyniki; agent odpowiada za wykonanie.
 - 2026-11-16: IG 121 (spadek po czystce kont-botów z 08-10.11; nowi obserwujący 7 dni: 37), YT 13, spoza obserwujących ~69% (7 dni 09-15.11: 82 z 118 – skok 15.11 dzięki Reelowi Hexy „Comment HEXA”: zasięg 44, wyśw. 94) | filar zamieniony: ONE NUMBER → ETF FLOWS (najsłabszy 2 tyg. z rzędu: skip 100%, zasięg 5)
 - 2026-11-23: IG 121 (7 dni 16-22.11: nowi 4, zasieg 353, wysw. 557), YT 15 (Metricool, +2 tydz.), X – brak liczby obserwujacych (Typefully nie podaje), spoza obserwujacych ~90% (319 z 353) | filar bez zamiany (zaden najslabszy 2 tyg. z rzedu); do obserwacji MYTH vs FACT, BTC vs GOLD, Weekly na IG
 - 2026-11-30: IG 115 (7 dni 23-29.11: zasieg 107, wysw. 224, zapisy 0, udost. 0), YT 15 (Metricool, bez zmian – YT wstrzymany od 25.11), X – brak liczby (X wstrzymany, Typefully nie podaje), spoza obserwujacych – brak podzialu w Windsor | filar bez zamiany (zaden najslabszy 2 tyg. z rzedu); MYTH vs FACT 2. tydz. w dole – kandydat do zamiany 7.12
+- 2026-12-07: IG 116 (7 dni 30.11-06.12: zasieg 107, wysw. 255, nowi +4, zapisy 2, udost. 0), YT 15 (Metricool, bez zmian – YT wstrzymany), X – brak liczby (X wstrzymany, Typefully nie podaje), spoza obserwujacych – brak podzialu w Windsor | filar zamieniony: MYTH vs FACT → LIQUIDATION MAP (najslabszy 3 tyg. z rzedu: zasieg 4 → 5 → 2)
 
 ## R13 NOWY STYL WIDEO (od szefa 10.11) — OBOWIĄZUJE Reels I YouTube Shorts
 - Każdy Reel i każdy Short w stylu tools/okladki/STYL.md (wzór: reel_szef_v2): kilka scen po 3–5 s z hexa_gen, krzykliwe nagłówki Anton, liczba dnia na żółto, lektor + muzyka, CTA pytanie.
