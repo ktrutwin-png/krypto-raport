@@ -504,3 +504,28 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 - n ≈ 15 transakcji na sprawdzianie na instrument to mało; TOM jest tani (raz w miesiącu, mała stawka), więc idzie na demo jako zbieracz danych, nie jako pewniak.
 
 **Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 24 boty (w tym nowy TOM_IDX) + zbieracz memów. **START_LAB.ps1 nadal startuje tylko 18 pierwszych** – po restarcie serwera NFP_XAU i TOM_IDX trzeba podnieść ręcznie (zgłoszenie z 05.12 czeka na decyzję).
+
+---
+
+## 2026-12-07 (noc 20, poniedziałek) – otwarcie tygodnia: SL na złocie D1 na 3 platformach; nowy bot poza złotem: LAB_BTCW_IDX (weekend BTC → poniedziałek na indeksach)
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte):** saldo 5239,70 $, kapitał 5125,19 $. Lab MT5 wg `przeglad.py`: **−180,10 $** (299 zamkn. tr.; M8 245 tr. −1364,46 $ PF 0,68; POC 10 tr. −81,40 $; reszta +1156,18 $ PF 2,97 / +152,68 $). Złoto otworzyło tydzień luką do ~3807 i zeszło do ~3773.
+- **Jedno zdarzenie, trzy platformy:** sygnał DCH D1 SHORT złota z 20.11 zamknięty SL-em wszędzie – MT5 HT_XAU_D1 −236,11 $, **eToro DEMO GOLD SHORT (poz. 3646949765) −169,25 $** @ 3805,14 (06.12 23:12 UTC; arkusz „Transakcje” wiersz 128 uzupełniony M–Q, `etoro_pozycje.json` → zamknięte), IBKR D1 już 04.12 −213,86 $. Razem **−619 $** z jednego sygnału.
+- Pozycje M8 z flagą `stop_nowe` domknięte na plus: H/T_XAU_M30 +38,60 $ każdy, M15_TP3 +84,42 $ (trailing); M15_TP2 na BE.
+- Nowe warianty szefa z 06.12 (warianty.json 10:42): H/T_XAU_M15_SL3 (830229/830238) – pierwsze SL po −28,64 $; H/T_XAU_M15_BEZLIMIT (830255/830256) – SL po −19,09 $ (wejścia LONG @ 3807 na szczycie luki). **Uwaga:** 830255/830256 były wcześniej przypisane LAB_POC_Sesje_XAU_TP3_M3/BL (procesy nie chodzą od 05.12, w historii brak ich transakcji – kolizji nie ma, ale przy wznowieniu tamtych botów trzeba dać im nowe magic).
+- H_XAG_M30 24 tr. PF 0,92 (zostaje), T_JPY_H1 19 tr. PF 0,97 (werdykt za 1 tr.). Donchian_XAG i SK_2poz: nowe LONG XAG @ 46,94 (−39 $ każdy). Pullback_D1 SHORT XAU −43,47 $.
+- **IBKR paper** (4002 ok): 11 tr. −490,83 $, H1 LONG @ 3788,48 otwarty. **Kraken na sucho:** M8_D1 4 tr. +13,27 €, 6 SHORT-ów; FALA_D1 LONG ALGO; MemyC 0 tr. (BTC 46,4k < EMA50 H4 52,3k). **eToro DEMO:** brak otwartych pozycji laboratorium; Kontra D1 GBPUSD – ostatnia świeca 04.12 1,36 × ATR < 1,8 → brak sygnału.
+- **M9:** zbieracz 206,7k tokenów, 0 błędów; FalaB 9 tr. −10,92 $ (3 otwarte), C 0 tr.
+
+**Werdykty:** brak (żaden wariant nie przekroczył progu 20 tr. z PF < 0,9). Wyłączonych: 0.
+
+**Lekcja:** ten sam sygnał D1 złota puszczony równolegle na MT5, IBKR i eToro to nie trzy testy, tylko jeden test z potrojoną stawką – SL 1R ≈ 6–7% ruchu na D1, a luka weekendowa przeskoczyła SL na wszystkich naraz. Przy kolejnych wdrożeniach „na wszystkie platformy” liczyć łączne ryzyko na sygnał, nie na platformę.
+
+**Nowy pomysł (`narzedzia\backtest_noc20.py`, 324 przebiegi, MT5 M15 07.2022–12.2026 + BTC D1 z publicznego API Kraken 12.2024–12.2026 = 94–103 weekendy, koszt = spread świecy, nauka/sprawdzian 70/30 po datach):**
+1. **BTC_WEEKEND** (powtórka z nocy 19 na danych Kraken) – zwrot BTC piątek → niedziela; poniedziałek 1. świeca M15 indeksu za/kontra BTC, SL/TP w ATRd. **Z kontrolą** (każdy poniedziałek LONG).
+   - „za”, bez progu, SL 0,5 / TP 0,5 ATRd: **US500 nauka 1,43 (64) → spr 2,28 (30)**; **US30 1,36 → 2,31**; USTEC 1,12 → 2,32; DE40 1,48 → 1,43. Kontrola LONG: US500 1,10 → 1,28. Lustro „kontra”: spr 0,50–0,85 → kierunek BTC naprawdę coś mówi o poniedziałku.
+   - Progi 2% / 4%: za mało transakcji (8 / 2 na sprawdzianie) i odwrócone znaki między połowami → odrzucone. UK100 – za mało danych, JP225 – brak symbolu.
+   - **Werdykt: na demo → `LAB_BTCW_IDX` (magic 830267, US500 + US30 M15, SL 0,5 / TP 0,5 ATRd, ryzyko 0,5%, raz w tygodniu/instrument).** Test na historii: 15 sygnałów 31.08–07.12 na obu indeksach (07.12 LONG, BTC +2,10%). `py_compile` ok, proces żyje, dopisany do `lista.json` (kopia `.bak_20261207`). Pierwsze wejście: poniedziałek 14.12. Uczciwie: świeca poniedziałku na MT5 zaczyna się o 23:00 UTC w niedzielę, więc BTC jest brany ~45 min przed zamknięciem świecy D1 (w backteście – pełne zamknięcie).
+2. **LUKA_IDX** (zamykanie luki poniedziałkowej na indeksach, kontra i „za”) – **odrzucony**: na nauce PF 0,3–1,3 bez stałego znaku, sprawdzian w okolicach 1,0; jedyne „dobre” komórki mają n ≤ 13.
+
+**Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 25 botów (nowy BTCW_IDX) + zbieracz memów. **START_LAB.ps1 nadal startuje tylko 18 pierwszych** – po restarcie serwera NFP_XAU, TOM_IDX i BTCW_IDX trzeba podnieść ręcznie (zgłoszenie z 05.12 czeka na decyzję).
