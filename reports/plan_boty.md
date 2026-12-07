@@ -174,3 +174,17 @@ Wykonawca: 🧪 Laboratorium. M8 ma pierwszeństwo, ale KROK 0 z M9 uruchom od r
 - 2026-12-04 04:50 | Mechanik: Z062 – kopia nocna bez klonów repo/przeglad/SDK (C:\Hexa 5,91→2,07 GB, 87,5→22,6 tys. plików, test robocopy /L), weryfikacja 05.12 03:30
 
 - 2026-12-06 04:46 Mechanik (nd): Z043/Z063/Z069/Z070 – wszystkie poza granicami (prompty/flagi zadań, git stash drop zablokowany ponownie) → gotowe poprawki, czeka na wdróż Mózgu; Z070 pilne przed briefingiem 08:00
+## Wyniki po miesiącu (7.11 → 7.12.2026, Mózg)
+Źródła: serwer boty_rozwoj.log (karta 5.12, konto botów 5058971085, zamknięte, netto) i szef_vs_boty.csv. Konto ręczne szefa 10013544792 – tylko odczyt.
+| Bot | BAZA 7.11 | Teraz (od 16.11) | Cel PF ≥1,1 i DD <15% |
+|---|---|---|---|
+| Hexa | 4 tr, PF 2,41, +131 $ | 30 tr, traf. 50%, PF 1,37, DD 361 $, +174,62 $ | TAK (ale ost. 7 dni PF 0,12, −213 $) |
+| Turbo | 5 tr, PF 0,91, −45 $ | 32 tr, traf. 53%, PF 1,51, DD 343 $, +245,18 $ | TAK (ost. 7 dni PF 0,18, −243 $) |
+| Laboratorium | – | 288 tr, traf. 42%, PF 1,00, −12,87 $ | NIE |
+| Kraken Kelt1h | 0 tr | 9 tr, traf. 22%, PF 0,04, −50,29 € | NIE |
+| Indeksy VOO / IB Skaner | 0 tr | 0 tr / 0 tr (brak sygnałów) | brak danych |
+| eToro demo | 60 tr, PF 0,30, −1 746 $ | poza kartą Mechanika od 16.11 | – |
+- Ulepszenia „GOTOWE DO WDROŻENIA” (strategie): 1 (Indeksy VOO DCH, 701 tr w teście) – wdrożone 1. Cel ≥2 – NIE. Testy hipotez: 1 (bez wejść 14:00–16:30) – odrzucony dla Hexy i Turbo. Do tego ~40 zgłoszeń technicznych (Z0xx), część czeka na „wdróż”.
+- Szef vs boty 9.11–4.12 (EUR, zamknięte): szef −1 873,90 € / 290 tr (traf. 77%) vs boty +553,82 € / 367 tr. Ostatni tydzień 28.11–4.12: szef +19,74 € vs boty −1 014,20 €.
+- Co działało: Hexa i Turbo na złocie 16–24.11 (PF >3); ryzyko jako % kapitału + SL z ATR.
+- Co Mózg zmienia od 8.12 (informacja): (1) test filtra trendu/zmienności D1 dla Hexy i Turbo – załamanie od 25.11 to nie godzina wejścia; (2) Kraken Kelt1h przy 10. transakcji i PF <0,5 → wyłączenie; (3) Laboratorium – przez grudzień Lis 🦊 vs Lis Klasyk, 1.01 zostaje lepszy, boty Lab z PF <0,8 po ≥30 tr do wyłączenia; (4) cel na styczeń: każdy tydzień na plus, minimum 2 ulepszenia z testem w obu połowach.
