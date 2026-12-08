@@ -16,3 +16,4 @@ Srednio na odcinek: ok. 8,4 views, 6,9 reach.
 
 ## Odcinki testu
 - Day 12 (07.12, pon – mechanizm: PYTANIE): hook "Why is everyone watching Wednesday?" (BTC +15% od dolka, a uwaga na Fed w srode). Liczby: dopisac przy nastepnym odcinku.
+- Day 13 (08.12, wt – mechanizm: KONTRAST): hook "The giants stepped in. So why red?" (BlackRock/Fidelity/Coinbase popieraja upgrade kwantowy, a BTC -2,6%). IG media 17951987661072317. Liczby: dopisac przy nastepnym odcinku.
