@@ -1,0 +1,13 @@
+The XRP Ledger just ran its 3rd quantum-resistant signature system in 5 days.
+
+On Monday the XRP Ledger Foundation moved all 6 validators of its AlphaNet testnet to Falcon in about 1h 40m, and payments kept running the whole time. Before that: ML-DSA-44 on Thursday and UOV on Saturday. Falcon's public keys are 52x smaller than UOV's, while its signatures are larger.
+
+The live XRP Ledger is unchanged. Any switch on mainnet still needs validator approval. Ripple CEO Brad Garlinghouse calls quantum defense a 2027 priority.
+
+Which of the three would you pick? Tell us in the comments.
+
+Source: CoinDesk, Dec 8, 2026. Images: Unsplash (Brecht Corbeel, Aleksandrs Zeltisevs, Maximalfocus, Jason Leung, Enis Can Ceyhan, Jonathan Borba, Ronan Furuta). Music: original.
+For information only, not investment advice.
+Follow @erl.grey83
+
+#XRP #XRPLedger #Ripple #QuantumComputing #PostQuantum #CryptoNews #Blockchain #erlgrey83
