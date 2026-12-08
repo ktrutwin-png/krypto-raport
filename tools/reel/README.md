@@ -20,7 +20,7 @@ Wylacznie raport 18:00. Styl, kolory, glos (Christopher/Sonia), postacie, tla, E
 
 ## 10:00 - karuzela CRYPTO & GOLD REPORT
 - Wzor 1:1: reports/2026-10-27-18/ (slide1-3.jpg + caption.txt), styl "SYSTEM ONLINE / NEON MARKET FEED", 3 slajdy 1080x1350:
-  1) PRZEGLAD - zloto (XAU) i BTC duze karty, XRP/XLM/XDC i reszta w tabelce 24h, dolar (DXY), total market cap, dominacja BTC, Fear&Greed;
+  1) PRZEGLAD - zloto (XAU) i BTC duze karty, w tabelce 24h ZAWSZE caly nasz portfel: XRP, XLM, XDC, ONDO, ALGO, HBAR (+ ETH, SOL) (szef 8.12.2026: brakowalo ONDO i ALGO - maja byc codziennie, tez w SCOREBOARD 24h/7d), dolar (DXY), total market cap, dominacja BTC, Fear&Greed;
   2) TOP STORIES - 3 newsy dnia, kazdy z tagiem, 2 zdaniami i zrodlem (min. 2 zrodla);
   3) SCOREBOARD 24h i 7d + 3 kafelki + TAKEAWAY.
 - TECZA TYGODNIA - CALY RAPORT W KOLORZE DNIA (szef 3.12.2026 21:36, ZASTEPUJE stary zapis "tylko kolor przewodni"): PODKLAD/SZABLON (tlo, karty, ramki, siatka, poswiata) zawsze w kolorze dnia; NAPISY (tytul, akcenty, tagi) agent dobiera dowolnie - moga byc w roznych kolorach, byle czytelne i pasujace (szef 3.12 21:37), od czerwonego w pon do fioletowego w nd: pon #FF3B3B, wt #FF8A1F, sr #FFD21F, czw #2EE66B, pt #1FA8FF, sob #5B5BFF, nd #B44BFF. Gotowa paleta: tools/raport/paleta_dnia.py (bg1/bg2/bg3, card/card2, A/B, muted) - uzywaj jej w build.py, ZERO stalego fioletu/magenty z poprzednich dni. Stale zostaja tylko: zielony/czerwony dla wzrostow/spadkow, neon, glebia, kroj. Przed publikacja sprawdz slajd 1: czy CALE tlo jest w kolorze dnia.
@@ -29,7 +29,7 @@ Wylacznie raport 18:00. Styl, kolory, glos (Christopher/Sonia), postacie, tla, E
 - Publikacja: Windsor instagram create_carousel_post. Opis jak w 2026-10-27-18/caption.txt.
 
 ## 18:00 - pelny raport dnia (szef + glos Hexy)
-- Tresc: co sie wydarzylo przez CALY dzien - dane z USA, zloto, dolar, krypto (XRP/XLM/XDC) z prawdziwymi liczbami i min. 2 zrodlami; krotki watek "nasz rozwoj" (Hexa, boty, aplikacja Hexa Trading - ogolnie); lekcja dnia (dyscyplina, cierpliwosc, ryzyko).
+- Tresc: co sie wydarzylo przez CALY dzien - dane z USA, zloto, dolar, krypto (XRP/XLM/XDC/ONDO/ALGO) z prawdziwymi liczbami i min. 2 zrodlami; krotki watek "nasz rozwoj" (Hexa, boty, aplikacja Hexa Trading - ogolnie); lekcja dnia (dyscyplina, cierpliwosc, ryzyko).
 - Postacie: szef = avatar (tools/avatar/README.md; szef NIE ma kolczykow - prompt "no earrings, no ear piercings", sprawdz uszy; BEZ ZEGARKA - szef 6.12.2026: prompt "no wristwatch, bare wrists", zadnych ujec "dlon z zegarkiem", sprawdz nadgarstki), glos Christopher: LEKTOR_GLOS=en-US-ChristopherNeural, LEKTOR_RATE=-6%, LEKTOR_PITCH=-8Hz. Hexy NIE widac - tylko jej glos (scena "kto": "hexa", glos Sonia), 2-3 wymiany dialogu: szef pyta, Hexa podaje dane dnia.
 - Sceny: szef w swoim biurze tradera / w miescie, kazdy dzien inne ujecia. Cala pula Cloudflare (10k neuronow/dzien, reset 01:00 czasu NL) na 18:00: 6-8 nowych scen FLUX.2 (tools/avatar/), reszta z banku tools/avatar/bank/. Kazda nowa scene dopisz do banku.
 - TLO DOPASOWANE DO TEMATU i za kazdym razem ZASKAKUJACE: rozmowa o Fed -> budynek Rezerwy Federalnej, o zlocie -> np. skarbiec, sztabki, wykres zlota (Fort Knox to tylko przyklad). Przed renderem sprawdz tla z ostatnich 7 odcinkow w reports/diary_18.md i nie powtarzaj. KLIMAT I KOLORYSTYKA MARKI STALE (nasz neonowy cyberpunk z glebia) - zmienia sie tylko tresc i motyw.

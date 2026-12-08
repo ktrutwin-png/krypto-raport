@@ -159,3 +159,5 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 
 - 2026-12-07: Lab krypto: dane 15m Binance (BTC/XRP/ALGO od 06.2023, ONDO od 04.2025) w C:\Hexa\lab\krypto; test 6 strategii z materialow szefa x trend EMA x TF wejscia x SL/TP (test1/test2). Najlepsze: wybicie+wolumen 1h SL3ATR/TP3R (+89R/1102 transakcji) i POC dzienny przeciecie 1h SL3/TP3 (+85R/719). Nic nie wdrozone.
 - 2026-12-08 03:30 | Rój: +Cykl krypto, procesy potwierdzone
+
+- 2026-12-08 10:55 | Karuzela 10:00 | szef: brakowalo ONDO i ALGO z portfela - od 9.12 tabelka i scoreboard zawsze z XRP, XLM, XDC, ONDO, ALGO, HBAR (+ETH, SOL); zasada w tools/reel/README.md
