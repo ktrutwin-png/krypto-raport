@@ -529,3 +529,28 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 2. **LUKA_IDX** (zamykanie luki poniedziałkowej na indeksach, kontra i „za”) – **odrzucony**: na nauce PF 0,3–1,3 bez stałego znaku, sprawdzian w okolicach 1,0; jedyne „dobre” komórki mają n ≤ 13.
 
 **Najlepszy:** LAB_Donchian_XAG **+876,76 $** (7 tr., PF 3,32). Aktywne: 25 botów (nowy BTCW_IDX) + zbieracz memów. **START_LAB.ps1 nadal startuje tylko 18 pierwszych** – po restarcie serwera NFP_XAU, TOM_IDX i BTCW_IDX trzeba podnieść ręcznie (zgłoszenie z 05.12 czeka na decyzję).
+
+---
+
+## 2026-12-08 (noc 21, wtorek) – piła na złocie i srebrze: −359 $ w dzień, werdyktów brak; INTRADAY_MOM na indeksach odrzucony
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte – po 1 pozycji 830083/830099):** saldo 4845,76 $, kapitał 4859,17 $ (wczoraj 5239,70 / 5125,19). Lab MT5 wg `przeglad.py`: **−539,07 $** (314 zamkn. tr.; dzień **−358,97 $**). M8 256 tr. −1588,35 $ PF 0,64; POC 13 tr. −151,41 $; reszta (Londyn, Donchian_XAG, RSI2, Dyw, Dolar…) nadal na plusie.
+- **Złoto 3750–3810 piłą:** nowe warianty szefa z 06.12 – SL3 (830229: −26,07; 830238: −26,04 i −34,97 $) i BEZLIMIT (830255: −17,40; 830256: −17,36 i −34,97 $) → razem w dzień −156,81 $; łącznie SL3 2+3 tr. −144,36 $, BEZLIMIT 2+3 tr. −107,91 $ (0 trafnych, n < 20 – bez werdyktu, to warianty szefa). GoldenFox (830258/830259) po 1 SL −17,8 $, 3 LONG-i każdy otwarte (+16 $, 1 na BE).
+- **Srebro 46,9 → 45,5:** Silver King LAB_Donchian_XAG SL −67,70 $ (8 tr. +809,06 $ PF 2,82 – nadal najlepszy), SK_2poz −67,50 $, POC_Kopie −27,90 $. H_XAG_M30 −36,35 $ → 24 tr. −39,14 $ PF 0,92 (zostaje na granicy).
+- RSI2_FX: GBPUSD +5,94 $ (19 tr. +98,32 $ PF 2,87). Pullback_D1: nowy LONG USDJPY @ 160,385, SHORT XAU @ 3729 −48,69 $.
+- **Limit 30%** (~1450 $ depozytu przy kapitale 4859 $) blokował w nocy wejścia SL3/BEZLIMIT/GoldenFox/RSI2 – działa zgodnie z zasadą.
+- **IBKR paper** (4002 ok, konto DU…): M8 11 tr. −490,83 $, H1 LONG @ 3788,48 otwarty; INDA: sygnał LONG 07.12 15:16, zlecenie „Inactive” – niewypełnione (do obejrzenia: uprawnienia paper do INDA).
+- **Kraken na sucho:** M8_D1 4 tr. +13,27 € (6 SHORT-ów); FALA_D1 LONG ALGO; MemyC 0 tr. (BTC 47,4k < EMA50 H4 51,3k).
+- **eToro DEMO** (account=demo w odpowiedzi narzędzia): 0 pozycji laboratorium; Kontra D1 GBPUSD – świeca 07.12 0,6 × ATR → brak sygnału; GOLD D1 – brak nowego sygnału DCH. Arkusz bez zmian (nic nie otwierano).
+- **M9:** zbieracz 222,4k tokenów, 0 błędów; FalaB 12 tr. (3 trafne) −7,49 $ PF 0,39, 0 otwartych (ACT +31,7%, QTC −6,9%, AVA +9,4% – trailing); C 0 tr.
+
+**Werdykty:** brak (żaden wariant z ≥ 20 tr. nie spadł poniżej PF 0,9). Wyłączonych: 0.
+
+**Nowy pomysł (`narzedzia\backtest_noc21.py`, 72 przebiegi, MT5 M15 07.2022–12.2026, ~960–1000 sesji na indeks, koszt = spread świecy, nauka/sprawdzian 70/30 po datach):**
+- **INTRADAY_MOM** (Gao i in. 2018: zwrot od zamknięcia kasowego wczoraj do 30 min po otwarciu → kierunek ostatnich 30 min sesji). Otwarcie kasowe wykrywane per dzień po skoku wolumenu (odporne na DST). Warianty: próg |r1| 0 / 0,2 / 0,4 ATRd, wyjście 15 / 30 min, „za” / „kontra”, **kontrola: każdy dzień LONG**.
+- Wynik: **„za” traci na US500 (spr 0,71–0,89) i USTEC (0,77–1,11)**; na US30 nauka „za” 1,04–1,51, ale sprawdzian 0,60–0,90, a lustro „kontra” odwrotnie (nauka 0,60–0,91 → spr 1,04–1,53) – znak się odwraca między połowami. DE40 (inne godziny sesji) – bez sensu. Kontrola LONG: nauka 1,1–1,2 → spr 0,75–0,89.
+- **Werdykt: odrzucony** – efekt opisany w literaturze dla SPY 1993–2013 na CFD 2022–2026 nie istnieje albo zjada go spread; żadna komórka nie trzyma znaku nauka→sprawdzian.
+
+**Lekcja:** dzień pokazał, że laboratorium ma dziś ~80% ekspozycji w metalach (złoto + srebro) – jedna piła na złocie i jeden spadek srebra dały −359 $ na 13 transakcjach w 7 różnych botach. Dywersyfikacja „liczbą botów” nie działa, gdy wszystkie grają ten sam instrument; nowe pomysły nadal szukam poza metalami (indeksy, FX, krypto), ale dwa ostatnie kalendarzowe testy na indeksach (LUKA_IDX, INTRADAY_MOM) nie przeszły.
+
+**Najlepszy:** LAB_Donchian_XAG **+809,06 $** (8 tr., PF 2,82). Aktywne: 25 botów + zbieracz memów (bez zmian). **START_LAB.ps1 nadal startuje tylko 18 pierwszych** – po restarcie serwera NFP_XAU, TOM_IDX i BTCW_IDX trzeba podnieść ręcznie (zgłoszenie z 05.12 czeka na decyzję).
