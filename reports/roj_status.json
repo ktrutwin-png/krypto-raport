@@ -1,5 +1,5 @@
 {
- "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl.",
+ "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl. | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale).",
  "agenci": [
   {
    "n": "Raport 12",
@@ -152,18 +152,6 @@
    "teraz_pl": "Czeka na otwarcie rynku złota."
   },
   {
-   "n": "Indeksy",
-   "s": "blad",
-   "ostatnio": "09.12 15:34 – PROCES NIE DZIAŁA na serwerze",
-   "typ": "bot",
-   "en": "Index bot (DAX ETF, SPY)",
-   "gdzie": "MetaTrader 5 demo",
-   "nazwa_en": "Indices",
-   "teraz_en": "Waiting for index markets to open.",
-   "pl": "Bot na indeksy (ETF na DAX, SPY)",
-   "teraz_pl": "Czeka na otwarcie rynków indeksów."
-  },
-  {
    "n": "Panel",
    "s": "czeka",
    "ostatnio": "09.12 03:3x – proces działa na serwerze",
@@ -174,45 +162,6 @@
    "teraz_en": "Ready for the owner's manual trades.",
    "pl": "Prywatny panel na Telegramie do własnych, ręcznych transakcji właściciela",
    "teraz_pl": "Gotowy na ręczne transakcje właściciela."
-  },
-  {
-   "n": "Kraken Keltner 1h",
-   "s": "blad",
-   "opis": "bot krypto Freqtrade, wybicie z kanału Keltnera 1h z wolumenem, 10 par EUR (na sucho, od 18.11).",
-   "ostatnio": "09.12 15:34 – PROCES NIE DZIAŁA na serwerze",
-   "typ": "bot",
-   "en": "Crypto Keltner breakout, 1h, 10 EUR pairs",
-   "gdzie": "Freqtrade dry-run",
-   "nazwa_en": "Kraken Keltner 1h",
-   "teraz_en": "Watching 10 EUR pairs on the 1-hour chart for volume breakouts.",
-   "pl": "Wybicie Keltnera na krypto, 1h, 10 par EUR",
-   "teraz_pl": "Szuka wybić z wolumenem na 10 parach EUR (wykres 1h)."
-  },
-  {
-   "n": "Kraken EMA 4h",
-   "s": "blad",
-   "opis": "bot krypto Freqtrade, przecięcie EMA9/21 nad EMA200 na 4h, 10 par EUR (na sucho, od 18.11).",
-   "ostatnio": "09.12 15:34 – PROCES NIE DZIAŁA na serwerze",
-   "typ": "bot",
-   "en": "Crypto EMA crossover in trend, 4h, 10 EUR pairs",
-   "gdzie": "Freqtrade dry-run",
-   "nazwa_en": "Kraken EMA 4h",
-   "teraz_en": "Watching 10 EUR pairs on the 4-hour chart for EMA crossovers.",
-   "pl": "Przecięcie EMA w trendzie, 4h, 10 par EUR",
-   "teraz_pl": "Czeka na przecięcie EMA9/21 nad EMA200 na 10 parach EUR (4h)."
-  },
-  {
-   "n": "IB Skaner",
-   "s": "blad",
-   "opis": "obserwuje rynek przez Interactive Brokers i szuka sygnałów.",
-   "ostatnio": "09.12 15:34 – PROCES NIE DZIAŁA na serwerze",
-   "typ": "bot",
-   "en": "Market scanner",
-   "gdzie": "Interactive Brokers paper",
-   "nazwa_en": "IB scanner",
-   "teraz_en": "Scanning markets on the paper account.",
-   "pl": "Skaner rynku",
-   "teraz_pl": "Skanuje rynki na koncie paper."
   },
   {
    "n": "Mechanik",
@@ -305,136 +254,6 @@
    "teraz_pl": "Pisze rozdział na tę niedzielę."
   },
   {
-   "n": "Kraken Pro krótki",
-   "s": "praca",
-   "opis": "bot margin 10x na Krakenie (na sucho), TP 0.8% + przesuwany SL, XRP/BTC/ETH.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "10x margin test, short take-profit + trailing stop",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "Kraken Pro short",
-   "teraz_en": "Holding paper positions on BTC, ETH and XRP.",
-   "pl": "Test z dźwignią 10x, krótki take-profit + trailing stop",
-   "teraz_pl": "Trzyma pozycje paper na BTC, ETH i XRP."
-  },
-  {
-   "n": "Kraken Pro średni",
-   "s": "praca",
-   "opis": "bot margin 10x na Krakenie (na sucho), TP 1.2% + przesuwany SL.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "10x margin test, medium take-profit + trailing stop",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "Kraken Pro medium",
-   "teraz_en": "Holding paper positions on BTC, ETH and XRP.",
-   "pl": "Test z dźwignią 10x, średni take-profit + trailing stop",
-   "teraz_pl": "Trzyma pozycje paper na BTC, ETH i XRP."
-  },
-  {
-   "n": "Kraken Pro ATR",
-   "s": "praca",
-   "opis": "bot margin 10x na Krakenie (na sucho), TP wg zmienności (ATR) + przesuwany SL.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "10x margin test, volatility-based take-profit",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "Kraken Pro ATR",
-   "teraz_en": "Holding paper positions on BTC, ETH and XRP.",
-   "pl": "Test z dźwignią 10x, take-profit zależny od zmienności",
-   "teraz_pl": "Trzyma pozycje paper na BTC, ETH i XRP."
-  },
-  {
-   "n": "IBKR Szybki",
-   "s": "praca",
-   "opis": "szybkie transakcje forex na koncie demo IBKR (EUR/USD, GBP/USD, USD/JPY), świece 5 min.",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze",
-   "typ": "bot",
-   "en": "Fast forex trades (EUR/USD, GBP/USD, USD/JPY)",
-   "gdzie": "Interactive Brokers paper",
-   "nazwa_en": "IBKR fast",
-   "teraz_en": "Running again, waiting for the forex market to open.",
-   "pl": "Szybkie transakcje forex (EUR/USD, GBP/USD, USD/JPY)",
-   "teraz_pl": "Znów działa, czeka na otwarcie rynku forex."
-  },
-  {
-   "n": "IBKR Warianty",
-   "s": "praca",
-   "opis": "tester 4 wariantów TP na forexie (M5/M15, 3–6 pips) na prawdziwych cenach IBKR, na sucho.",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze",
-   "typ": "bot",
-   "en": "Tests 4 take-profit variants on live forex prices",
-   "gdzie": "Interactive Brokers paper sim",
-   "nazwa_en": "IBKR variants",
-   "teraz_en": "Running again, waiting for the forex market to open.",
-   "pl": "Testuje 4 warianty take-profit na cenach forex na żywo",
-   "teraz_pl": "Znów działa, czeka na otwarcie rynku forex."
-  },
-  {
-   "n": "KP EMA TP5 SL",
-   "s": "praca",
-   "opis": "Kraken Pro margin 10x na sucho: przecięcie EMA9/21 w trendzie, TP 5%, przesuwany SL, wejście limit.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "EMA-cross rule, 5% target, trailing stop",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "KP EMA TP5 SL",
-   "teraz_en": "New bot: watching for its first signal.",
-   "pl": "Reguła przecięcia EMA, cel 5%, trailing stop",
-   "teraz_pl": "Nowy bot: czeka na pierwszy sygnał."
-  },
-  {
-   "n": "KP EMA TP5",
-   "s": "praca",
-   "opis": "Kraken Pro margin 10x na sucho: przecięcie EMA9/21 w trendzie, TP 5%, bez SL, wejście limit.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "EMA-cross rule, 5% target",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "KP EMA TP5",
-   "teraz_en": "New bot: watching for its first signal.",
-   "pl": "Reguła przecięcia EMA, cel 5%",
-   "teraz_pl": "Nowy bot: czeka na pierwszy sygnał."
-  },
-  {
-   "n": "KP EMA TP3",
-   "s": "praca",
-   "opis": "Kraken Pro margin 10x na sucho: przecięcie EMA9/21 w trendzie, TP 3%, bez SL, wejście limit.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "EMA-cross rule, 3% target",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "KP EMA TP3",
-   "teraz_en": "New bot: watching for its first signal.",
-   "pl": "Reguła przecięcia EMA, cel 3%",
-   "teraz_pl": "Nowy bot: czeka na pierwszy sygnał."
-  },
-  {
-   "n": "KP 3 świece TP5",
-   "s": "praca",
-   "opis": "Kraken Pro margin 10x na sucho: reguła szefa (3 świece), duży TP 5%, bez SL, wejście limit.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "Three-candle rule, 5% target",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "KP 3 candles TP5",
-   "teraz_en": "New bot: watching for its first signal.",
-   "pl": "Reguła trzech świec, cel 5%",
-   "teraz_pl": "Nowy bot: czeka na pierwszy sygnał."
-  },
-  {
-   "n": "KP Bollinger TP5",
-   "s": "praca",
-   "opis": "Kraken Pro margin 10x na sucho: powrót do wstęgi Bollingera w trendzie, TP 5%, bez SL, wejście limit.",
-   "ostatnio": "09.12 03:3x – paper_margin działa na serwerze",
-   "typ": "bot",
-   "en": "Bollinger-band rule, 5% target",
-   "gdzie": "Kraken Pro paper sim",
-   "nazwa_en": "KP Bollinger TP5",
-   "teraz_en": "New bot: watching for its first signal.",
-   "pl": "Reguła wstęg Bollingera, cel 5%",
-   "teraz_pl": "Nowy bot: czeka na pierwszy sygnał."
-  },
-  {
    "n": "Kalendarz",
    "s": "praca",
    "opis": "kalendarz ekonomiczny: ważne dane (High impact) na tydzień, przerwa botów ±30 min, sekcja na stronie.",
@@ -452,7 +271,7 @@
   {
    "n": "Laboratorium",
    "s": "praca",
-   "opis": "Laboratorium: odważne boty testowe na demo/paper (MT5, Kraken na sucho, IBKR paper).",
+   "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
    "ostatnio": "09.12 03:3x – proces działa na serwerze",
    "typ": "agent",
    "gdzie": "Server",
@@ -479,34 +298,6 @@
    "ostatnio": "09.12 03:3x – proces działa na serwerze"
   },
   {
-   "n": "Kraken M8 D1",
-   "s": "praca",
-   "typ": "bot",
-   "en": "Hexa-style trend rule on daily candles, paper.",
-   "pl": "Reguła trendu w stylu Hexy na świecach dziennych, na sucho.",
-   "gdzie": "Kraken paper",
-   "ikona": "🤖",
-   "tag": "Markets",
-   "nazwa_en": "Kraken M8 daily",
-   "teraz_en": "Waiting for the daily candle to close.",
-   "teraz_pl": "Czeka na zamknięcie świecy dziennej.",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze"
-  },
-  {
-   "n": "IBKR M8 XAU",
-   "s": "praca",
-   "typ": "bot",
-   "en": "Hexa-style gold rule on the IBKR paper account.",
-   "pl": "Reguła na złoto w stylu Hexy na koncie paper IBKR.",
-   "gdzie": "Interactive Brokers paper",
-   "ikona": "🤖",
-   "tag": "Markets",
-   "nazwa_en": "IBKR gold M8",
-   "teraz_en": "Back online – following gold on the IBKR paper account.",
-   "teraz_pl": "Znów działa – śledzi złoto na koncie paper IBKR.",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze"
-  },
-  {
    "n": "Lab MT5",
    "s": "praca",
    "typ": "bot",
@@ -519,20 +310,6 @@
    "teraz_en": "All test bots running, incl. the new weekend-Bitcoin signal bot on US500/US30.",
    "teraz_pl": "Działają wszystkie boty testowe, w tym nowy LAB_BTCW_IDX (sygnał weekendu BTC na US500/US30).",
    "ostatnio": "09.12 03:3x – 27/27 aktywnych botów Lab ma procesy (+SPIDI A/B osobno)"
-  },
-  {
-   "n": "Lab memy i Indie",
-   "s": "praca",
-   "typ": "bot",
-   "en": "Paper test bots: memecoin trend on Kraken, a memecoin dip-buyer on Solana (paper only), a daily wave bot on Kraken and an India ETF trend bot on IBKR paper.",
-   "pl": "Boty testowe na papierze: trend memecoinów na Krakenie, kupowanie spadków memów na Solanie (tylko papier), bot fali D1 na Krakenie i bot trendu na ETF Indii na IBKR paper.",
-   "gdzie": "Kraken · Solana · IBKR paper",
-   "ikona": "🧪",
-   "tag": "Markets",
-   "nazwa_en": "Lab memes & India",
-   "teraz_en": "All four paper test bots are running.",
-   "teraz_pl": "Wszystkie cztery boty testowe na papierze działają.",
-   "ostatnio": "09.12 03:3x – MemyC, FalaB, KR_FALA_D1 i IB Indie mają procesy"
   },
   {
    "n": "Księgowy",
@@ -574,20 +351,6 @@
    "nazwa_en": "Weekly brief",
    "teraz_en": "Next brief: Sunday morning.",
    "teraz_pl": "Kolejne podsumowanie: niedziela rano.",
-   "ostatnio": "27.11 03:3x – dopisany (zadanie harmonogramu aktywne)"
-  },
-  {
-   "n": "eToro dziennik",
-   "s": "czeka",
-   "typ": "agent",
-   "en": "Writes a daily journal of the eToro demo test and a weekly review of its rules.",
-   "pl": "Prowadzi codzienny dziennik testu na demo eToro i cotygodniowy przegląd reguł.",
-   "gdzie": "eToro demo",
-   "ikona": "📒",
-   "tag": "Markets",
-   "nazwa_en": "eToro journal",
-   "teraz_en": "Next entry: tonight.",
-   "teraz_pl": "Kolejny wpis: dziś wieczorem.",
    "ostatnio": "27.11 03:3x – dopisany (zadanie harmonogramu aktywne)"
   },
   {
@@ -773,5 +536,25 @@
    "teraz_pl": "Oba warianty grają złoto na demo; wyniki liczone osobno.",
    "ostatnio": "09.12 03:3x – dopisany (procesy LAB_SPIDI_A/B_XAU działają od 08.12)"
   }
+ ],
+ "usuniete_na_stale": [
+  "IB Skaner",
+  "IBKR M8 XAU",
+  "IBKR Szybki",
+  "IBKR Warianty",
+  "Indeksy",
+  "KP 3 świece TP5",
+  "KP Bollinger TP5",
+  "KP EMA TP3",
+  "KP EMA TP5",
+  "KP EMA TP5 SL",
+  "Kraken EMA 4h",
+  "Kraken Keltner 1h",
+  "Kraken M8 D1",
+  "Kraken Pro ATR",
+  "Kraken Pro krótki",
+  "Kraken Pro średni",
+  "Lab memy i Indie",
+  "eToro dziennik"
  ]
 }
