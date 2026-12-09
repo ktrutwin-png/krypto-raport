@@ -554,3 +554,29 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 **Lekcja:** dzień pokazał, że laboratorium ma dziś ~80% ekspozycji w metalach (złoto + srebro) – jedna piła na złocie i jeden spadek srebra dały −359 $ na 13 transakcjach w 7 różnych botach. Dywersyfikacja „liczbą botów” nie działa, gdy wszystkie grają ten sam instrument; nowe pomysły nadal szukam poza metalami (indeksy, FX, krypto), ale dwa ostatnie kalendarzowe testy na indeksach (LUKA_IDX, INTRADAY_MOM) nie przeszły.
 
 **Najlepszy:** LAB_Donchian_XAG **+809,06 $** (8 tr., PF 2,82). Aktywne: 25 botów + zbieracz memów (bez zmian). **START_LAB.ps1 nadal startuje tylko 18 pierwszych** – po restarcie serwera NFP_XAU, TOM_IDX i BTCW_IDX trzeba podnieść ręcznie (zgłoszenie z 05.12 czeka na decyzję).
+
+## 2026-12-09 (noc 22, środa) – owijka „blokada danych” blokowała WSZYSTKIE zlecenia 7 botów złota (naprawione); werdykt RSI2_FX pozytywny; INSIDE BAR H4 na FX odrzucony
+
+**Przegląd (konto demo botów 5058971085, trade_mode DEMO; Hexa/Turbo/Indeksy nietknięte – po 1 pozycji 830083/830099):** saldo 4672,87 $, kapitał 4593,46 $ (wczoraj 4845,76 / 4859,17). Lab MT5 wg `przeglad.py`: **−677,88 $** (326 zamkn. tr.; dzień **−138,81 $**). M8 257 tr. −1605,26 $ PF 0,64; POC 14 tr. −157,72 $; POC_Sesje 8 tr. −160,66 $.
+- **Złoto 3786 → 3746 w nocy 08/09.12:** GoldenFox 830258/830259 −80,24 $ (2 × BE −0,13, potem SL −31,84 / −31,57 / −16,31 $), POC_Sesje 830250 −16,30 $, POC_Sesje1 830251 −31,53 $, POC_Londyn −6,31 $, M8 SL3 830229 −16,91 $.
+- RSI2_FX: GBPUSD TP +12,48 $ → **20 tr., +110,80 $, PF 3,11 – werdykt pozytywny, zostaje** (spr. backtestu 1,37 / 1,10 – na żywo lepiej).
+- SPIDI A/B (szef 08.12, osobne konta demo i terminale MT5_spidiA/B, magic 830280/830281) – działają (B SHORT @ 3767,96 → SL na wejście, A trailing za TP); **poza `przeglad.py`** (inne konta) – do policzenia osobno.
+- **IBKR paper** (4002 ok, konto DU…): M8 11 tr. −490,83 $, H1 LONG @ 3788,48 otwarty (złoto 3755); INDA: 2. sygnał LONG 08.12 20:16 znów „Inactive” – niewypełniony (paper bez uprawnień do INDA? – do sprawdzenia przez szefa w portalu IB).
+- **Kraken na sucho:** M8_D1 4 tr. +13,27 € (6 SHORT-ów, D15 na BE); MemyC 0 tr. (BTC 47,3k < EMA50 H4 50,4k).
+- **eToro DEMO** (account=demo w odpowiedzi narzędzia): 0 pozycji; Kontra D1 GBPUSD – świeca 08.12 0,55 × ATR → brak sygnału; GOLD D1 – brak sygnału DCH. Arkusz bez zmian.
+- **M9:** zbieracz 238,5k tokenów, 0 błędów; FalaB 12 tr. (3 trafne) −7,49 $ PF 0,39, 0 otwartych, 14 kandydatów bez sygnału; C 0 tr.
+
+**🔧 Awaria (najważniejsze dziś):** łatka szefa z 08.12 20:15 (`C:\Hexa\lab\blokada_danych.py` – zakaz wejść na złocie 30 min przed / 15 po danych USD) owija `mt5.order_send` i woła oryginał jako `oryg(req, *a, **k)`. Biblioteka MetaTrader5 (funkcja w C) odrzuca pusty `**k` → zwraca `None` z błędem **(−2, „Unnamed arguments not allowed”)**. Skutek: od restartu 08.12 20:17 boty z łatką (M8_HexaTurbo, Londyn, NR4, Dolar, Dyw, POC_Kopie, POC_Londyn) **nie mogły otworzyć, zamknąć ani przesunąć SL** żadnej pozycji – nie tylko w oknie danych. Ślad: NR4 09.12 00:00 „BLAD zlecenia None (−2, …)” – sygnał stracony. Test na koncie demo zleceniem z wolumenem 0 (bez ryzyka): bez owijki 10014 „Invalid volume”, z owijką `None (−2)`. **Poprawka 1 linii** (`oryg(req)` gdy brak dodatkowych argumentów; kopia `.bak_20261209_owijka`), test ponownie: 10014 z owijką i bez; 7 botów zrestartowanych 02:27 (POC_Kronos nie działał – nie podnosiłem). Blokada w oknie danych dalej działa (ta sama gałąź kodu, nietknięta).
+⚠️ **Dla szefa:** ta sama owijka jest wpięta w `launch_demo_boty.py` **Hexy i Turbo** (kopia .bak_20261208_blokada) – procesy Hexy/Turbo działają od 28.11, więc jeszcze jej nie załadowały. Kodu Hexy/Turbo nie ruszałem; poprawka siedzi w `blokada_danych.py`, więc po ich restarcie zlecenia będą działać. Bez tej poprawki pierwszy restart Hexy/Turbo zablokowałby im wszystkie zlecenia.
+
+**Werdykty:** RSI2_FX ✅ (20 tr., PF 3,11). Wyłączonych: 0.
+
+**Nowy pomysł (`narzedzia\backtest_noc22.py`, 80 przebiegów, MT5 H4 12 000 świec ≈ 8 lat, 5 par FX, koszt = spread, nauka/sprawdzian 70/30 po czasie):**
+- **INSIDE BAR H4** – po świecy wewnętrznej zlecenie stop na wybicie świecy-matki; warianty: z trendem D1 (close vs SMA50), przeciw, oba kierunki, **kontrola: losowy kierunek**; TP 1 / 1,5 / 2 / 3R, SL druga strona matki.
+- Wynik: „z trendem” traci prawie wszędzie (EURUSD nauka 0,75–0,99 / spr 0,67–0,90; GBPUSD 0,67–0,89 / 0,55–0,81; AUDUSD 0,83–0,86 / 0,64–0,98); jedyne pary nauka ≥ 1 i spr ≥ 1 (USDJPY „oba” 1,5–2R: 1,05–1,09 / 1,03–1,19; AUDUSD „oba” 3R 1,22 / 1,08) nie odróżniają się od kontroli losowej (USDJPY losowy 2R: 1,08 / 1,19).
+- **Werdykt: odrzucony** – wybicie inside bara na FX H4 to szum + spread; żaden wariant nie bije losowego kierunku.
+- Uwaga techniczna: `copy_rates_from_pos("EURJPY")` (symbol spoza Market Watch) zawiesił moje skrypty na kilka minut i spowolnił `initialize` (16,7 s) – boty działały dalej (dziennik terminala bez przerw), EURJPY wyrzucony z testu.
+
+**Lekcja:** łatka „bezpieczeństwa” bez testu zlecenia potrafi wyłączyć cały handel po cichu – boty dalej „żyją” (proces, log), tylko nic nie otwierają. Każda owijka na `order_send` musi przejść test zleceniem z wolumenem 0 (retcode 10014) przed restartem botów.
+
+**Najlepszy:** LAB_Donchian_XAG **+809,06 $** (8 tr., PF 2,82). Aktywne: 25 botów + SPIDI A/B + zbieracz memów (bez zmian).
