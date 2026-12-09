@@ -535,6 +535,30 @@
    "teraz_en": "Both variants trading gold on demo; results are tracked separately.",
    "teraz_pl": "Oba warianty grają złoto na demo; wyniki liczone osobno.",
    "ostatnio": "09.12 03:3x – dopisany (procesy LAB_SPIDI_A/B_XAU działają od 08.12)"
+  },
+  {
+   "n": "Indeksy",
+   "s": "blad",
+   "opis": "bot na DAX i SPY (strategie DCH i D15, konto demo).",
+   "ostatnio": "09.12 15:56 – PROCES NIE DZIAŁA na serwerze"
+  },
+  {
+   "n": "Kraken Keltner 1h",
+   "s": "blad",
+   "opis": "bot krypto Freqtrade, wybicie Keltnera 1h z wolumenem, 10 par EUR (na sucho).",
+   "ostatnio": "09.12 15:56 – PROCES NIE DZIAŁA na serwerze"
+  },
+  {
+   "n": "Kraken EMA 4h",
+   "s": "blad",
+   "opis": "bot krypto Freqtrade, przecięcie EMA9/21 nad EMA200 na 4h, 10 par EUR (na sucho).",
+   "ostatnio": "09.12 15:56 – PROCES NIE DZIAŁA na serwerze"
+  },
+  {
+   "n": "IB Skaner",
+   "s": "blad",
+   "opis": "obserwuje rynek przez Interactive Brokers i szuka sygnałów.",
+   "ostatnio": "09.12 15:56 – PROCES NIE DZIAŁA na serwerze"
   }
  ],
  "usuniete_na_stale": [
