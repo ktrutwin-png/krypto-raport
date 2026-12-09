@@ -1,0 +1,41 @@
+{
+ "date": "09.12.2026",
+ "mood": "gold",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $50,500 ▲9% · ETH $1,526 ▲8% · GOLD $3,794 ▲0.8% · XRP $0.82 ▲5% · FEAR & GREED 5",
+ "licencje": "s2, s4, s5, s6, s9, s10, s11, s12: Figma generate_image gpt-image-2.5-flare (wlasne, 09.12, bank d14_faceless_f1-f8); s1 d9_kitchen_dawn (FLUX.2 wlasne, bank), s3 d6_faceless_g3, s7 d8_faceless_h3, s8 d7_faceless_g4 (Figma, wlasne, bank). FLUX.2 dzis niedostepny (pula Cloudflare wyczerpana o 17:00).",
+ "end": {
+  "a": "Day 14.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {"img": "s1.jpg", "tag": "THE TRADER'S DIARY", "head": ["DAY 14.", "*+22%*", "*IN FOUR DAYS.*"],
+   "say": "Day fourteen. Twenty two percent in four days. And the Fed hasn't spoken yet.", "move": "in", "kto": "szef"},
+  {"img": "s2.jpg", "tag": "YESTERDAY'S QUESTION", "head": ["$50K OR $42K?", "*FIFTY CAME FIRST.*"],
+   "say": "Yesterday I asked: fifty or forty two first? Fifty came first.", "move": "out", "kto": "szef"},
+  {"img": "s3.jpg", "tag": "WEDNESDAY EVENING", "head": ["HEXA,", "*HOW FAR DID IT RUN?*"],
+   "say": "Hexa, how far did it run?", "move": "in", "kto": "szef"},
+  {"img": "s4.jpg", "tag": "HEXA", "head": ["BTC ~$50,500", "*+9% TODAY*"], "chip": "▲ ~22% FROM SATURDAY'S LOW",
+   "say": "Bitcoin, about fifty thousand five hundred. Up nine percent today, around twenty two from Saturday's low.", "move": "right",
+   "anim": {"dir": "up", "label": "$50,500"}, "kto": "hexa"},
+  {"img": "s5.jpg", "tag": "HEXA · THE STRANGER PART", "head": ["\"IS BITCOIN DEAD?\"", "*ASKED ON TUESDAY*"], "note": "THE ECONOMIST, REPORTEDLY (CRYPTOSLATE)",
+   "say": "The stranger part: on Tuesday, The Economist reportedly asked if Bitcoin was dead for real.", "move": "in", "kto": "hexa"},
+  {"img": "s6.jpg", "tag": "HEXA", "head": ["GAMESTOP", "*SOLD ALL ITS BTC*"], "note": "~3,858 BTC, SEC FILING · THE BLOCK, CMC (REPORTEDLY)",
+   "say": "And GameStop reportedly sold all of its bitcoin, about thirty eight hundred coins.", "move": "left", "kto": "hexa"},
+  {"img": "s7.jpg", "tag": "THE QUIET ONE", "head": ["AND", "*GOLD?*"],
+   "say": "And gold?", "move": "out", "kto": "szef"},
+  {"img": "s8.jpg", "tag": "HEXA", "head": ["GOLD ~$3,794", "*ETH ~$1,526*"], "chip": "▲ 0.8% · ▲ 8%",
+   "say": "Gold, near thirty seven ninety, up almost one percent. Ether up eight.", "move": "right", "kto": "hexa"},
+  {"img": "s9.jpg", "tag": "HEXA", "head": ["FEAR & GREED: 5", "*FED IN TWO HOURS*"], "note": "XRP ~$0.82 ▲5% · BTC ETF ASSETS ~$69.6B (CMC)",
+   "say": "Fear and Greed: five. The Fed decides in two hours.", "move": "in", "kto": "hexa"},
+  {"img": "s10.jpg", "tag": "TODAY'S LESSON", "head": ["A BREAK ASKS.", "*THE RETEST ANSWERS.*"],
+   "say": "A break is a question. The retest is the answer. I don't celebrate the line, I wait for it to hold.", "move": "left", "kto": "szef"},
+  {"img": "s11.jpg", "tag": "WHAT I WATCH NEXT", "head": ["TOMORROW:", "*THE CLOSE*", "*AFTER THE FED*"],
+   "say": "Tomorrow I check one thing: the daily close after the Fed.", "move": "out", "kto": "szef"},
+  {"img": "s12.jpg", "tag": "YOUR CALL", "head": ["HOLDS $50K", "*OR BACK*", "*UNDER $46K?*"],
+   "say": "Holds fifty, or back under forty six? Tell me below. This is not financial advice, just data.", "move": "in", "kto": "szef"}
+ ]
+}
