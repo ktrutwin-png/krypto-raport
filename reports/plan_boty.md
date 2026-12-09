@@ -178,6 +178,7 @@ Wykonawca: 🧪 Laboratorium. M8 ma pierwszeństwo, ale KROK 0 z M9 uruchom od r
 - 2026-12-04 04:50 | Mechanik: Z062 – kopia nocna bez klonów repo/przeglad/SDK (C:\Hexa 5,91→2,07 GB, 87,5→22,6 tys. plików, test robocopy /L), weryfikacja 05.12 03:30
 
 - 2026-12-06 04:46 Mechanik (nd): Z043/Z063/Z069/Z070 – wszystkie poza granicami (prompty/flagi zadań, git stash drop zablokowany ponownie) → gotowe poprawki, czeka na wdróż Mózgu; Z070 pilne przed briefingiem 08:00
+- 2026-12-09 04:55 Mechanik (śr.): Z074 potwierdzone (Hexa/Turbo bez zleceń od 08.12 20:17, swingi XAU zamknięte na SL 02:44 −48,07 $ ×2) → restart czeka na wdróż Mózgu; karta 7d Hexa 7 tr −237 $, Turbo 10 tr −219 $, Lab 126 tr PF 0,58 −909 $; hipoteza filtr trendu D1 EMA20 ODRZUCONA dla obu (połowa 1 gorzej, połowa 2 nadal ujemna); szef vs boty 2–8.12: −732 € vs −1021 €.
 ## Wyniki po miesiącu (7.11 → 7.12.2026, Mózg)
 Źródła: serwer boty_rozwoj.log (karta 5.12, konto botów 5058971085, zamknięte, netto) i szef_vs_boty.csv. Konto ręczne szefa 10013544792 – tylko odczyt.
 | Bot | BAZA 7.11 | Teraz (od 16.11) | Cel PF ≥1,1 i DD <15% |
