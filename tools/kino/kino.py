@@ -32,6 +32,9 @@ PITCH = float(os.environ.get("KINO_PITCH", "1.0"))
 FPS, FADE = 30, 0.45
 CFG = json.load(open(os.path.join(D, "scenes.json"))); WIDE = CFG.get("format") == "landscape"; W, H_ = (1920, 1080) if WIDE else (1080, 1920); SS = 1.25 if WIDE else 2; S = list(CFG["scenes"]); STYLE = CFG.get("style", "news")
 HANDLE = CFG.get("handle", "@erl.grey83")
+_N = len(S); _IM = [x.get("img") for x in S if x.get("img") and not x.get("d3")]  # straznik planu (opiekun 09.12): 8-10 scen, kazdy obraz raz (ZMIANA 26.11)
+if not WIDE and _N > 10: print(f"UWAGA PLAN: {_N} scen > 10 (plan 8-10, ZMIANA 26.11) – skroc scenes.json przed publikacja", file=sys.stderr, flush=True)
+if len(_IM) != len(set(_IM)): print("UWAGA PLAN: obraz uzyty wiecej niz raz: " + ", ".join(sorted({i for i in _IM if _IM.count(i) > 1})), file=sys.stderr, flush=True)
 if STYLE == "news":  # zgodnosc ze starym formatem scen (big/sub) -> naglowek u gory
     for s in S:
         if not s.get("head") and s.get("big"):

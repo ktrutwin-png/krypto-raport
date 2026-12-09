@@ -161,3 +161,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-08 03:30 | Rój: +Cykl krypto, procesy potwierdzone
 
 - 2026-12-08 10:55 | Karuzela 10:00 | szef: brakowalo ONDO i ALGO z portfela - od 9.12 tabelka i scoreboard zawsze z XRP, XLM, XDC, ONDO, ALGO, HBAR (+ETH, SOL); zasada w tools/reel/README.md
+- 2026-12-09 03:4x | kino.py ostrzega >10 scen; rój +SPIDI A/B
