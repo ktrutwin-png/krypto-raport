@@ -153,8 +153,8 @@
   },
   {
    "n": "Panel",
-   "s": "czeka",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze",
+   "s": "blad",
+   "ostatnio": "09.12 16:12 – PROCES NIE DZIAŁA na serwerze",
    "typ": "bot",
    "en": "Private Telegram panel for the owner's own manual trades",
    "gdzie": "Telegram",
