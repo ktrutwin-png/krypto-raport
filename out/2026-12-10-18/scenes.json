@@ -20,7 +20,7 @@
     "*THE TRAP*",
     "*AT $50K.*"
    ],
-   "say": "Day fifteen. The trap at fifty thousand. Most people only see it afterwards.",
+   "say": "Day fifteen. The trap at fifty thousand.",
    "move": "in",
    "kto": "szef"
   },
@@ -31,7 +31,7 @@
     "HOLDS $50K?",
     "*IT DIDN'T.*"
    ],
-   "say": "Yesterday I asked: does fifty hold? It didn't. Forty six hasn't come yet.",
+   "say": "Yesterday I asked: does fifty hold? It didn't.",
    "move": "out",
    "kto": "szef"
   },
@@ -54,7 +54,7 @@
     "*TO 4.00–4.25%*"
    ],
    "note": "2ND HIKE THIS YEAR · YAHOO FINANCE, CNBC (REPORTEDLY)",
-   "say": "It raised rates by a quarter point, to four to four and a quarter percent. Reportedly the second hike this year.",
+   "say": "A quarter point hike, to four to four and a quarter percent. Reportedly the second this year.",
    "move": "right",
    "kto": "hexa"
   },
@@ -66,7 +66,7 @@
     "*−6% TODAY*"
    ],
    "chip": "▼ ~14% THIS WEEK",
-   "say": "Bitcoin slipped under fifty after the decision. Now near forty seven three hundred, down six percent today.",
+   "say": "Bitcoin fell under fifty. Now near forty seven three hundred, down six percent.",
    "move": "left",
    "anim": {
     "dir": "down",
@@ -81,7 +81,7 @@
     "AND THE",
     "*INFLATION REPORT?*"
    ],
-   "say": "And the inflation report this afternoon?",
+   "say": "And this afternoon's inflation report?",
    "move": "out",
    "kto": "szef"
   },
@@ -93,7 +93,7 @@
     "*AS EXPECTED*"
    ],
    "note": "CHEAPER GASOLINE · CORE STILL ABOVE 2% (MORNINGSTAR, COINDESK)",
-   "say": "November inflation, three point seven percent a year, in line with forecasts. Gasoline got cheaper, core prices still above the Fed's target, reportedly.",
+   "say": "Three point seven percent a year, as expected. Core still above target, reportedly.",
    "move": "in",
    "kto": "hexa"
   },
@@ -116,7 +116,7 @@
     "*−1.4%*"
    ],
    "note": "FEAR & GREED 5 (CMC) · BTC ETF ASSETS ~$70B",
-   "say": "Gold, near thirty seven thirty seven, down about one and a half percent. Fear and Greed, still five.",
+   "say": "Near thirty seven thirty seven, down one and a half. Fear and Greed: five.",
    "move": "left",
    "kto": "hexa"
   },
@@ -128,7 +128,7 @@
     "*THE LINE.*",
     "*IT'S THE HURRY.*"
    ],
-   "say": "Yesterday I said the retest is the answer. Today the answer was no. The trap isn't the line. It's the hurry.",
+   "say": "Yesterday: the retest is the answer. Today the answer was no. The trap isn't the line. It's the hurry.",
    "move": "in",
    "kto": "szef"
   },
@@ -140,7 +140,7 @@
     "*DOES $46K*",
     "*HOLD?*"
    ],
-   "say": "Tomorrow I watch one level: forty six thousand.",
+   "say": "Tomorrow I watch forty six thousand.",
    "move": "out",
    "kto": "szef"
   },
@@ -152,7 +152,7 @@
     "*OR DOWN*",
     "*TO $45K?*"
    ],
-   "say": "Back to fifty, or down to forty five first? Tell me below. This is not financial advice, just data.",
+   "say": "Fifty, or forty five first? This is not financial advice, just data.",
    "move": "in",
    "kto": "szef"
   }
