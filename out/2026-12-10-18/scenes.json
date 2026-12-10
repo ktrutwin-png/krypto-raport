@@ -1,0 +1,160 @@
+{
+ "date": "10.12.2026",
+ "mood": "gold",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $47,300 ▼6.3% · ETH $1,457 ▼4.5% · GOLD $3,737 ▼1.4% · XRP $0.80 ▼3.2% · FEAR & GREED 5",
+ "licencje": "s6 d15_archive, s10 d15_desk_lean: FLUX.2 wlasne (10.12, serwer, bank); s1 d11_rooftop, s3 d11_metro: FLUX.2 wlasne (bank, 6.12); s2 d7_faceless_g2, s4 d7_faceless_g5, s5 d8_faceless_g4, s7 d6_faceless_g6, s8 d7_faceless_g6, s9 d7_faceless_g7, s11 d8_faceless_h2, s12 d7_faceless_g1: Figma generate_image (wlasne, bank). Odrzucone FLUX 10.12: d15_bridge (za dluga brodka), d15_taxi (dlugi kosmyk brody).",
+ "end": {
+  "a": "Day 15.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 15.",
+    "*THE TRAP*",
+    "*AT $50K.*"
+   ],
+   "say": "Day fifteen. The trap at fifty thousand. Most people only see it afterwards.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "s2.jpg",
+   "tag": "YESTERDAY'S QUESTION",
+   "head": [
+    "HOLDS $50K?",
+    "*IT DIDN'T.*"
+   ],
+   "say": "Yesterday I asked: does fifty hold? It didn't. Forty six hasn't come yet.",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "s3.jpg",
+   "tag": "THURSDAY EVENING",
+   "head": [
+    "HEXA,",
+    "*WHAT DID THE FED DO?*"
+   ],
+   "say": "Hexa, what did the Fed do?",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "s4.jpg",
+   "tag": "HEXA",
+   "head": [
+    "FED: +0.25%",
+    "*TO 4.00–4.25%*"
+   ],
+   "note": "2ND HIKE THIS YEAR · YAHOO FINANCE, CNBC (REPORTEDLY)",
+   "say": "It raised rates by a quarter point, to four to four and a quarter percent. Reportedly the second hike this year.",
+   "move": "right",
+   "kto": "hexa"
+  },
+  {
+   "img": "s5.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$47,300",
+    "*−6% TODAY*"
+   ],
+   "chip": "▼ ~14% THIS WEEK",
+   "say": "Bitcoin slipped under fifty after the decision. Now near forty seven three hundred, down six percent today.",
+   "move": "left",
+   "anim": {
+    "dir": "down",
+    "label": "$47,300"
+   },
+   "kto": "hexa"
+  },
+  {
+   "img": "s6.jpg",
+   "tag": "BUT THEN",
+   "head": [
+    "AND THE",
+    "*INFLATION REPORT?*"
+   ],
+   "say": "And the inflation report this afternoon?",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "s7.jpg",
+   "tag": "HEXA · US CPI",
+   "head": [
+    "INFLATION 3.7%",
+    "*AS EXPECTED*"
+   ],
+   "note": "CHEAPER GASOLINE · CORE STILL ABOVE 2% (MORNINGSTAR, COINDESK)",
+   "say": "November inflation, three point seven percent a year, in line with forecasts. Gasoline got cheaper, core prices still above the Fed's target, reportedly.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "s8.jpg",
+   "tag": "THE QUIET ONE",
+   "head": [
+    "AND",
+    "*GOLD?*"
+   ],
+   "say": "And gold?",
+   "move": "right",
+   "kto": "szef"
+  },
+  {
+   "img": "s9.jpg",
+   "tag": "HEXA",
+   "head": [
+    "GOLD ~$3,737",
+    "*−1.4%*"
+   ],
+   "note": "FEAR & GREED 5 (CMC) · BTC ETF ASSETS ~$70B",
+   "say": "Gold, near thirty seven thirty seven, down about one and a half percent. Fear and Greed, still five.",
+   "move": "left",
+   "kto": "hexa"
+  },
+  {
+   "img": "s10.jpg",
+   "tag": "TODAY'S LESSON",
+   "head": [
+    "THE TRAP ISN'T",
+    "*THE LINE.*",
+    "*IT'S THE HURRY.*"
+   ],
+   "say": "Yesterday I said the retest is the answer. Today the answer was no. The trap isn't the line. It's the hurry.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "s11.jpg",
+   "tag": "WHAT I WATCH NEXT",
+   "head": [
+    "TOMORROW:",
+    "*DOES $46K*",
+    "*HOLD?*"
+   ],
+   "say": "Tomorrow I watch one level: forty six thousand.",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "s12.jpg",
+   "tag": "YOUR CALL",
+   "head": [
+    "BACK TO $50K",
+    "*OR DOWN*",
+    "*TO $45K?*"
+   ],
+   "say": "Back to fifty, or down to forty five first? Tell me below. This is not financial advice, just data.",
+   "move": "in",
+   "kto": "szef"
+  }
+ ]
+}
