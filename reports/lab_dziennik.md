@@ -580,3 +580,27 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 **Lekcja:** łatka „bezpieczeństwa” bez testu zlecenia potrafi wyłączyć cały handel po cichu – boty dalej „żyją” (proces, log), tylko nic nie otwierają. Każda owijka na `order_send` musi przejść test zleceniem z wolumenem 0 (retcode 10014) przed restartem botów.
 
 **Najlepszy:** LAB_Donchian_XAG **+809,06 $** (8 tr., PF 2,82). Aktywne: 25 botów + SPIDI A/B + zbieracz memów (bez zmian).
+
+
+## 2026-12-10 (noc 23, czwartek) – po cięciach szefa z 09.12 na koncie Lab zostały 3 boty; osierocone pozycje domknęły się same (−53,52 $); LUKA WEEKENDOWA FX – zamyka się, ale tylko w 1. godzinie
+
+**Decyzje szefa z 09.12 (dziś pierwszy raz w dzienniku Lab):** 15:04 „połowę botów, te najgorsze wyłączyć, bo za bardzo zżera wszystko” (`wylacz_slabe_20261209.py`: M8_HexaTurbo, POC_Kopie, POC_Londyn, SK_2poz, SK_POC3, POC_Sesje ×4, NFP, TOM_IDX, BTCW_IDX, NR4) i 15:33 „zostawiamy tylko MT5 do stycznia” (`tylko_mt5_20261209.py`: RSI2_FX, POC_Sesje1, Pullback_D1, Dolar, IB_DCH_INDIA, IB_M8_XAU, KR_M8_D1, KR_M9_MemyC, DEX_M9_FalaB, KR_FALA_D1 + zbieracz memów, IB Gateway, Freqtrade). Kopie `lista.json.bak_20261209_polowa` / `_tylkoMT5`. **M8 i M9 – wstrzymane do decyzji szefa** (odhaczone w plan_boty.md). Na koncie Lab 5058971085 działają tylko: **LAB_Londyn_XAU, LAB_Donchian_XAG, LAB_Dyw_XAU** (+ SPIDI A/B i GoldenFox ×2 na własnych kontach demo, poza `przeglad.py`). CPU 59%, wolny RAM 6,4 GB.
+
+**Przegląd (konto 5058971085, trade_mode DEMO):** saldo = kapitał **4509,95 $** (wczoraj 4672,87 / 4593,46), **0 otwartych pozycji** – w ogóle, także Hexa/Turbo (przeniesione 09.12 na własne konta 5060132576 / 116897246). Lab MT5 wg `przeglad.py`: **−743,88 $** (339 zamkn. tr., PF 0,87; dzień **−53,52 $**).
+- **Z076 (osierocone pozycje) rozwiązało się samo** – wszystkie 5 pozycji wyłączonych botów domknęły się 09.12 na SL/TP: Pullback_D1 XAU SHORT SL **−111,80 $** (JPY wcześniej +10,14 $), M8 SL3 830229/830238 SL −41,27/−41,36 $, POC_Sesje_XAU −26,48 $, T_JPY_H1 +1,46 $. Do tego w dzień: BEZLIMIT 830255/830256 +27,44/+27,34 $, H_XAG_M30 +33,40 $, POC_Sesje1 +34,66 $, RSI2 GBPUSD +12,48 $. Nic do zamykania ręcznie.
+- **Bilans końcowy M8 na MT5:** 265 tr., **−1595,26 $**, PF ~0,66. Tylko 2 warianty z ≥ 20 tr. skończyły z PF ≥ 1: T_JPY_H1 (22 tr., PF 1,22, +3,95 $) i H_XAU_M15_TP3 (25 tr., PF 1,06, +16,33 $). Złoto M15/M30 0,84–0,97; H4/D1 −700 $ z 3 zdarzeń (23.11 weekend, 04.12 NFP, 07.12 luka).
+- Aktywne boty bez nowych transakcji od 04–07.12: Londyn 8 tr. +210,55 $ PF 2,59; Donchian_XAG 8 tr. +809,06 $ PF 2,82; Dyw 5 tr. +132,63 $ PF 3,29.
+
+**Werdykty:** brak (żaden aktywny bot nie zamknął transakcji). Wyłączonych przez Lab: 0 (13 + 10 botów wyłączył szef 09.12 – to nie werdykty, lekcja niżej).
+
+**Lekcja z M8 (podsumowanie po wyłączeniu):** logika Hexy/Turbo przeniesiona 1:1 na inne interwały nie dała przewagi na żywo – backtest złota M30/H1 (spr PF 1,3) był w całości zasługą trendu 2026, a na demo trafił na piłę 3750–3810 i trzy duże zdarzenia (weekend, NFP, luka poniedziałkowa), które zjadły −700 $ na H4/D1 przy 2–3 transakcjach na wariant. 20 wariantów naraz na jednym koncie + limit 30% = warianty głodziły się nawzajem (blokady „limit laboratorium” w logach codziennie). Na przyszłość: max 3–4 warianty na raz, limit $ na wariant, nie D1/H4 na złocie przez weekend.
+
+**Nowy pomysł (`narzedzia\backtest_noc23.py` + `backtest_noc23b.py`, MT5 H1 50 000 świec ≈ 2018–2026, 11 instrumentów, koszt = spread świecy, nauka/sprawdzian 70/30 po czasie, kontrola: losowy kierunek):**
+- **LUKA WEEKENDOWA** – poniedziałkowe otwarcie z luką ≥ k × ATR(H1) od piątkowego zamknięcia: „fade” (przeciw luce, TP = piątkowe zamknięcie, SL = 1–2 × luka), „za” (z luką) i losowy.
+- **FX (EURUSD, GBPUSD, USDJPY, AUDUSD) – fade wygrywa wyraźnie i w obu połowach:** k 0,6–1,0, m 1: nauka PF 1,8–3,0 / sprawdzian 1,75–7,4 (n spr 18–56, trafność 70–78%), kontrola losowa 0,6–1,3; „za” 0,1–0,5. Indeksy, złoto, srebro – brak przewagi (fade złota spr 0,33–0,49 ❌).
+- **Test odporności:** koszt ×3 / ×5 spreadu / +2 pipsy – przy wejściu na **otwarciu 1. świecy** dalej PF 1,0–6,3 w obu połowach (mediana spreadu 1. świecy 7–17 pkt, max 200+). Ale wejście na **otwarciu 2. świecy** (tak jak działa silnik Lab – po zamkniętej świecy) → nauka 0,6–1,4, sprawdzian 0,5–3,7 ❌ niespójne. **Cała przewaga siedzi w pierwszej godzinie po otwarciu** (niedziela ~22:00 UTC) – to powrót z „brudnej” ceny otwarcia, a nie wielodniowe domykanie luki.
+- **Werdykt: warunkowy kandydat, NIE uruchomiony.** Działać mógłby tylko bot reagujący na pierwszy tick po otwarciu rynku (zlecenie w pierwszych minutach, przy realnym, szerokim spreadzie) – to inny typ bota niż silnik Lab. Po cięciu szefa z 09.12 (obciążenie serwera) nie dokładam nowego procesu bez jego zgody; jeśli szef zechce – bot `LAB_LukaPon_FX` (magic 830268, EUR/GBP/JPY/AUD, k = 1,0, SL = luka, TP = piątkowe zamknięcie, 0,5% ryzyka) do zbudowania przed otwarciem w niedzielę 14.12 i obserwacji spreadu na demo.
+
+**Lekcja:** wynik backtestu na „open” pierwszej świecy tygodnia jest podejrzany z definicji – zawsze sprawdzić wariant z wejściem o świecę później; tu przewaga 3× spadła do zera.
+
+**Najlepszy:** LAB_Donchian_XAG **+809,06 $** (8 tr., PF 2,82). Aktywne na koncie Lab: 3 boty (+ SPIDI A/B, GoldenFox ×2 na własnych kontach).
