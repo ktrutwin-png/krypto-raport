@@ -32,3 +32,4 @@
 2026-12-07 03:29 | bez zmian – 3 ostatnie Reele (Diary 10/11, Weekly) świeże lub n<5; problem tygodnia (skip 96% przy dużym ruchu) już przekazany Reżyserowi przez Nauczyciela 06.12 (liczba w klatce 0) – czekam na dane z Day 12
 2026-12-08 03:3x | bez zmian – Day 12 (07.12): naglowek klatki 0 czytelny, ale bez liczby ruchu; to tresc Rezysera, nie kod; dane Day 12 swieze (zasieg 1) – kino.py bez testu A/B nie ruszam
 2026-12-09 03:4x | kino.py: straznik planu – ostrzezenie UWAGA PLAN na stderr przy >10 scenach (format pionowy) i przy powtorzonym obrazie; render niezmieniony (test /tmp: scenes Day 13, 58.4 s, 1080x1920, audio OK, klatki 0/30 s OK, ostrzezenie 12 scen wypisane). Powod: 4 Reele 18:00 z rzedu po 11-12 scen
+2026-12-10 03:4x | bez zmian – klatka 0 Day 14 ma juz duza liczbe ruchu (lekcja 06.12 dziala); jedyny problem (12 scen zamiast 8-10) to tresc w prompcie Rezysera, ostrzezenie kino.py juz jest – twarde ciecie scen zepsuloby narracje

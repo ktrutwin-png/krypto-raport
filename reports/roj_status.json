@@ -46,7 +46,7 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "09.12 03:3x – rój zgodny: +SPIDI A/B (nowe boty szefa 08.12); 39 zadań harmonogramu bez zmian, 27/27 botów Lab żyje",
+   "ostatnio": "10.12 03:2x – rój zgodny z serwerem po 9.12 (tylko MT5): Lab MT5 i Laboratorium przepisane, 39 zadań harmonogramu bez zmian",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
@@ -60,7 +60,7 @@
   {
    "n": "Skanery",
    "s": "praca",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze",
+   "ostatnio": "10.12 03:2x – proces działa na serwerze",
    "typ": "agent",
    "en": "Watches gold, indices and crypto 24/7 and logs setups. It only observes and reports – it never places trades.",
    "gdzie": "Server",
@@ -130,7 +130,7 @@
   {
    "n": "Hexa 💧",
    "s": "praca",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze",
+   "ostatnio": "10.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Calm gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -142,7 +142,7 @@
   {
    "n": "Turbo 🔥",
    "s": "praca",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze",
+   "ostatnio": "10.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Aggressive gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -154,7 +154,7 @@
   {
    "n": "Panel",
    "s": "czeka",
-   "ostatnio": "09.12 16:17 – proces działa na serwerze",
+   "ostatnio": "10.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Private Telegram panel for the owner's own manual trades",
    "gdzie": "Telegram",
@@ -272,16 +272,16 @@
    "n": "Laboratorium",
    "s": "praca",
    "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze",
+   "ostatnio": "10.12 03:2x – po decyzji szefa 9.12 (tylko MT5) proces Lab działa, 5 botów aktywnych w lista.json",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
    "tag": "Markets",
    "nazwa_en": "Trading lab",
-   "en": "Every night designs and backtests new trading ideas, then runs the best as test bots on demo/paper accounts (MT5, Kraken, IBKR, Solana memecoins on paper). Weak bots get switched off.",
-   "pl": "Co noc projektuje i testuje nowe pomysły tradingowe, a najlepsze puszcza jako boty testowe na kontach demo/paper (MT5, Kraken, IBKR, memy Solana na papierze). Słabe boty wyłącza.",
-   "teraz_en": "Added a daily pullback test bot and switched off a weak gold variant.",
-   "teraz_pl": "Dodało bota testowego Pullback D1 i wyłączyło słaby wariant na złoto."
+   "en": "Every night designs and backtests new trading ideas, then runs the best as test bots on MetaTrader 5 demo accounts. Weak bots get switched off.",
+   "pl": "Co noc projektuje i testuje nowe pomysły tradingowe, a najlepsze puszcza jako boty testowe na kontach demo MetaTrader 5. Słabe boty wyłącza.",
+   "teraz_en": "MT5 only for now: the weaker half of the test bots was switched off, the strongest keep running.",
+   "teraz_pl": "Na razie tylko MT5: słabsza połowa botów testowych wyłączona, najmocniejsze działają dalej."
   },
   {
    "n": "Silver King",
@@ -295,21 +295,21 @@
    "nazwa_en": "Silver King 🥈",
    "teraz_en": "Running on silver (XAG/USD H1), waiting for the market to open.",
    "teraz_pl": "Działa na srebrze (XAG/USD H1), czeka na otwarcie rynku.",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze"
+   "ostatnio": "10.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Lab MT5",
    "s": "praca",
    "typ": "bot",
-   "en": "Test bots on MT5 demo: London-session gold, RSI2 forex, gold–silver divergence, dollar-vs-gold, narrow-range gold breakout, daily pullback and M8 variants of Hexa/Turbo, plus a new gold bot that trades only around US jobs data (NFP) and a month-turn bot on US stock indices, a weekend-Bitcoin signal bot for US indices and POC-session copies of Silver King.",
-   "pl": "Boty testowe na MT5 demo: złoto w sesji londyńskiej, RSI2 forex, dywergencja złoto–srebro, dolar vs złoto, wybicie wąskiego zakresu na złocie, cofnięcie na D1 i warianty M8 Hexy/Turbo, plus nowy bot na złoto grający tylko wokół danych NFP oraz bot przełomu miesiąca na indeksach USA, bot weekendowego sygnału Bitcoina na indeksy USA i kopie Silver Kinga z POC sesji.",
+   "en": "Test bots on MT5 demo: London-session gold, gold–silver divergence and two GoldenFox gold variants. Silver King and SPIDI run as separate lights.",
+   "pl": "Boty testowe na MT5 demo: złoto w sesji londyńskiej, dywergencja złoto–srebro i dwa warianty GoldenFox na złoto. Silver King i SPIDI świecą osobno.",
    "gdzie": "MetaTrader 5 demo",
    "ikona": "🧪",
    "tag": "Markets",
    "nazwa_en": "Lab MT5 set",
-   "teraz_en": "All test bots running, incl. the new weekend-Bitcoin signal bot on US500/US30.",
-   "teraz_pl": "Działają wszystkie boty testowe, w tym nowy LAB_BTCW_IDX (sygnał weekendu BTC na US500/US30).",
-   "ostatnio": "09.12 03:3x – 27/27 aktywnych botów Lab ma procesy (+SPIDI A/B osobno)"
+   "teraz_en": "Slimmed down to the strongest test bots on gold.",
+   "teraz_pl": "Odchudzony zestaw – zostały najmocniejsze boty testowe na złocie.",
+   "ostatnio": "10.12 03:2x – procesy: LAB_Londyn_XAU, LAB_Dyw_XAU, LAB_GoldenFox_XAU, LAB_GoldenFox_Klasyk_XAU (reszta wyłączona 9.12)"
   },
   {
    "n": "Księgowy",
@@ -323,7 +323,7 @@
    "nazwa_en": "Bookkeeper",
    "teraz_en": "Sorting today's notifications.",
    "teraz_pl": "Porządkuje dzisiejsze powiadomienia.",
-   "ostatnio": "09.12 03:3x – proces działa na serwerze"
+   "ostatnio": "10.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Laboratorium treści",
@@ -534,7 +534,7 @@
    "nazwa_en": "Gold twins A/B",
    "teraz_en": "Both variants trading gold on demo; results are tracked separately.",
    "teraz_pl": "Oba warianty grają złoto na demo; wyniki liczone osobno.",
-   "ostatnio": "09.12 03:3x – dopisany (procesy LAB_SPIDI_A/B_XAU działają od 08.12)"
+   "ostatnio": "10.12 03:2x – proces działa na serwerze"
   }
  ],
  "usuniete_na_stale": [
