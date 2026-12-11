@@ -1,20 +1,6 @@
 {
- "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl. | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale). | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale).",
+ "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl. | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale). | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale). | 11.12.2026 szef: uśpione Fox, Fox Klasyk, Londyn_XAU, Dyw_XAU, skaner dzienny, Doradca TA, alarmy panelu – nie dopisywać z powrotem bez decyzji szefa.",
  "agenci": [
-  {
-   "n": "Raport 12",
-   "s": "czeka",
-   "ostatnio": "30.11 03:5x – wstrzymany (brak własnego zadania; Reel 10:00 = Reżyser)",
-   "typ": "agent",
-   "en": "Daily market video at 10:00 CET. Prices come from live data feeds, every number has a source.",
-   "gdzie": "Instagram",
-   "ikona": "📰",
-   "tag": "Content",
-   "nazwa_en": "Noon report",
-   "teraz_en": "Paused – the 10:00 Reel is now made by the Director.",
-   "pl": "Codzienny film rynkowy o 10:00 CET. Ceny z danych na żywo, każda liczba ma źródło.",
-   "teraz_pl": "Wstrzymany – Reel 10:00 robi teraz Reżyser."
-  },
   {
    "n": "Raport 18",
    "s": "praca",
@@ -56,20 +42,6 @@
    "teraz_en": "Checked the swarm against reality and logged Instagram growth numbers.",
    "pl": "Dba o kanał: zasięgi, obserwujących i jedno małe ulepszenie filmów każdego dnia.",
    "teraz_pl": "Sprawdził rój z rzeczywistością i zapisał liczby wzrostu Instagrama."
-  },
-  {
-   "n": "Skanery",
-   "s": "praca",
-   "ostatnio": "11.12 03:2x – proces działa na serwerze",
-   "typ": "agent",
-   "en": "Watches gold, indices and crypto 24/7 and logs setups. It only observes and reports – it never places trades.",
-   "gdzie": "Server",
-   "ikona": "📡",
-   "tag": "Markets",
-   "nazwa_en": "Scanners",
-   "teraz_en": "Watching markets around the clock.",
-   "pl": "Obserwuje złoto, indeksy i krypto 24/7 i zapisuje okazje. Tylko patrzy i raportuje – nigdy nie otwiera pozycji.",
-   "teraz_pl": "Obserwuje rynki przez całą dobę."
   },
   {
    "n": "Inspektor",
@@ -272,7 +244,7 @@
    "n": "Laboratorium",
    "s": "praca",
    "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
-   "ostatnio": "11.12 03:2x – proces Lab działa (tylko MT5, decyzja szefa 9.12)",
+   "ostatnio": "11.12 22:2x – Lab uśpiony (szef 11.12): testują tylko SPIDI A/B i Silver King",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
@@ -280,8 +252,8 @@
    "nazwa_en": "Trading lab",
    "en": "Every night designs and backtests new trading ideas, then runs the best as test bots on MetaTrader 5 demo accounts. Weak bots get switched off.",
    "pl": "Co noc projektuje i testuje nowe pomysły tradingowe, a najlepsze puszcza jako boty testowe na kontach demo MetaTrader 5. Słabe boty wyłącza.",
-   "teraz_en": "MT5 only for now: the weaker half of the test bots was switched off, the strongest keep running.",
-   "teraz_pl": "Na razie tylko MT5: słabsza połowa botów testowych wyłączona, najmocniejsze działają dalej."
+   "teraz_en": "Lab trimmed: only SPIDI A/B and Silver King keep testing.",
+   "teraz_pl": "Lab odchudzony: testują tylko SPIDI A/B i Silver King."
   },
   {
    "n": "Silver King",
@@ -296,20 +268,6 @@
    "teraz_en": "Running on silver (XAG/USD H1), waiting for the market to open.",
    "teraz_pl": "Działa na srebrze (XAG/USD H1), czeka na otwarcie rynku.",
    "ostatnio": "11.12 03:2x – proces działa na serwerze"
-  },
-  {
-   "n": "Lab MT5",
-   "s": "praca",
-   "typ": "bot",
-   "en": "Test bots on MT5 demo: London-session gold, gold–silver divergence and two GoldenFox gold variants. Silver King and SPIDI run as separate lights.",
-   "pl": "Boty testowe na MT5 demo: złoto w sesji londyńskiej, dywergencja złoto–srebro i dwa warianty GoldenFox na złoto. Silver King i SPIDI świecą osobno.",
-   "gdzie": "MetaTrader 5 demo",
-   "ikona": "🧪",
-   "tag": "Markets",
-   "nazwa_en": "Lab MT5 set",
-   "teraz_en": "Slimmed down to the strongest test bots on gold.",
-   "teraz_pl": "Odchudzony zestaw – zostały najmocniejsze boty testowe na złocie.",
-   "ostatnio": "11.12 03:2x – procesy: LAB_Londyn_XAU, LAB_Dyw_XAU, LAB_GoldenFox_XAU, LAB_GoldenFox_Klasyk_XAU (SPIDI i Silver King osobno) – działają"
   },
   {
    "n": "Księgowy",
@@ -337,20 +295,6 @@
    "nazwa_en": "Content lab",
    "teraz_en": "Next study: Sunday afternoon.",
    "teraz_pl": "Kolejne badanie: niedziela po południu.",
-   "ostatnio": "27.11 03:3x – dopisany (zadanie harmonogramu aktywne)"
-  },
-  {
-   "n": "Weekly Brief",
-   "s": "czeka",
-   "typ": "agent",
-   "en": "Sunday morning recap of the crypto and gold week on Instagram.",
-   "pl": "Niedzielne podsumowanie tygodnia krypto i złota na Instagramie.",
-   "gdzie": "Instagram",
-   "ikona": "🗞",
-   "tag": "Content",
-   "nazwa_en": "Weekly brief",
-   "teraz_en": "Next brief: Sunday morning.",
-   "teraz_pl": "Kolejne podsumowanie: niedziela rano.",
    "ostatnio": "27.11 03:3x – dopisany (zadanie harmonogramu aktywne)"
   },
   {
@@ -450,34 +394,6 @@
    "teraz_en": "First monthly scan done; next one on the 3rd of next month.",
    "pl": "Comiesięczny przegląd bezpieczeństwa konfiguracji AI na serwerze (skan AgentShield, tylko odczyt).",
    "teraz_pl": "Pierwszy miesięczny skan zrobiony; kolejny 3. dnia następnego miesiąca."
-  },
-  {
-   "n": "Alarmy panelu",
-   "s": "praca",
-   "typ": "agent",
-   "ostatnio": "04.12 03:4x – dopisany (4 zadania harmonogramu od 03.12: plan dnia 8:45, dane USA 14:30 i 16:00, Fed 20:00; pn–pt)",
-   "en": "Weekday gold alerts for the owner's panel: a short morning plan at 8:45 and a 4-line note right after major US data or Fed decisions.",
-   "pl": "Alarmy na złoto w dni robocze na panel właściciela: krótki plan dnia o 8:45 i 4-linijkowa notka zaraz po ważnych danych z USA lub decyzji Fed.",
-   "gdzie": "Telegram",
-   "ikona": "🚨",
-   "tag": "Owner",
-   "nazwa_en": "Gold alerts",
-   "teraz_en": "Watching today's US calendar – next alert: morning plan at 8:45.",
-   "teraz_pl": "Śledzi dzisiejszy kalendarz USA – następny alarm: plan dnia o 8:45."
-  },
-  {
-   "n": "Kwanty niedziela",
-   "s": "czeka",
-   "typ": "agent",
-   "ostatnio": "05.12 03:3x – dopisany (zadanie harmonogramu od 04.12, niedziela 8:13)",
-   "en": "Every Sunday checks confirmed facts on Bitcoin and XRP post-quantum security work and sends the owner a 7-line verdict.",
-   "pl": "Co niedzielę sprawdza potwierdzone fakty o zabezpieczeniu postkwantowym Bitcoina i XRP i wysyła właścicielowi 7-linijkowy werdykt.",
-   "gdzie": "Telegram",
-   "ikona": "🛡️",
-   "tag": "Owner",
-   "nazwa_en": "Quantum watch",
-   "teraz_en": "First Sunday check runs this morning.",
-   "teraz_pl": "Pierwsze niedzielne sprawdzenie dziś rano."
   },
   {
    "n": "Alarm XRP",
