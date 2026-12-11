@@ -451,6 +451,12 @@
    "teraz_en": "Both variants trading gold on demo; results are tracked separately.",
    "teraz_pl": "Oba warianty grają złoto na demo; wyniki liczone osobno.",
    "ostatnio": "11.12 03:2x – proces działa na serwerze"
+  },
+  {
+   "n": "Skanery",
+   "s": "blad",
+   "opis": "co 2 min szukają sygnałów na rynkach i wysyłają je na Telegram.",
+   "ostatnio": "11.12 22:29 – PROCES NIE DZIAŁA na serwerze"
   }
  ],
  "usuniete_na_stale": [
