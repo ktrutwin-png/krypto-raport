@@ -1,13 +1,15 @@
 # Laboratorium – tabela stanu (demo / paper / virtual)
 
-Aktualizacja: 2026-12-10 01:40 UTC
+Aktualizacja: 2026-12-11 01:40 UTC
+
+> **11.12** – konto Lab 5058971085 (trade_mode DEMO): saldo 4598,05 $, kapitał 4659,26 $; procesy: Londyn_XAU, Donchian_XAG, Dyw_XAU, GoldenFox ×2 (830258/830259 – handlują na koncie Lab, nie na osobnych, poprawka do wpisu 10.12), SPIDI A/B (własne konta). Dzień: GoldenFox 830259 4 zamknięcia +88,10 $ (9 tr., PF 1,24); Donchian_XAG nowy SHORT XAGUSD @ 44,021 (+61,20 $ otwarte). Razem Lab MT5: **−655,78 $** (343 tr., PF 0,89). Werdyktów brak.
 
 > **10.12 – stan po decyzjach szefa z 09.12** (15:04 „połowę botów, te najgorsze wyłączyć”, 15:33 „zostawiamy tylko MT5 do stycznia”): na koncie Lab 5058971085 działają tylko **LAB_Londyn_XAU, LAB_Donchian_XAG, LAB_Dyw_XAU**; SPIDI A/B i GoldenFox ×2 na własnych kontach demo. Wiersze niżej oznaczone ⏸️ 09.12 są wyłączone przez szefa (nie werdykt Lab). Konto 10.12 01:25 UTC: saldo 4509,95 $, **0 otwartych pozycji** (wszystkie osierocone z Z076 zamknęły się 09.12 na SL/TP).
 
 | Nazwa | Platforma | Magic / clientId | Start | Transakcje (zamkn.) | Wynik | PF | Status | Backtest (spr. PF, n) |
 |---|---|---|---|---|---|---|---|---|
 | LAB_Londyn_XAU | MT5 demo 5058971085 · XAUUSD M15 | 830201 | 2026-11-18 | 8 | +210,55 $ | 2,59 | ✅ działa (04.12 SHORT przed NFP – SL −58,86 $) | 2,19 (90) |
-| LAB_Donchian_XAG | MT5 demo · XAGUSD H1 | 830202 | 2026-11-18 | 8 | +809,06 $ | 2,82 | ✅ działa – kandydat „Silver King” (07.12 LONG SL −67,70 $) | 1,50 (94) |
+| LAB_Donchian_XAG | MT5 demo · XAGUSD H1 | 830202 | 2026-11-18 | 8 | +809,06 $ | 2,82 | ✅ działa – kandydat „Silver King” (10.12 19:00 SHORT @ 44,021, SL 45,408, TP 42,356 – otwarty +61,20 $) | 1,50 (94) |
 | LAB_Kontra_FX_off | MT5 demo · EURUSD, USDJPY M15 | 830203 | 2026-11-18 | 0 | 0,00 $ | – | ⏸️ zawieszony 21.11 (0 transakcji, slot dla M8) | 1,32 / 1,36 |
 | LAB_RSI2_FX | MT5 demo · USDJPY, GBPUSD M15 | 830204 | 2026-11-18 | 20 | +110,80 $ | 3,11 | ⏸️ wyłączony 09.12 przez szefa („połowa Lab” / „tylko MT5 do stycznia”) – poprzednio: ✅ działa – **werdykt 09.12 pozytywny** (20 tr., PF 3,11 → zostaje; 09.12 GBPUSD +12,48 $) | 1,37 / 1,10 |
 | LAB_KR_RSI2_H4 | Kraken na sucho · BTC/EUR, XRP/EUR H4 | paper | 2026-11-18 | 7 | +120,83 € (gotówka 620,83 €; 03.12 SHORT BTC i XRP TP +39,13 / +38,94 €) | – | ❌ WYŁĄCZONY 4.12 (szef: wg testów; bt Kraken 2022–26 na 8 monetach H4: nauka −953 $, spr. −1603 $ przy 10 $ ryzyka) | 1,31 (9) / 1,60 (11) |
@@ -33,7 +35,8 @@ Aktualizacja: 2026-12-10 01:40 UTC
 | LAB_KR_FALA_D1 🌊 FALA KRYPTO | Kraken Futures na sucho · BTC/ETH/XRP/XLM/ALGO/ONDO/HBAR/PAXG D1 (EMA10/50 cross, SL 3 ATR, trailing 4 ATR, 10 $ ryzyka) | paper | 2026-12-05 | 0 (1 otwarta: LONG ALGO @ 0,13056 od 06.12) | 0,00 € | – | ⏸️ wyłączony 09.12 przez szefa („połowa Lab” / „tylko MT5 do stycznia”) – poprzednio: ✅ działa (szef 5.12) | bt Kraken: nauka 63 tr +60 $, spr. 2025–26 67 tr +556 $ |
 | LAB_TOM_IDX | MT5 demo · US500 + USTEC M15 (LONG na otwarciu przedostatniego dnia handlowego miesiąca, SL 1 ATRd, TP 1,5 ATRd) | 830266 | 2026-12-06 | 0 | 0,00 $ | – | ⏸️ wyłączony 09.12 przez szefa („połowa Lab” / „tylko MT5 do stycznia”) – poprzednio: ✅ działa – następny sygnał 30.12.2026 (test: 29.09, 29.10, 27.11) | US500 1,30 (15) / USTEC 1,31 (15); kontrola spr 0,69–0,74 |
 | LAB_BTCW_IDX | MT5 demo · US500 + US30 M15 (poniedziałek, 1. świeca: kierunek = znak zwrotu BTC pt→nd z Kraken D1; SL 0,5 / TP 0,5 ATRd) | 830267 | 2026-12-07 | 0 | 0,00 $ | – | ⏸️ wyłączony 09.12 przez szefa („połowa Lab” / „tylko MT5 do stycznia”) – poprzednio: ✅ działa – pierwsze wejście 14.12 (test: 15 sygnałów 31.08–07.12) | US500 2,28 (30) / US30 2,31 (30), nauka 1,43 / 1,36; kontrola LONG 1,28 |
-| LUKA_PON_FX (kandydat) | MT5 demo · EURUSD/GBPUSD/USDJPY/AUDUSD H1 (fade luki weekendowej ≥ 1 ATR, TP = zamknięcie piątku, SL = luka) | (830268 zarezerwowany) | – | 0 | 0,00 $ | – | 💤 nie uruchomiony – przewaga tylko przy wejściu na otwarciu 1. świecy; czeka na zgodę szefa (obciążenie serwera, decyzja 09.12) | wej. 1. świeca: spr 1,75–7,4 (18–56), ×5 koszt ≥ 1,3; wej. 2. świeca ❌ |
+| LAB_GoldenFox_XAU / _Klasyk | MT5 demo 5058971085 · XAUUSD | 830258 / 830259 | 2026-12-06 | 5 / 9 | −32,45 / +22,05 $ | 0,35 / 1,24 | ✅ działają (10.12: 830259 +88,10 $) | – |
+| LUKA_PON_FX (kandydat) | MT5 demo · EURUSD/GBPUSD/USDJPY/AUDUSD H1 (fade luki weekendowej ≥ 1 ATR, TP = zamknięcie piątku, SL = luka) | (830268 zarezerwowany) | – | 0 | 0,00 $ | – | 💤 nie uruchomiony – przewaga tylko przy wejściu na otwarciu 1. świecy; czeka na zgodę szefa (obciążenie serwera, decyzja 09.12) | wej. 1. świeca: spr 1,75–7,4 (18–56), ×5 koszt ≥ 1,3; wej. 2. świeca H1 ❌; M5 (11.12, tylko 34 pon.): wej. 5–30 min po otwarciu EUR/JPY dalej ≥ 1,5, AUD/GBP < 1 |
 
 Wyłączone na stałe: LAB_DEX_M9_SnajperA (25.11 – 29 tr., PF 0,15); warianty M8 H_XAU_M15 (02.12 – 30 tr., PF 0,87) i T_XAU_M15 (03.12 – 33 tr., PF 0,89). Zawieszone (bez lekcji, brak danych): Kontra_FX, NYFade, IB_RSI2_AUD (22.11), Kons_H1 (23.11), Luka_FX (24.11). Kolejka (nie wszedł – limit botów): LAB_Ekstremum_D1_off (noc 16).
 Razem MT5 lab (10.12 01:25 UTC, przeglad.py): **−743,88 $** (339 tr., PF 0,87; dzień −53,52 $ – domknięcie osieroconych pozycji wyłączonych botów: Pullback_D1 −111,80 $, SL3 −82,63 $, POC_Sesje −26,48 $; plus BEZLIMIT +54,78 $, H_XAG_M30 +33,40 $, POC_Sesje1 +34,66 $, RSI2 +12,48 $). 0 otwartych pozycji Lab.

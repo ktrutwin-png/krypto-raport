@@ -604,3 +604,27 @@ Kod: `C:\Hexa\lab` (silnik `lab_silnik.py`, boty `boty\*.py`, start `START_LAB.p
 **Lekcja:** wynik backtestu na „open” pierwszej świecy tygodnia jest podejrzany z definicji – zawsze sprawdzić wariant z wejściem o świecę później; tu przewaga 3× spadła do zera.
 
 **Najlepszy:** LAB_Donchian_XAG **+809,06 $** (8 tr., PF 2,82). Aktywne na koncie Lab: 3 boty (+ SPIDI A/B, GoldenFox ×2 na własnych kontach).
+
+
+## 2026-12-11 (noc 24, piątek) – spokojna noc: 5 botów na koncie Lab, GoldenFox_Klasyk +88 $, Donchian_XAG w SHORT-cie srebra; luka weekendowa na M5 – przewaga zostaje tylko na EUR/JPY
+
+**Stan (decyzje szefa z 09.12 obowiązują):** M8 i M9 wstrzymane (0 procesów, odhaczone w plan_boty.md). Procesy Lab: Londyn_XAU, Donchian_XAG, Dyw_XAU, GoldenFox_XAU, GoldenFox_Klasyk_XAU, SPIDI A/B (własne konta demo). CPU 38%, wolny RAM 6,4 GB. Poprawka do wpisu 10.12: GoldenFox ×2 (830258/830259) handlują na koncie Lab 5058971085, nie na osobnych kontach.
+
+**Przegląd (konto 5058971085, trade_mode DEMO):** saldo 4598,05 $, kapitał 4659,26 $. Lab MT5 razem **−655,78 $** (343 tr., PF 0,89; dzień **+88,10 $**).
+- GoldenFox_Klasyk (830259): 4 zamknięcia 10.12 (−26,04 / +57,26 / +56,88 / 0,00 $) → 9 tr., +22,05 $, PF 1,24.
+- Donchian_XAG (830202): 10.12 19:00 SHORT XAGUSD @ 44,021 (SL 45,408 / TP 42,356), teraz +61,20 $; zamknięte bez zmian 8 tr. +809,06 $ PF 2,82.
+- Londyn 8 tr. +210,55 $ PF 2,59, Dyw 5 tr. +132,63 $ PF 3,29, GoldenFox (830258) 5 tr. −32,45 $ PF 0,35 – bez nowych zamknięć.
+
+**Werdykty:** brak (żaden aktywny bot nie ma ≥ 20 transakcji). Wyłączone: 0. Nowe na demo: 0 (szef 09.12 – bez nowych procesów).
+
+**Pomysł nocy – dokończenie LUKI WEEKENDOWEJ (`narzedzia\backtest_noc24.py`, MT5 M5, EUR/GBP/JPY/AUD, fade luki ≥ 0,6 / 1,0 ATR H1, TP = piątkowe zamknięcie, SL = luka, wejście 0/5/10/15/30/60 min po otwarciu, koszt = spread świecy M5 ×1 / ×3):**
+- Terminal daje tylko 50 000 świec M5 (od 04.2026) → **34 poniedziałki** na parę; sprawdzian 4–8 transakcji – wynik orientacyjny.
+- Spread pierwszej świecy M5 po otwarciu (mediana): EUR 11, GBP 36, JPY 15, AUD 43 pkt; po 10–15 min spada do 0–11 pkt.
+- **EURUSD i USDJPY** – przewaga trzyma się przy wejściu 5–60 min po otwarciu (nauka PF 1,5–5, sprawdzian prawie same trafienia, trafność 80–100%), także przy koszcie ×3.
+- **AUDUSD i GBPUSD** – tylko wejście na pierwszej świecy; po 10–15 min sprawdzian PF 0,5–1,3 ❌.
+- Wniosek: na H1 (noc 23) wejście godzinę później zabijało wynik, bo w pierwszej godzinie luka zwykle już się domyka; na M5 widać, że na EUR/JPY część luk domyka się wolniej. **Kandydat zawężony do EURUSD + USDJPY, wejście ok. 15 min po otwarciu (po zejściu spreadu)** – próbka za mała na demo bez zgody szefa; dalej NIE uruchomiony (decyzja 09.12 – obciążenie serwera). Do zrobienia przy zgodzie: walk-forward wg ZASADY_LAB (nauka 365 d / test 91 d) na H1 z wejściem na 2. świecy tylko EUR/JPY.
+
+**Lekcja:** pierwsza świeca M5 po weekendzie ma spread 3–10× normalny – każdy test luki bez realnego spreadu pierwszych minut przesadza wynik; bot musiałby czekać, aż spread spadnie.
+
+**Najlepszy:** LAB_Donchian_XAG **+809,06 $** (8 tr., PF 2,82) + otwarty SHORT +61 $.
+
