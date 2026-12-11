@@ -1,0 +1,159 @@
+{
+ "date": "11.12.2026",
+ "mood": "gold",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $46,700 ▼1.1% · ETH $1,440 ▼1.1% · GOLD $3,696 ▼0.1% · XRP $0.77 ▼3.4% · FEAR & GREED 4",
+ "licencje": "s1 d16_faceless_f1, s7 d16_faceless_f2: Figma generate_image gpt-image-2.5-flare (wlasne, 11.12, bank); s3 day2_n1: FLUX.2 wlasne (bank); s2 d8_faceless_g2, s4 d12_faceless_s3, s5 d8_faceless_g7, s6 d8_faceless_g1, s8 d8_faceless_g5, s9 d6_faceless_g4, s10 d6_faceless_g1, s11 d12_faceless_s9, s12 d7_faceless_g8: Figma (wlasne, bank). FLUX.2 11.12 niedostepny (pula Cloudflare 10k wyczerpana przed 17:03).",
+ "end": {
+  "a": "Day 16.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 16.",
+    "*TEN RED WEEKS?*"
+   ],
+   "say": "Day sixteen. If Bitcoin closes Sunday under one line, it sets a record nobody wants.",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "s2.jpg",
+   "tag": "YESTERDAY'S QUESTION",
+   "head": [
+    "DOES $46K HOLD?",
+    "*IT DIPPED. THEN CAME BACK.*"
+   ],
+   "say": "Yesterday I asked if forty six holds. It dipped under, then came back.",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "s3.jpg",
+   "tag": "FRIDAY EVENING",
+   "head": [
+    "HEXA,",
+    "*WHERE IS BITCOIN?*"
+   ],
+   "say": "Hexa, where is Bitcoin now?",
+   "move": "in",
+   "kto": "szef"
+  },
+  {
+   "img": "s4.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$46,700",
+    "*−1% TODAY*"
+   ],
+   "chip": "▼ ~8.6% THIS WEEK",
+   "note": "COINGECKO · COINMARKETCAP",
+   "say": "Near forty six seven hundred. Down one percent today, almost nine on the week.",
+   "move": "right",
+   "anim": {
+    "dir": "down",
+    "label": "$46,700"
+   },
+   "kto": "hexa"
+  },
+  {
+   "img": "s5.jpg",
+   "tag": "THE STAKES",
+   "head": [
+    "SO WHAT'S AT STAKE",
+    "*ON SUNDAY?*"
+   ],
+   "say": "So what's at stake on Sunday?",
+   "move": "left",
+   "kto": "szef"
+  },
+  {
+   "img": "s6.jpg",
+   "tag": "HEXA",
+   "head": [
+    "CLOSE UNDER $46,492",
+    "*= 10TH RED WEEK*"
+   ],
+   "note": "LONGEST STREAK ON RECORD, BEATING 2022 (CRYPTOPOTATO, CMC · REPORTEDLY)",
+   "say": "A weekly close under forty six, four ninety two would reportedly make ten red weeks in a row. Longer than twenty twenty two.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "s7.jpg",
+   "tag": "THE STRANGER PART",
+   "head": [
+    "THEN",
+    "*WHO IS BUYING?*"
+   ],
+   "say": "Then here's the stranger part. Who is buying?",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "s8.jpg",
+   "tag": "HEXA · ON-CHAIN",
+   "head": [
+    "SMALL WALLETS",
+    "*+17,000 BTC*"
+   ],
+   "note": "IN TWO WEEKS · FASTEST SINCE THE FTX LOW (GLASSNODE · REPORTEDLY)",
+   "say": "Wallets under one coin added about seventeen thousand Bitcoin in two weeks. Reportedly the fastest since the FTX low.",
+   "move": "right",
+   "kto": "hexa"
+  },
+  {
+   "img": "s9.jpg",
+   "tag": "THE QUIET ONE",
+   "head": [
+    "AND",
+    "*GOLD?*"
+   ],
+   "say": "And gold?",
+   "move": "left",
+   "kto": "szef"
+  },
+  {
+   "img": "s10.jpg",
+   "tag": "HEXA",
+   "head": [
+    "GOLD ~$3,696",
+    "*FLAT AFTER A DIP*"
+   ],
+   "note": "LOW ~$3,643 TODAY · FEAR & GREED 4 (CMC)",
+   "say": "Near thirty six ninety six, almost flat after a dip to thirty six forty three. Fear and Greed: four.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "s11.jpg",
+   "tag": "TODAY'S LESSON",
+   "head": [
+    "A RECORD IS",
+    "*A HEADLINE.*",
+    "*NOT A LEVEL.*"
+   ],
+   "say": "A record is a headline, not a level. I don't trade the streak. I trade my line.",
+   "move": "out",
+   "kto": "szef"
+  },
+  {
+   "img": "s12.jpg",
+   "tag": "YOUR CALL",
+   "head": [
+    "SUNDAY CLOSE:",
+    "*ABOVE $46.5K*",
+    "*OR BELOW?*"
+   ],
+   "say": "Tomorrow I watch the weekend. Sunday close: above or below? This is not financial advice, just data.",
+   "move": "in",
+   "kto": "szef"
+  }
+ ]
+}
