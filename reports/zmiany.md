@@ -165,3 +165,9 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-10 03:45 | Rój Hexy: Lab tylko MT5 po wyłączeniu 9.12
 - 2026-12-11 03:35 | roj_status: odświeżone stany botów (bez zmian roju)
 - 2026-12-11 22:2x — **Odchudzenie systemu (szef):** zostają Hexa 💧, Turbo 🔥, SPIDI A/B 🌪️, Silver King 🥈, Panel (AUTO = SPIDI+FOX w panelu), Księgowy, Instagram (10:00, 18:00, sob 21:00), Hexa, książki i plany. Uśpione (pliki zostają): LAB_GoldenFox_XAU, LAB_GoldenFox_Klasyk_XAU, LAB_Londyn_XAU, LAB_Dyw_XAU, skaner_dzienny, zadanie Hexa_Doradca_TA, Hexa Alarm Zlota, Hexa Dziennik zlota 2200. Raport 22:00 bez wiersza Fox (zbierz_dzis.py, .bak_1112). straz_lokalny.py bez Fox/skanera. Panel: tylko briefing 8:00, raport 22:00, Księgowy – panel_news.py/panel_msg.py przepuszczają tylko teksty z „Księgowy/wypłata”, reszta do C:\Hexa\generatory\panel_wyciszone.log; tg_reele.py nie wysyła. Z075 wdrożone: launch_demo_boty.py stdout utf-8, Hexa/Turbo zrestartowane 22:18. roj_status.json: usunięte Raport 12, Skanery, Lab MT5, Alarmy panelu, Kwanty niedziela, Weekly Brief.
+
+## 12.12.2026 00:50 – porzadki (zgoda szefa)
+- Wylaczone zadania harmonogramu: eToro przeglad tygodnia, Laboratorium tradingu (nocne). Zwiadowca – do wylaczenia przez szefa w aplikacji.
+- Serwer: 9 folderow tymczasowych (tmp16, tmp_d10, tmp_d15, tmp_d8_repo, tmp_d9_repo, tmp_max, insp_tmp, out_d12, wt_d7; 5,6 GB) przeniesione do C:\Hexa\archiwum\tmp_1212; zamkniety bezczynny terminal MT5_lis.
+- Laptop: kosz oprozniony (13,6 GB), wolne C: 129 GB.
+- eToro poza systemem – zostaje tylko MT5.
