@@ -32,7 +32,7 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "11.12 03:2x – rój zgodny: 39 zadań harmonogramu bez zmian, procesy na serwerze bez zmian; brak komentarzy do odpowiedzi",
+   "ostatnio": "12.12 03:2x – rój zgodny: 32 aktywne zadania harmonogramu (7 uśpionych 11.12), Laboratorium → wstrzymany, dopisany SPIDI Panel; brak komentarzy do odpowiedzi",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
@@ -102,7 +102,7 @@
   {
    "n": "Hexa 💧",
    "s": "praca",
-   "ostatnio": "11.12 03:2x – proces działa na serwerze",
+   "ostatnio": "12.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Calm gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -114,7 +114,7 @@
   {
    "n": "Turbo 🔥",
    "s": "praca",
-   "ostatnio": "11.12 03:2x – proces działa na serwerze",
+   "ostatnio": "12.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Aggressive gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -126,7 +126,7 @@
   {
    "n": "Panel",
    "s": "czeka",
-   "ostatnio": "11.12 03:2x – proces działa na serwerze",
+   "ostatnio": "12.12 03:2x – proces działa na serwerze",
    "typ": "bot",
    "en": "Private Telegram panel for the owner's own manual trades",
    "gdzie": "Telegram",
@@ -242,9 +242,9 @@
   },
   {
    "n": "Laboratorium",
-   "s": "praca",
+   "s": "czeka",
    "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
-   "ostatnio": "11.12 22:2x – Lab uśpiony (szef 11.12): testują tylko SPIDI A/B i Silver King",
+   "ostatnio": "12.12 03:2x – wstrzymany: nocne zadanie Labu wyłączone w harmonogramie (szef 11.12); dalej testują tylko SPIDI A/B, SPIDI Panel i Silver King",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
@@ -252,8 +252,8 @@
    "nazwa_en": "Trading lab",
    "en": "Every night designs and backtests new trading ideas, then runs the best as test bots on MetaTrader 5 demo accounts. Weak bots get switched off.",
    "pl": "Co noc projektuje i testuje nowe pomysły tradingowe, a najlepsze puszcza jako boty testowe na kontach demo MetaTrader 5. Słabe boty wyłącza.",
-   "teraz_en": "Lab trimmed: only SPIDI A/B and Silver King keep testing.",
-   "teraz_pl": "Lab odchudzony: testują tylko SPIDI A/B i Silver King."
+   "teraz_en": "Paused until January – no new ideas being tested; the running test bots keep going.",
+   "teraz_pl": "Wstrzymany do stycznia – nowe pomysły nie są teraz testowane; działające boty testowe pracują dalej."
   },
   {
    "n": "Silver King",
@@ -267,7 +267,7 @@
    "nazwa_en": "Silver King 🥈",
    "teraz_en": "Trading silver on demo – one of the five bots still testing.",
    "teraz_pl": "Handluje srebrem na demo – jeden z pięciu testujących botów.",
-   "ostatnio": "11.12 03:2x – proces działa na serwerze"
+   "ostatnio": "12.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Księgowy",
@@ -281,7 +281,7 @@
    "nazwa_en": "Bookkeeper",
    "teraz_en": "Sorting today's notifications.",
    "teraz_pl": "Porządkuje dzisiejsze powiadomienia.",
-   "ostatnio": "11.12 03:2x – proces działa na serwerze"
+   "ostatnio": "12.12 03:2x – proces działa na serwerze"
   },
   {
    "n": "Laboratorium treści",
@@ -422,7 +422,21 @@
    "nazwa_en": "Gold twins A/B",
    "teraz_en": "Both variants trading gold on demo; results are tracked separately.",
    "teraz_pl": "Oba warianty grają złoto na demo; wyniki liczone osobno.",
-   "ostatnio": "11.12 03:2x – proces działa na serwerze"
+   "ostatnio": "12.12 03:2x – proces działa na serwerze"
+  },
+  {
+   "n": "SPIDI Panel",
+   "s": "praca",
+   "typ": "bot",
+   "en": "A copy of the gold scalping bot wired to a button in the owner's private panel; it only opens new trades when the owner switches it on.",
+   "pl": "Kopia bota skalpującego złoto podpięta pod przycisk w prywatnym panelu właściciela; nowe wejścia otwiera tylko, gdy właściciel go włączy.",
+   "gdzie": "MetaTrader 5 demo",
+   "ikona": "🌪️",
+   "tag": "Markets",
+   "nazwa_en": "Gold scalper (panel)",
+   "teraz_en": "Waiting for the owner's switch in the panel; manages its own open trades.",
+   "teraz_pl": "Czeka na włączenie w panelu; swoje otwarte pozycje prowadzi sam.",
+   "ostatnio": "12.12 03:2x – dopisany (proces działa na serwerze od 11.12)"
   }
  ],
  "usuniete_na_stale": [

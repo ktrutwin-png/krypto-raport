@@ -34,3 +34,4 @@
 2026-12-09 03:4x | kino.py: straznik planu – ostrzezenie UWAGA PLAN na stderr przy >10 scenach (format pionowy) i przy powtorzonym obrazie; render niezmieniony (test /tmp: scenes Day 13, 58.4 s, 1080x1920, audio OK, klatki 0/30 s OK, ostrzezenie 12 scen wypisane). Powod: 4 Reele 18:00 z rzedu po 11-12 scen
 2026-12-10 03:4x | bez zmian – klatka 0 Day 14 ma juz duza liczbe ruchu (lekcja 06.12 dziala); jedyny problem (12 scen zamiast 8-10) to tresc w prompcie Rezysera, ostrzezenie kino.py juz jest – twarde ciecie scen zepsuloby narracje
 2026-12-11 03:3x | Social Media | bez zmian – nawrot 12 scen to prompt Reżysera, nie kod; kino.py już ostrzega
+2026-12-12 03:4x | Social Media | bez zmian – nawrot 12 scen (Day 16) to prompt Reżysera, nie kod; kino.py już ostrzega

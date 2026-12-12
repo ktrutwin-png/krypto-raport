@@ -171,3 +171,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - Serwer: 9 folderow tymczasowych (tmp16, tmp_d10, tmp_d15, tmp_d8_repo, tmp_d9_repo, tmp_max, insp_tmp, out_d12, wt_d7; 5,6 GB) przeniesione do C:\Hexa\archiwum\tmp_1212; zamkniety bezczynny terminal MT5_lis.
 - Laptop: kosz oprozniony (13,6 GB), wolne C: 129 GB.
 - eToro poza systemem – zostaje tylko MT5.
+- 2026-12-12 03:30 | roj: Lab wstrzymany, +SPIDI Panel, 32 zadania
