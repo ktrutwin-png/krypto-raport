@@ -173,3 +173,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - eToro poza systemem – zostaje tylko MT5.
 - 2026-12-12 03:30 | roj: Lab wstrzymany, +SPIDI Panel, 32 zadania
 - 2026-12-12 05:08 | alarm_telefon: brak awarii przy polskich znakach (Z080)
+- 2026-12-12 21:01 | Hexa #4 na Instagramie
