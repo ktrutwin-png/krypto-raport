@@ -242,9 +242,9 @@
   },
   {
    "n": "Laboratorium",
-   "s": "czeka",
+   "s": "praca",
    "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
-   "ostatnio": "12.12 03:2x – wstrzymany: nocne zadanie Labu wyłączone w harmonogramie (szef 11.12); dalej testują tylko SPIDI A/B, SPIDI Panel i Silver King",
+   "ostatnio": "12.12 03:33 – proces działa na serwerze",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
