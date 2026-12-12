@@ -172,3 +172,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - Laptop: kosz oprozniony (13,6 GB), wolne C: 129 GB.
 - eToro poza systemem – zostaje tylko MT5.
 - 2026-12-12 03:30 | roj: Lab wstrzymany, +SPIDI Panel, 32 zadania
+- 2026-12-12 05:08 | alarm_telefon: brak awarii przy polskich znakach (Z080)
