@@ -1,5 +1,5 @@
 {
- "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl.  | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale). | 11.12.2026 szef: uśpione Fox, Fox Klasyk, Londyn_XAU, Dyw_XAU, skaner dzienny, Doradca TA, alarmy panelu – nie dopisywać z powrotem bez decyzji szefa. | 11.12 23:2x: uśpieni też Badacz i Aktualizator; zostaje 5 testujących botów: Hexa, Turbo, SPIDI A/B, Silver King (+ Panel). | Skanery (skaner_dzienny) uśpione 11.12 – nie dopisywać z powrotem.",
+ "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl.  | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale). | 11.12.2026 szef: uśpione Fox, Fox Klasyk, Londyn_XAU, Dyw_XAU, skaner dzienny, Doradca TA, alarmy panelu – nie dopisywać z powrotem bez decyzji szefa. | 11.12 23:2x: uśpieni też Badacz i Aktualizator; zostaje 5 testujących botów: Hexa, Turbo, SPIDI A/B, Silver King (+ Panel). | Skanery (skaner_dzienny) uśpione 11.12 – nie dopisywać z powrotem. | 12.12.2026 szef: wstrzymani (nie dopisywać bez decyzji szefa): Zwiadowca okazji, Handlowiec, Zwiadowca skilli, Weekly Market Brief. Zasada na zawsze: każda zmiana w systemie = od razu zmiana tutaj (światełka Hexy na telefonie + strona /brain/).",
  "agenci": [
   {
    "n": "Raport 18",
@@ -56,20 +56,6 @@
    "teraz_en": "Waiting for its next check of the machine.",
    "pl": "Sprawdza całą maszynę po każdej zmianie i raz w tygodniu: czy każdy proces żyje, czy logi są świeże, czy coś się zepsuło.",
    "teraz_pl": "Czeka na kolejne sprawdzenie maszyny."
-  },
-  {
-   "n": "Zwiadowca",
-   "s": "czeka",
-   "ostatnio": "pierwszy przebieg w nocy z soboty na niedzielę",
-   "typ": "agent",
-   "en": "Every weekend searches GitHub for better open-source skills and tools, reviews them for safety and installs only what helps.",
-   "gdzie": "Server",
-   "ikona": "🔎",
-   "tag": "Learning",
-   "nazwa_en": "Scout",
-   "teraz_en": "Next search for new tools: Saturday night.",
-   "pl": "W każdy weekend szuka na GitHubie lepszych skilli i narzędzi open source, sprawdza ich bezpieczeństwo i instaluje tylko to, co pomaga.",
-   "teraz_pl": "Kolejne szukanie nowych narzędzi: sobota w nocy."
   },
   {
    "n": "Nauczyciel",
@@ -181,21 +167,6 @@
    "teraz_pl": "Kolejne wyniki: dziś o 22:00."
   },
   {
-   "n": "Handlowiec",
-   "s": "praca",
-   "opis": "Biznes: oferty usług AI dla firm, produkty, programy partnerskie.",
-   "ostatnio": "12.11 14:10 – praca nad ofertą",
-   "typ": "agent",
-   "en": "Works on offers for small businesses that want their own AI helpers.",
-   "gdzie": "—",
-   "ikona": "💼",
-   "tag": "Business",
-   "nazwa_en": "Sales",
-   "teraz_en": "Working on an offer for small businesses.",
-   "pl": "Pracuje nad ofertami dla małych firm, które chcą mieć własnych pomocników AI.",
-   "teraz_pl": "Pracuje nad ofertą dla małych firm."
-  },
-  {
    "n": "Analityk",
    "s": "praca",
    "opis": "Sobota: kontrola jakości wszystkich agentów i raport tygodnia z nagrodami.",
@@ -265,9 +236,9 @@
    "ikona": "🥈",
    "tag": "Markets",
    "nazwa_en": "Silver King 🥈",
-   "teraz_en": "Trading silver on demo – one of the five bots still testing.",
-   "teraz_pl": "Handluje srebrem na demo – jeden z pięciu testujących botów.",
-   "ostatnio": "12.12 03:2x – proces działa na serwerze"
+   "teraz_en": "Trading silver on its own demo account – waiting for the market to open.",
+   "teraz_pl": "Gra srebrem na własnym koncie demo – czeka na otwarcie rynku.",
+   "ostatnio": "12.12 13:43 – przeniesiony na własne konto demo (konto Foxa), gra sam"
   },
   {
    "n": "Księgowy",
@@ -296,20 +267,6 @@
    "teraz_en": "Next study: Sunday afternoon.",
    "teraz_pl": "Kolejne badanie: niedziela po południu.",
    "ostatnio": "27.11 03:3x – dopisany (zadanie harmonogramu aktywne)"
-  },
-  {
-   "n": "Zwiadowca okazji",
-   "s": "czeka",
-   "typ": "agent",
-   "en": "On weekday mornings looks for the day's opportunities and news for the team.",
-   "pl": "W dni robocze rano szuka okazji i newsów dnia dla zespołu.",
-   "gdzie": "Server",
-   "ikona": "🔭",
-   "tag": "Learning",
-   "nazwa_en": "Morning scout",
-   "teraz_en": "Morning scan done: 3 setups logged, weekly accuracy reviewed. Next scan: Monday morning.",
-   "teraz_pl": "Poranny przegląd zrobiony: 3 okazje zapisane, tygodniowa trafność sprawdzona. Kolejny przegląd: poniedziałek rano.",
-   "ostatnio": "04.12 06:5x – 3 okazje (GBP/USD, złoto, BTC), 9 rozliczonych, tygodniowa trafność dopisana"
   },
   {
    "n": "Sprzątacz",
