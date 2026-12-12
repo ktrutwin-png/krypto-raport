@@ -80,3 +80,23 @@ Boty (Mechanik 5.12, 7 d): Hexa 9 tr PF 0,12 −212,62 $ | Turbo 11 tr PF 0,18 �
 Pule eToro (kol. B): 0 otwartych i 0 zamkniętych w 29.11–5.12 (ostatnie wejście 16.11 – 19 dni bez wejść).
 Trading szefa: 74 tr, 72%, +21,39 € – szczegóły trading\analiza_szefa.log (serwer).
 CISZA: brak dowodu pushu poza dozwolonymi; ryzyko – push=true w ustawieniach 6 zadań (Z017, ustawienie szefa).
+
+## Tydzień 2026-12-12 (6–12.12)
+| Agent | Ocena | Liczba-dowód | Jedna rzecz do poprawy |
+|---|---|---|---|
+| 🔍 Inspektor | 5 | 11 nowych zgłoszeń (Z070–Z080), w tym Z074 (Hexa/Turbo 0 zleceń od 8.12 20:17 – wykryte w 7 h, zamknięte 9.12 15:27), Z075, Z076, Z077–Z079; 4 zamknięte po teście na żywo (Z073, Z074, Z076, Z080); 14 przebiegów | wpis 6.12 14:22 z godziną sprzed UPDATE – trzymać chronologię wpisów |
+| 🔭 Zwiadowca | 5 | trafność 30 dni 32% → 34% (n=64, śr. +0,42 R); 13 rozliczonych w tyg. (7.12: 7, 11.12: 6), skorelowane ruchy liczone jako 1 zdarzenie (L10 – poprawka z 5.12 wykonana) | GBP/USD 9.12 rozliczony dopiero po 2 dniach – zapasowe źródło 1h od razu (Yahoo) |
+| 🔧 Mechanik | 4 | 7 diagnoz z gotową komendą/testem (Z073, Z074, Z075 odtworzony w testy_agenta A_ERR/B_OK, Z077, Z078, Z079, Z080 naprawione sam); wdrożone w tygodniu: Z073, Z074, Z075 | 12 zgłoszeń nadal „czeka na wdróż” – po regule 5.12 restarty wdrażać w tym samym przebiegu, a gdy blokada – jedna linia do Mózgu, nie codziennie ta sama |
+| 🎬 Reżyser | 3 | IG 115 → 114 (−1), wyświetlenia 7 dni 371 vs 276 (+34%), zasięg 110; 7/7 karuzel 10:00 + Raport 18 z media id; Weekly 6.12 poszedł wbrew decyzji szefa (Z072) | 0 nowych obserwujących 2. tydzień, udostępnienia 0 – 1 karuzela/tydz. z CTA „wyślij znajomemu” i porównanie |
+| 💼 Handlowiec | 2 | lista 60 bez zmian, 0 wysłanych od 9.11 (33 dni), pakiet Next Restaurant czeka 14 dni, P1/M5 33 dni bez produktu | termin 12.12 na 1 produkt nie dotrzymany – skończyć P1 bez czekania na KvK |
+| 📬 Sekretarz / 🧹 Czyszczenie | 4 | kosz 7 dni: ~48 wątków, same newslettery/promocje (Medium, AlphaSignal, PU Prime, HubSpot) – nic ważnego | PU Prime wraca 6× w tygodniu – wypisać/filtr |
+| ✍️ Pisarz | 5 | kronika 6.12 15:28 terminowo, ramka WYNIKI na początku, uczciwe porównanie miar | dodać liczby zgłoszeń (nowe/zamknięte/otwarte) – 2. raz ta sama uwaga |
+| 🧪 Laboratorium | 3 | naprawił owijkę blokada_danych 9.12 02:26 (7 botów), RSI2_FX ✅ 20 tr PF 3,11; ale zrestartował tylko Lab – Hexa/Turbo stały 19 h (Z074); Lab 7 d PF 0,58 −909 $ (Mechanik 9.12) | po zmianie wspólnego pliku restartować WSZYSTKIE procesy, które go importują |
+| 🛰 Strażnik / Straż | 3 | podniosła Hexa/Turbo po padach; ale sama wskrzesza uśpiony MT5_lis (Z078) | lista terminali w straz_hexa_turbo.ps1 zgodna z rojem |
+
+Zgłoszenia: nowe 11 (Z070–Z080), zamknięte 4 (Z073, Z074, Z076, Z080), wdrożone do sprawdzenia 2 (Z075, Z077), otwarte 22, z tego 12 „czeka na wdróż”.
+Projekty: odchudzenie systemu 11.12 (zostają Hexa, Turbo, SPIDI A/B, Silver King, Panel, Księgowy, IG) – plan_wzrostu/plan_boty do przepisania pod nowy skład (Mózg); rozkazy > 7 dni bez zmian: Z043, Z056, Z063, Z064, Z069, Z070.
+Boty: Hexa/Turbo od 9.12 na nowych kontach demo (2 994,93 / 2 987,38 $ ze 3 000 $), 0 poz.; Lab 7 d PF 0,58 −909 $ (9.12), od 11.12 wstrzymany; 4 osierocone poz. Lis Klasyk (Z079).
+Pule eToro (kol. B): 0 zamkniętych, 0 nowych wejść (przegląd 6.12; ostatnie wejście 16.11).
+Trading szefa: 12 tr, 33%, −739,54 € (w tym 2 ręczne shorty bez SL −653 €) – szczegóły trading\analiza_szefa.log, mistake_review.md (serwer).
+CISZA: brak dowodu pushu poza dozwolonymi w tygodniu (Z069 – flagi push w 5 zadaniach nadal „czeka na wdróż”).
