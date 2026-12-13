@@ -174,3 +174,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-12 03:30 | roj: Lab wstrzymany, +SPIDI Panel, 32 zadania
 - 2026-12-12 05:08 | alarm_telefon: brak awarii przy polskich znakach (Z080)
 - 2026-12-12 21:01 | Hexa #4 na Instagramie
+- 2026-12-13 19:2x | Inspektor: nowa reguła w zespol.md (REGUŁY Z POPRAWEK) – zmiana wspólnego pliku = restart wszystkich importujących

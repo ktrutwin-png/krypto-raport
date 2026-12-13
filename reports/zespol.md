@@ -222,6 +222,7 @@ Każda poprawka szefa albo błąd, który wrócił ≥ 2 razy, staje się tu sta
 - 2026-12-05 – Trading szefa oceniamy TYLKO wg aktualnej metody POC / Volume Profile i reguł panelu z plan_boty.md (sekcja Bot Szefa); stare reguły z 7.11 i „skalping bez SL” są archiwum – Analityk, Mechanik, Laboratorium, Badacz
 - 2026-12-06 – Każda zmiana w jednym miejscu (nowa nazwa procesu/pliku/konta albo decyzja szefa, np. 5.12 wstrzymanie zakupów krypto) = w tym samym przebiegu przegląd promptów WSZYSTKICH zadań w list_triggers i poprawa tych, które mówią po staremu – wróciło 2× (Z043 stare nazwy Hexa/Turbo u Mechanika 24.11 i 05.12; Z070 briefing dalej „KUP BTC”) – Mózg
 - 2026-12-06 – Skrypty pracujące na repo serwera C:\Hexa\krypto-raport NIE używają „git stash/stash pop”; przed pull: commit własnych zmian albo pliki robocze poza repo – konflikt wrócił 2× (Z063: 01.12 i 05.12) – Reżyser, Mechanik, Mózg
+- 2026-12-13 – Zmiana wspólnego pliku/modułu (np. launch_demo_boty.py, biblioteka bota) = restart WSZYSTKICH procesów, które go importują, i „działa” dopiero po świeżym START w logu każdego z nich – stary kod w pamięci wrócił 3× w tygodniu (Z071, Z074, Z075) – Mechanik, Mózg
 
 ## 🐛 BUG-HUNTER (szef 25.11.2026 „bierz”) – kontrola własnego kodu
 Skill: `.claude/skills/bug-hunter` (codexstar69/bug-hunter v3.2.1, MIT; sprawdzony – sieć tylko context7 do dokumentacji). Domyślnie TYLKO skan i raport (Hunter → Skeptic → Referee), bez edycji.
