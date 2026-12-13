@@ -32,16 +32,16 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "12.12 03:2x – rój zgodny: 32 aktywne zadania harmonogramu (7 uśpionych 11.12), Laboratorium → wstrzymany, dopisany SPIDI Panel; brak komentarzy do odpowiedzi",
+   "ostatnio": "13.12 03:3x – rój zgodny: 27 aktywnych zadań harmonogramu (w tym 4 przypomnienia jednorazowe), serwer: Hexa/Turbo, Panel, SPIDI A/B + Panel, Silver King, Księgowy żyją; Lab aktywne 4 (SPIDI A/B, Panel SPIDI, Donchian_XAG)",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
    "ikona": "🛠",
    "tag": "Quality",
    "nazwa_en": "Caretaker",
-   "teraz_en": "Checked the swarm against reality and logged Instagram growth numbers.",
+   "teraz_en": "Checked that the swarm matches reality and logged Instagram growth.",
    "pl": "Dba o kanał: zasięgi, obserwujących i jedno małe ulepszenie filmów każdego dnia.",
-   "teraz_pl": "Sprawdził rój z rzeczywistością i zapisał liczby wzrostu Instagrama."
+   "teraz_pl": "Sprawdził zgodność roju z rzeczywistością i zapisał wzrost Instagrama."
   },
   {
    "n": "Inspektor",
@@ -88,7 +88,7 @@
   {
    "n": "Hexa 💧",
    "s": "praca",
-   "ostatnio": "12.12 03:2x – proces działa na serwerze",
+   "ostatnio": "13.12 03:3x – proces działa na serwerze",
    "typ": "bot",
    "en": "Calm gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -100,7 +100,7 @@
   {
    "n": "Turbo 🔥",
    "s": "praca",
-   "ostatnio": "12.12 03:2x – proces działa na serwerze",
+   "ostatnio": "13.12 03:3x – proces działa na serwerze",
    "typ": "bot",
    "en": "Aggressive gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -112,7 +112,7 @@
   {
    "n": "Panel",
    "s": "czeka",
-   "ostatnio": "12.12 03:2x – proces działa na serwerze",
+   "ostatnio": "13.12 03:3x – proces działa na serwerze",
    "typ": "bot",
    "en": "Private Telegram panel for the owner's own manual trades",
    "gdzie": "Telegram",
@@ -215,7 +215,7 @@
    "n": "Laboratorium",
    "s": "praca",
    "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
-   "ostatnio": "12.12 03:33 – proces działa na serwerze",
+   "ostatnio": "13.12 03:3x – proces działa na serwerze",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
@@ -238,7 +238,7 @@
    "nazwa_en": "Silver King 🥈",
    "teraz_en": "Trading silver on its own demo account – waiting for the market to open.",
    "teraz_pl": "Gra srebrem na własnym koncie demo – czeka na otwarcie rynku.",
-   "ostatnio": "12.12 13:43 – przeniesiony na własne konto demo (konto Foxa), gra sam"
+   "ostatnio": "13.12 03:3x – proces działa na serwerze"
   },
   {
    "n": "Księgowy",
@@ -252,7 +252,7 @@
    "nazwa_en": "Bookkeeper",
    "teraz_en": "Sorting today's notifications.",
    "teraz_pl": "Porządkuje dzisiejsze powiadomienia.",
-   "ostatnio": "12.12 03:2x – proces działa na serwerze"
+   "ostatnio": "13.12 03:3x – proces działa na serwerze"
   },
   {
    "n": "Laboratorium treści",
@@ -379,7 +379,7 @@
    "nazwa_en": "Gold twins A/B",
    "teraz_en": "Both variants trading gold on demo; results are tracked separately.",
    "teraz_pl": "Oba warianty grają złoto na demo; wyniki liczone osobno.",
-   "ostatnio": "12.12 03:2x – proces działa na serwerze"
+   "ostatnio": "13.12 03:3x – proces działa na serwerze"
   },
   {
    "n": "SPIDI Panel",
@@ -393,7 +393,7 @@
    "nazwa_en": "Gold scalper (panel)",
    "teraz_en": "Waiting for the owner's switch in the panel; manages its own open trades.",
    "teraz_pl": "Czeka na włączenie w panelu; swoje otwarte pozycje prowadzi sam.",
-   "ostatnio": "12.12 03:2x – dopisany (proces działa na serwerze od 11.12)"
+   "ostatnio": "13.12 03:3x – proces działa na serwerze"
   }
  ],
  "usuniete_na_stale": [
