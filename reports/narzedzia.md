@@ -60,3 +60,10 @@ Wszystkie klucze szefa: C:\Hexa\sejf\ na serwerze, spis w SPIS.md (bez wartości
 - Pozostałe nowe z 1.12/6.12 (crypto-regime-analyzer, playwright-cli, web-design-guidelines, social, hallmark, youtube-seo) – bez realnego zadania przy zamrożonych formatach i wstrzymanym YT; nie przydzielone.
 - PROPOZYCJA (DO RAPORTU): wbudowany asystent AI Instagrama do analizy Reelsów (IG, od 10.2026, w aplikacji, bez instalacji i kosztów) | szef raz w tygodniu pyta go o Diary 18:00 w teście 3 – druga opinia do werdyktu Laboratorium 13.12 | 🎬 Reżyser, 🧪 Laboratorium | koszt 0 (tylko aplikacja szefa). Źródło: petapixel.com 01.10.2026.
 - WebSearch 06.12 (Freqtrade): brak nowego wydania z realnym zyskiem dla Kelt1h/Ema4h – 0 propozycji.
+
+## Przegląd Nauczyciela 13.12.2026 (nazwa | do czego | komu | od kiedy)
+- skill claude-tag-data-viz:graphing (w sesji, darmowy, lokalny PNG/SVG) | wykres z prawdziwych danych jako scena 1080×1920, gdy FLUX.2 pada (pula Cloudflare wyczerpana 7.12, 9.12, 11.12) | 🎬 Reżyser (Raport 18), 🧪 Laboratorium treści (test „wykres w 0–3 s” z kolejki) | 13.12.2026
+- Crypto_com get_candlestick / get_ticker (konektor, publiczne dane, bez konta) | zapasowe świece 1h/D1 krypto do rozliczania okazji, gdy Twelve_Data 503 (10.12) | 🔭 Zwiadowca | 13.12.2026
+- Alpha_Vantage GOLD_SILVER_SPOT / GOLD_SILVER_HISTORY (konektor, plan darmowy z limitem) | srebro XAG, którego plan Twelve Data nie daje | 🔭 Zwiadowca | 13.12.2026
+- Pozostałe nowe w sesji (OpusClip, Descript, Picsart, Orshot, Postiz, TradeOS, crypto-spot-futures-analyzer, Bright Data, Tavily) – płatne/konto albo dublują obecne narzędzia przy zamrożonych formatach i odchudzonym składzie; nie przydzielone (zasada „mało, ale najlepsze”). tradingcalc / fxmacrodata – skille bez podłączonego konektora, nieużywalne.
+- WebSearch 13.12 (Instagram Reels, Freqtrade): brak nowego darmowego narzędzia z realnym zyskiem (Freqtrade/Kraken wyłączony 11.12) – 0 propozycji DO RAPORTU.
