@@ -712,3 +712,4 @@ INSPEKCJA UPDATE: 2026-12-12 04:53 | Inspektor | ponowne wywołanie dla UPDATE M
 2026-12-13 14:40 | Laboratorium treści | DO RAPORTU: test 18:00 „HOOK + OKŁADKA + SZKIELET” → ZOSTAJE: skip 3 s 80% → 59% (−21 pp), śr. czas 18,9 → 17,7 s (szum), mediana wyśw. 9,5 = 9,5; n=6/6 (Metricool, Day 5–10 vs 12–17) | ok
 2026-12-13 14:40 | Laboratorium treści | IG Reels 7 d (6–12.12): n=10, mediana 10,5 wyśw., skip 60% (było 76%), czas 18,2 s, zapisy+udost. 0; najlepszy hook = liczba (Day 14 skip 29%), najgorszy = stawka „ten red weeks?” (100%) | ok
 2026-12-13 14:40 | Laboratorium treści | DO RAPORTU (dla Mózgu): propozycja testu 4 na 14–20.12 – długość 18:00 35–40 s vs 60–70 s (widz odpada po ~18 s); wchodzi tylko po zgodzie szefa. Uwaga: klon C:\Hexa\krypto-raport na serwerze w niedokończonym merge (README Reelsów „UU”) | ok
+2026-12-13 15:28 | Pisarz | kronika tygodnia + praca nad książką | – | ok
