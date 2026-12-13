@@ -708,3 +708,4 @@ INSPEKCJA UPDATE: 2026-12-12 04:53 | Inspektor | ponowne wywołanie dla UPDATE M
 2026-12-13 03:3x | Social Media | rój zgodny z rzeczywistością (27 zadań harmonogramu, serwer: Hexa/Turbo, Panel, SPIDI A/B+Panel, Silver King, Księgowy) – tylko odświeżone ostatnio; strona bez zmian (brak YouTube/platform do poprawy) | IG 114 (0), zasięg 7 d 103, wyśw. 332; UWAGA PLAN: Day 17 11 scen | ok
 2026-12-13 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | niedziela – brak zgłoszeń „dla Mechanika” (Z071, Z056 i in. czekają na wdróż/restart – Mózg) | ok
 2026-12-13 05:50 | Kalendarz | dziś brak ważnych danych | ok
+2026-12-13 14:25 | Skanery | uśpiony decyzją szefa 11.12 (zmiany.md) – bez procesu, bez restartu, Z071 wstrzymane; IB Skaner też off od 9.12 | sygnały n=4: zamknięte 3 śr. −0.47R, traf. 33%; otwarty USDJPY DON long +0.39R (SL 158.414 nietknięty, bez opieki po uśpieniu) | ulepszenie: brak (skaner uśpiony) | ok

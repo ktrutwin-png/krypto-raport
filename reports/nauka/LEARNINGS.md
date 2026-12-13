@@ -27,3 +27,10 @@
 - Klucz: lot-zero-male-konto
 - Powtórzenia: 1
 - Status: nowy
+
+### L-20261213-01 [skaner] Brak procesu skanera ≠ awaria – najpierw zmiany.md
+- Co się stało: 13.12 brak pythona skaner_dzienny.py i pętli .bat (stan od 11.12 22:24) – to uśpienie decyzją szefa 11.12 22:2x („Odchudzenie systemu”, reports/zmiany.md), nie padnięcie.
+- Wniosek / zasada: zanim wpiszesz „BŁĄD: skaner nie żyje” i zgłoszenie restartu, sprawdź reports/zmiany.md z ostatnich dni; uśpiony decyzją szefa = status „uśpiony”, bez restartu i bez zmian CFG (zadziałałyby tylko po restarcie). Otwarte sygnały uśpionego skanera nie mają opieki (brak wiadomości o SL/wyjściu) – podawać w raporcie.
+- Klucz: skaner-uspiony-decyzja-szefa
+- Powtórzenia: 1
+- Status: nowy
