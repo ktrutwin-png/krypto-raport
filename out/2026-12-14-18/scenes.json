@@ -1,0 +1,156 @@
+{
+ "date": "14.12.2026",
+ "mood": "storm",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $46,990 ▼1.8% · ETH $1,458 ▼1.5% · GOLD $3,669 ▼1.6% · XRP $0.77 ▼1.2% · FEAR & GREED 6",
+ "licencje": "s1 d19_hologram_point, s8 d19_desk_lowangle, s10 d19_rooftop_wind: FLUX.2 wlasne 14.12 (bank); s2 d14_faceless_f8, s3 d6_faceless_g7, s4 d6_faceless_g2, s5 d8_faceless_h2, s6 d8_faceless_h3, s7 d12_faceless_s7, s9 d7_faceless_g3, s11 d14_faceless_f4, s12 d12_faceless_s1: wlasne (bank, FLUX.2/Figma). Odrzucone: d19_kitchen_breakfast (zarost wzdluz zuchwy, inna fryzura).",
+ "end": {
+  "a": "Day 19.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 19.",
+    "*THE STREAK DIED AT NINE.*",
+    "*SO WHY RED AGAIN?*"
+   ],
+   "say": "Day nineteen. The red streak died at nine. So why is today red again?",
+   "move": "in"
+  },
+  {
+   "img": "s2.jpg",
+   "tag": "YESTERDAY'S QUESTION",
+   "head": [
+    "ENDS AT NINE",
+    "*OR RED WEEK TEN?*"
+   ],
+   "say": "Last night I asked: ends at nine, or red week ten? Hexa, how did it close?",
+   "move": "out"
+  },
+  {
+   "img": "s3.jpg",
+   "tag": "HEXA",
+   "head": [
+    "WEEKLY CLOSE ~$47,587",
+    "*STREAK ENDS AT NINE*"
+   ],
+   "chip": "▲ ~3% ON THE WEEK",
+   "note": "COINTELEGRAPH VIA TRADINGVIEW · FINSCANS · REPORTEDLY",
+   "anim": {
+    "dir": "up",
+    "label": "$47,587"
+   },
+   "say": "At nine. The week reportedly closed near forty seven six hundred, up about three percent. First green week since October.",
+   "move": "right",
+   "kto": "hexa"
+  },
+  {
+   "img": "s4.jpg",
+   "tag": "MONDAY",
+   "head": [
+    "AND THIS",
+    "*MORNING?*"
+   ],
+   "say": "And this morning?",
+   "move": "left"
+  },
+  {
+   "img": "s5.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$47,000",
+    "*BACK UNDER THE CLOSE*"
+   ],
+   "chip": "▼ 1.8% IN 24H",
+   "note": "COINGECKO · COINMARKETCAP",
+   "anim": {
+    "dir": "down",
+    "label": "$47,000"
+   },
+   "say": "Forty seven thousand. Down almost two percent. Back under last night's close.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "s6.jpg",
+   "tag": "THE STRANGER PART",
+   "head": [
+    "IT'S NOT",
+    "*JUST BITCOIN.*"
+   ],
+   "say": "The stranger part: it's not just Bitcoin. Gold slipped too. Hexa?",
+   "move": "out"
+  },
+  {
+   "img": "s7.jpg",
+   "tag": "HEXA · GOLD",
+   "head": [
+    "GOLD ~$3,670",
+    "*HAWKISH FED · STRONG DOLLAR*"
+   ],
+   "chip": "▼ 1.6% TODAY",
+   "note": "TWELVE DATA · XAUT ~$3,654 · CNBC, FXSTREET, INVESTING.COM · REPORTEDLY",
+   "say": "Gold near thirty six seventy, down one and a half percent. Reportedly a hawkish Fed and a stronger dollar.",
+   "move": "right",
+   "kto": "hexa"
+  },
+  {
+   "img": "s8.jpg",
+   "tag": "ONE MORE NUMBER",
+   "head": [
+    "A GREEN WEEK.",
+    "*AND THE MOOD?*"
+   ],
+   "say": "One more number. After a green week, how is the mood?",
+   "move": "left"
+  },
+  {
+   "img": "s9.jpg",
+   "tag": "HEXA · SENTIMENT",
+   "head": [
+    "FEAR & GREED: 6",
+    "*STILL EXTREME FEAR*"
+   ],
+   "note": "COINMARKETCAP · ETH ~$1,458 ▼1.5% · XRP ~$0.77 ▼1.2%",
+   "say": "Fear and Greed: six. Still extreme fear.",
+   "move": "in",
+   "kto": "hexa"
+  },
+  {
+   "img": "s10.jpg",
+   "tag": "TODAY'S LESSON",
+   "head": [
+    "ONE GREEN WEEK",
+    "*IS NOT A TREND.*"
+   ],
+   "say": "My lesson: one green week ends a streak. It doesn't start a trend. A trend is many closes, not one.",
+   "move": "out"
+  },
+  {
+   "img": "s11.jpg",
+   "tag": "WHAT I WATCH NEXT",
+   "head": [
+    "THIS WEEK:",
+    "*US PRODUCER PRICES*"
+   ],
+   "say": "Next: US producer prices this week. And whether Bitcoin gets back above the weekly close.",
+   "move": "right"
+  },
+  {
+   "img": "s12.jpg",
+   "tag": "YOUR CALL",
+   "head": [
+    "BACK ABOVE $47.6K 🐂",
+    "*OR UNDER $46.5K 🐻?*"
+   ],
+   "say": "Back above forty seven six, or under forty six five? This is not financial advice, just data.",
+   "move": "in"
+  }
+ ]
+}
