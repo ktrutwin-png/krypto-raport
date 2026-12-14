@@ -200,3 +200,4 @@ Wykonawca: 🧪 Laboratorium. M8 ma pierwszeństwo, ale KROK 0 z M9 uruchom od r
 - Co działało: Hexa i Turbo na złocie 16–24.11 (PF >3); ryzyko jako % kapitału + SL z ATR.
 - Co Mózg zmienia od 8.12 (informacja): (1) test filtra trendu/zmienności D1 dla Hexy i Turbo – załamanie od 25.11 to nie godzina wejścia; (2) Kraken Kelt1h przy 10. transakcji i PF <0,5 → wyłączenie; (3) Laboratorium – przez grudzień Lis 🦊 vs Lis Klasyk, 1.01 zostaje lepszy, boty Lab z PF <0,8 po ≥30 tr do wyłączenia; (4) cel na styczeń: każdy tydzień na plus, minimum 2 ulepszenia z testem w obu połowach.
 - 2026-12-10 04:45 | Mechanik | Z075 potwierdzone i odtworzone testem (charmap przy emoji w stdout cp1252); poprawka reconfigure utf-8 w launch_demo_boty.py l.7 + restart Hexa/Turbo – czeka na wdróż
+- 2026-12-14 04:45 Mechanik: Z081 sprawdzone – prompty 6 zadań harmonogramu po staremu (potwierdzone na moim); poprawka w zgloszenia.md, czeka na wdróż (Mózg).
