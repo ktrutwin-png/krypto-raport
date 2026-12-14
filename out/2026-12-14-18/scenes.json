@@ -1,6 +1,6 @@
 {
  "date": "14.12.2026",
- "mood": "storm",
+ "mood": "tense",
  "handle": "@erl.grey83",
  "style": "news",
  "dis": "Not financial advice - real market data",
@@ -30,7 +30,7 @@
     "ENDS AT NINE",
     "*OR RED WEEK TEN?*"
    ],
-   "say": "Last night I asked: ends at nine, or red week ten? Hexa, how did it close?",
+   "say": "Last night: ends at nine, or red week ten? Hexa?",
    "move": "out"
   },
   {
@@ -46,7 +46,7 @@
     "dir": "up",
     "label": "$47,587"
    },
-   "say": "At nine. The week reportedly closed near forty seven six hundred, up about three percent. First green week since October.",
+   "say": "At nine. The week reportedly closed near forty seven six hundred. First green week since October.",
    "move": "right",
    "kto": "hexa"
   },
@@ -54,10 +54,10 @@
    "img": "s4.jpg",
    "tag": "MONDAY",
    "head": [
-    "AND THIS",
-    "*MORNING?*"
+    "AND",
+    "*TODAY?*"
    ],
-   "say": "And this morning?",
+   "say": "And today?",
    "move": "left"
   },
   {
@@ -73,7 +73,7 @@
     "dir": "down",
     "label": "$47,000"
    },
-   "say": "Forty seven thousand. Down almost two percent. Back under last night's close.",
+   "say": "Forty seven thousand. Down almost two percent, back under the close.",
    "move": "in",
    "kto": "hexa"
   },
@@ -81,10 +81,10 @@
    "img": "s6.jpg",
    "tag": "THE STRANGER PART",
    "head": [
-    "IT'S NOT",
-    "*JUST BITCOIN.*"
+    "GOLD SLIPPED",
+    "*TOO. WHY?*"
    ],
-   "say": "The stranger part: it's not just Bitcoin. Gold slipped too. Hexa?",
+   "say": "The stranger part: gold slipped too. Why?",
    "move": "out"
   },
   {
@@ -104,10 +104,10 @@
    "img": "s8.jpg",
    "tag": "ONE MORE NUMBER",
    "head": [
-    "A GREEN WEEK.",
-    "*AND THE MOOD?*"
+    "ONE MORE NUMBER:",
+    "*THE MOOD.*"
    ],
-   "say": "One more number. After a green week, how is the mood?",
+   "say": "One more number. How is the mood?",
    "move": "left"
   },
   {
@@ -129,7 +129,7 @@
     "ONE GREEN WEEK",
     "*IS NOT A TREND.*"
    ],
-   "say": "My lesson: one green week ends a streak. It doesn't start a trend. A trend is many closes, not one.",
+   "say": "My lesson: one green week ends a streak. It doesn't start a trend.",
    "move": "out"
   },
   {
@@ -139,7 +139,7 @@
     "THIS WEEK:",
     "*US PRODUCER PRICES*"
    ],
-   "say": "Next: US producer prices this week. And whether Bitcoin gets back above the weekly close.",
+   "say": "Next: US producer prices this week, and the weekly close.",
    "move": "right"
   },
   {
