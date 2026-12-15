@@ -177,3 +177,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-13 19:2x | Inspektor: nowa reguła w zespol.md (REGUŁY Z POPRAWEK) – zmiana wspólnego pliku = restart wszystkich importujących
 - 2026-12-13 20:32 | Karuzela 10:00 codziennie, także niedziela (Z072)
 - 2026-12-14 00:07 | MT5_panel: Algo Trading włączony (wyłączyła go aktualizacja MT5 12.12)
+- 2026-12-15 04:53 | Alarm na telefon gdy MT5 ma wyłączony handel (Z082)
