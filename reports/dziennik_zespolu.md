@@ -742,3 +742,4 @@ UPDATE: 2026-12-15 04:53 C:\Hexa\narzedzia\alarm_telefon.py – nowa funkcja han
 2026-12-15 05:02 | Inspektor | DO RAPORTU: Z082 – alarm trade_allowed działa (sprawdzony), ale aktualizator MT5_panel PID 6408 nadal wisi – przy restarcie może zgasić Algo Trading (alarm teraz złapie w 10 min) – Mózg: wdrożyć Stop-Process 6408 (+20952, 24668)
 2026-12-15 05:55 | Kalendarz | dziś: 08:00 GBP Unemployment Rate; 14:30 USD PPI m/m; 14:30 USD Core PPI m/m | ok
 2026-12-15 09:47 | Reżyser (Reel) | karuzela 10:00: CRYPTO 101: $500M+ WIPED IN 24H · WHAT IS A LIQUIDATION? | IG ok (media 17931973338430237), Ensō ✔, 3 slajdy; Reel nie robiony – obowiązuje tools/reel/README.md (szef 6.12: 10:00 = tylko karuzela) | ok
+2026-12-15 17:22 | Reżyser (Raport 18) | DAY 20: Bitcoin slipped under $45K. Gold went the other way. | posted (IG media 18175369057483573, 63,1 s, 12 scen, 3× Hexa, Ensō ✔; FLUX.2 wyczerpany – sceny Figma + bank, szef bez twarzy) | ok
