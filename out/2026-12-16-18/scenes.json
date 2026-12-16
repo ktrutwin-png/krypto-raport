@@ -1,0 +1,140 @@
+{
+ "date": "16.12.2026",
+ "mood": "gold",
+ "handle": "@erl.grey83",
+ "style": "news",
+ "dis": "Not financial advice - real market data",
+ "ticker": "BTC $42,800 ▼5.0% · ETH $1,313 ▼5.1% · GOLD $3,625 ▼2.2% · XRP $0.72 ▼3.1% · FEAR & GREED 4",
+ "licencje": "s1 d21_bridge_rain, s3 d21_empty_floor, s8 d21_line_touch: FLUX.2 wlasne 16.12 (serwer, ref. zdjecie szefa; odrzucone d21_quantum_holo - twarz niepodobna); s4 d21_faceless_f3, s6 d21_faceless_f4: Figma gpt-image-2.5-flare wlasne 16.12 (bank, + f1/f2 zapas); s2 d7_faceless_g2, s5 d15_desk_lean, s7 d7_faceless_g1, s9 d12_faceless_s9, s10 d12_faceless_s4, s11 d15_archive: wlasne (bank).",
+ "end": {
+  "a": "Day 21.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "scenes": [
+  {
+   "img": "s1.jpg",
+   "tag": "THE TRADER'S DIARY",
+   "head": [
+    "DAY 21.",
+    "*44K OR 42K FIRST?*"
+   ],
+   "say": "Day twenty one. Forty four, or forty two first? Hexa?",
+   "move": "in"
+  },
+  {
+   "img": "s2.jpg",
+   "tag": "HEXA",
+   "head": [
+    "BTC ~$42,800",
+    "*42K CAME FIRST*"
+   ],
+   "chip": "▼ 5.0% IN 24H · ▼ 15% IN 7D",
+   "note": "COINGECKO · COINMARKETCAP · REPORTEDLY TOUCHED $42K",
+   "anim": {
+    "dir": "down",
+    "label": "$42,800"
+   },
+   "say": "Forty two came first. Bitcoin near forty two eight, down five percent.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "s3.jpg",
+   "tag": "THE QUESTION",
+   "head": [
+    "WHY",
+    "*SO HEAVY?*"
+   ],
+   "say": "Why so heavy?",
+   "move": "right"
+  },
+  {
+   "img": "s4.jpg",
+   "tag": "HEXA",
+   "head": [
+    "QUANTUM FEARS",
+    "*+ RATE WORRIES*"
+   ],
+   "chip": "ETH ▼ 5.1% · ~$1,313",
+   "note": "BLOOMBERG TAX · COINOTAG · REPORTEDLY",
+   "say": "Reportedly, quantum encryption fears and rate worries. Ether down five too.",
+   "move": "left",
+   "kto": "hexa"
+  },
+  {
+   "img": "s5.jpg",
+   "tag": "THE STRANGER PART",
+   "head": [
+    "AND GOLD?",
+    "*DOWN TOO.*"
+   ],
+   "say": "And gold?",
+   "move": "in"
+  },
+  {
+   "img": "s6.jpg",
+   "tag": "HEXA · GOLD",
+   "head": [
+    "GOLD ~$3,625",
+    "*NOT CALM TODAY*"
+   ],
+   "chip": "▼ 2.2% TODAY",
+   "note": "TWELVE DATA · XAUT ~$3,610 · KHALEEJ TIMES · TRADING ECONOMICS",
+   "say": "Not calm. Near thirty six twenty five, down two percent. Reportedly the Fed outlook.",
+   "move": "out",
+   "kto": "hexa"
+  },
+  {
+   "img": "s7.jpg",
+   "tag": "THE MOOD",
+   "head": [
+    "FEAR & GREED: 4",
+    "*EXTREME FEAR*"
+   ],
+   "note": "COINMARKETCAP · XRP ~$0.72 ▼3.1%",
+   "say": "Fear and greed: four.",
+   "move": "right"
+  },
+  {
+   "img": "s8.jpg",
+   "tag": "TODAY'S LESSON",
+   "head": [
+    "A LEVEL",
+    "*IS NOT A WALL.*"
+   ],
+   "say": "My lesson: a level is not a wall. It's where I decided in advance.",
+   "move": "left"
+  },
+  {
+   "img": "s9.jpg",
+   "tag": "LESSON",
+   "head": [
+    "PLAN FIRST.",
+    "*NO PANIC LATER.*"
+   ],
+   "say": "Plan first. No panic later.",
+   "move": "in"
+  },
+  {
+   "img": "s10.jpg",
+   "tag": "TOMORROW",
+   "head": [
+    "WHAT I WATCH:",
+    "*42K ON THE CLOSE*"
+   ],
+   "say": "Tomorrow I watch the daily close at forty two.",
+   "move": "out"
+  },
+  {
+   "img": "s11.jpg",
+   "tag": "YOUR CALL",
+   "head": [
+    "42K HOLDS 🐂",
+    "*OR 40K NEXT 🐻?*"
+   ],
+   "say": "Forty two holds, or forty next? This is not financial advice, just data.",
+   "move": "right"
+  }
+ ]
+}
