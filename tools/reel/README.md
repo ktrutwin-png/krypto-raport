@@ -10,6 +10,16 @@
 - Szef 1.12 18:35: bez testu i porownywania statystyk - uklad zostaje, nie wracamy do tematu.
 - Publikujemy TYLKO na Instagramie (Windsor, konto erl.grey83). Brak YouTube/X/Facebook to nie blad.
 
+## TEST 18:00 "20 SEKUND - JEDEN TEMAT, UCZYMY" (szef 16.12.2026 07:03: "Tak wdrozyc") - czw 17.12 do sr 23.12.2026
+**Na czas testu ZASTEPUJE film 18:00 opisany nizej (sekcja "18:00 - pelny raport dnia" jest w tym tygodniu WSTRZYMANA). 10:00 i sobota 21:00 bez zmian. Dzis 16.12 jeszcze stary format.**
+1. DLUGOSC: 18-22 s, 1080x1920. ZERO przyspieszania (zakaz z 16.12 obowiazuje). Za dlugo = krotszy tekst.
+2. JEDEN TEMAT dziennie, rotacja: pon = lekcja zlota: VAH/VAL z poprzedniego dnia na wykresie i jak cena na nie reaguje (poziomy z C:\Hexa\quant\vp_dzis.py); wt = gorace wydarzenie ze swiata i co zrobilo ze zlotem i dolarem; sr = temat krypto dnia; czw = lekcja tradingu (sesje Azja/Londyn/USA, POC, stop loss); pt = dane z USA dnia i ich wplyw na zloto; sob = pulapka tygodnia (typowy blad tradera); nd = mapa zlota na nowy tydzien (poziomy).
+3. BUDOWA: 0-2 s HOOK (glos + duzy napis, otwiera luke, bez clickbaitu); 2-16 s JEDNA rzecz pokazana na PRAWDZIWYM wykresie (rysowany przez nas z prawdziwych danych: MT5 na serwerze / Twelve Data / CoinGecko; linie i strzalki animowane kolejno); 16-20 s jedno zdanie lekcji + "Tomorrow: ..." (zapowiedz jutrzejszego tematu).
+4. OBRAZ: glownie nasze wykresy (bez limitu). FLUX.2 / bank tylko na 1 ujecie otwarcia, jesli pasuje. Klimat marki (neon, glebia), kolory dnia, Enso, duze napisy karaoke.
+5. GLOS: jeden lektor - Christopher (szef) przez kino.py (-15%, -8Hz). Hexa (Sonia -10%) max 1 krotka kwestia, tylko jesli pasuje.
+6. ZAKAZY: nigdy transakcje, kwoty ani wyniki szefa i botow; informujemy i uczymy, nie mowimy co kupic. Opis IG: 1-2 zdania + "Day N of building freedom" + max 5 tagow + "Educational only. Not financial advice." + CTA "Save this for your next trade".
+7. POMIAR: przed 1. odcinkiem zapisz w reports/test_18_krotkie.md liczby filmow 18:00 z 10.12-16.12 (views/plays, reach, sredni czas ogladania, % obejrzenia, zapisy, udostepnienia - Windsor/Metricool). Po kazdym odcinku testu te same liczby + temat dnia. Czw 24.12 rano: porownanie tydzien do tygodnia prostymi liczbami, w dzienniku zespolu jedna linia DO RAPORTU z werdyktem (zostaje 20 s / wraca stary film). Zostaje tylko to, co dalo lepsze liczby.
+
 ## TEST 18:00 "HOOK + OKLADKA + SZKIELET" (szef 6.12.2026 09:03: "Tak testujemy") - pon 7.12 do nd 13.12.2026
 Wylacznie raport 18:00. Styl, kolory, glos (Christopher/Sonia), postacie, tla, Enso, opis i 10:00 - BEZ ZMIAN. Zmieniamy tylko pakowanie i strukture.
 1. OBIETNICA (staly naglowek w glowie kazdego odcinka): "Every evening at 6: what really moved gold, the dollar and crypto today - in one minute, facts only - plus one step of our build toward freedom."

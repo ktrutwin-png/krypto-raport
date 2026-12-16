@@ -180,3 +180,5 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-15 04:53 | Alarm na telefon gdy MT5 ma wyłączony handel (Z082)
 - 2026-12-16 04:47 | Kopia nocna bez codziennych worktree wtNN (Z083)
 - 2026-12-16 04:47 | szef_vs_boty.csv liczy też konta Hexa/Turbo (Z084)
+
+- 2026-12-16 07:03 | 18:00: test "20 sekund - jeden temat, uczymy" 17.12-23.12 zamiast pelnego filmu (szef); werdykt 24.12. Wczesniej 06:53: wolniejszy glos (Christopher -15%, Sonia -10%) i zakaz przyspieszania filmu.
