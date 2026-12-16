@@ -752,3 +752,4 @@ UPDATE: 2026-12-16 04:47 C:\Hexa\narzedzia\kopia\kopia_dzienna.ps1 – wykluczen
 2026-12-16 04:50 | Inspektor | nowe: 0, zamknięte: 1 (Z084), otwarte: 15 | dla Mechanika: – | Z083 czeka na kopię 17.12; worktree wt17–wt20 rosną o 1/dzień – decyzja Mózgu (DO RAPORTU Mechanika 04:47) | ok
 2026-12-16 05:52 | Kalendarz | dziś: 08:00 GBP CPI y/y; 14:30 USD Retail Sales m/m + Core Retail Sales m/m (jutro EBC/BoE 13:00–14:45 PL) | ok
 2026-12-16 09:47 | Reżyser (Reel) | karuzela 10:00: ONE NUMBER: $10.75B · BTC & ETH OPTIONS EXPIRE DEC 25 | IG ok (media 18144126370728000), Ensō ✔, 3 slajdy; Reel nie robiony – obowiązuje tools/reel/README.md (szef 6.12: 10:00 = tylko karuzela) | ok
+2026-12-16 17:25 | Reżyser (Raport 18) | DAY 21: 44K or 42K first? 42K came first. | posted (IG media 18125189972083523, 63,6 s bez przyspieszania, 11 scen, 3× Hexa, Ensō ✔; FLUX.2 3/4 przyjęte + Figma 2) | ok
