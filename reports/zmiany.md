@@ -183,4 +183,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 
 - 2026-12-16 07:03 | 18:00: test "20 sekund - jeden temat, uczymy" 17.12-23.12 zamiast pelnego filmu (szef); werdykt 24.12. Wczesniej 06:53: wolniejszy glos (Christopher -15%, Sonia -10%) i zakaz przyspieszania filmu.
 
-- 2026-12-17 17:52 (szef): film 18:00 (format 20 s) - cichy podklad muzyczny przez caly film (music.py calm/gold, volume 0.40, lagodny ducking, lekki poglos na glosie), zeby wypelnic pauzy miedzy zdaniami lektora. Regula 5b w tools/reel/README.md. Od dzisiejszego 18:00, jesli jeszcze nie opublikowany.
+- 2026-12-17 17:52 (szef): film 18:00 (format 20 s) - cichy podklad muzyczny przez caly film (music.py calm/gold, volume 0.40, lagodny ducking, lekki poglos na glosie), zeby wypelnic pauzy miedzy zdaniami lektora. Regula 5b w tools/reel/README.md. Od jutra (pt 18.12). Dzisiejszego filmu NIE poprawiac (szef 17:53).
