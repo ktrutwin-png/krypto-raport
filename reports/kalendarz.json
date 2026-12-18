@@ -1,6 +1,6 @@
 {
  "zrodlo": "ForexFactory (nfs.faireconomy.media), tylko High impact: USD EUR GBP JPY CNY",
- "pobrano_utc": "2026-12-17T04:30:03Z",
+ "pobrano_utc": "2026-12-18T04:30:03Z",
  "przerwa_min": 30,
  "wydarzenia": [
   {
@@ -88,14 +88,14 @@
    "poprzednio": ""
   },
   {
-   "czas_utc": "2026-12-18T03:30:00Z",
+   "czas_utc": "2026-12-18T02:53:00Z",
    "waluta": "JPY",
    "nazwa": "Monetary Policy Statement",
    "prognoza": "",
    "poprzednio": ""
   },
   {
-   "czas_utc": "2026-12-18T03:30:00Z",
+   "czas_utc": "2026-12-18T02:53:00Z",
    "waluta": "JPY",
    "nazwa": "BOJ Policy Rate",
    "prognoza": "<1.50%",
