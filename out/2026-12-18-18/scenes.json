@@ -1,0 +1,106 @@
+{
+ "date": "18.12.2026",
+ "format": "TEST 18:00 '20 SEKUND - JEDEN TEMAT, UCZYMY' (tools/reel/README.md, szef 16.12.2026, 17-23.12) - piatek: dane/sesja USA i zloto",
+ "day": 23,
+ "handle": "@erl.grey83",
+ "palette": "pt niebieski #1FA8FF / #5CE1FF (tools/raport/paleta_dnia.py)",
+ "voice": {
+  "lektor": "ZAPAS: piper en_US-ryan-high (length_scale 0.92) - edge-tts (Guy +5%) niedostepny: WebSocket blokowany w chmurze, serwer (Desktop Commander) rozlaczony w trakcie",
+  "hexa": "ZAPAS: piper en_GB-cori-high (1 kwestia)"
+ },
+ "music": "tools/reel/music.py 22.9 gold, miks wg README 5b (volume 0.40, sidechain, loudnorm -14)",
+ "renderer": "out/2026-12-18-18/r23.py (PIL + ffmpeg, bez przyspieszania); glos: tts_piper.py",
+ "duration_s": 21.9,
+ "lines": [
+  {
+   "kto": "lektor",
+   "tekst": "Gold lost nearly eighty dollars, here's why."
+  },
+  {
+   "kto": "hexa",
+   "tekst": "Thirty-seven sixteen, down to thirty-six twenty-nine."
+  },
+  {
+   "kto": "lektor",
+   "tekst": "Japan hiked, gold spiked, then faded. A Fed official reportedly wants more hikes, and gold broke thirty-six forty. Lesson: the first candle lies, wait fifteen minutes. Tonight, mark next week's release times. Tomorrow: the weekly trap."
+  }
+ ],
+ "scenes": [
+  {
+   "t": "hook",
+   "img": "tools/avatar/bank/d19_hologram_point.jpg",
+   "opis": "szef patrzy w kamere i wskazuje; GOLD -$77 IN ONE DAY"
+  },
+  {
+   "t": "flash",
+   "opis": "caly dzien 1h, HERE'S WHY -2.1%"
+  },
+  {
+   "t": "hexa",
+   "opis": "HIGH $3,716 / LOW $3,629"
+  },
+  {
+   "t": "japan",
+   "opis": "JAPAN HIKES - GOLD SPIKES"
+  },
+  {
+   "t": "fade",
+   "opis": "...THEN FADES"
+  },
+  {
+   "t": "fed",
+   "opis": "FED: MORE HIKES? (REPORTEDLY)"
+  },
+  {
+   "t": "break",
+   "opis": "BREAKS $3,640"
+  },
+  {
+   "t": "lesson",
+   "opis": "THE FIRST CANDLE LIES"
+  },
+  {
+   "t": "wait",
+   "opis": "WAIT 15 MIN - zegar"
+  },
+  {
+   "t": "krok",
+   "img": "tools/avatar/bank/d5_notebook.jpg",
+   "opis": "TONIGHT: 1 OPEN THE CALENDAR 2 MARK RELEASE TIMES"
+  },
+  {
+   "t": "jutro",
+   "opis": "TOMORROW THE WEEKLY TRAP, DAY 23"
+  }
+ ],
+ "data": {
+  "zrodla": [
+   "Twelve Data XAU/USD 1h + quote (18.12.2026 16:00 UTC)",
+   "CoinGecko XAUT 3622 (-0.9%)",
+   "WebSearch: FXStreet/FX Leaders (BoJ do 1.5%), Yahoo Finance (Fed Hammack: wiecej podwyzek w 2027), Invezz/Business Recorder (zloto ponizej 3700, 2. spadek tygodniowy)"
+  ],
+  "xau_open": 3712.9,
+  "xau_high": 3716.48,
+  "xau_low": 3628.54,
+  "xau_last": 3636.89,
+  "xau_24h_pct": -2.06,
+  "btc": {
+   "usd": 45177,
+   "24h": -0.76
+  },
+  "eth": {
+   "usd": 1492.1,
+   "24h": 1.67
+  },
+  "xrp": {
+   "usd": 0.7642,
+   "24h": -0.67
+  },
+  "fear_greed_cmc": 6
+ },
+ "end": {
+  "a": "Day 23",
+  "b": "ERL.GREY83",
+  "c": "Tomorrow: the weekly trap"
+ }
+}
