@@ -197,3 +197,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 19.12.2026 18:30 (szef): film 18:00 - 3-4 fotorealistyczne kinowe sceny z Wizualizatora (FLUX.2, zapas FLUX Krea) zamiast jednego ujecia FLUX na otwarcie; reszta formatu 20 s bez zmian. Zasada w tools/reel/README.md pkt 4.
 - 19.12.2026 18:31 (szef): caly profil IG fotorealistyczny - 10:00 okladka karuzeli = kinowa scena z Wizualizatora (zapas FLUX Krea najpierw), dane dalej rysowane w kodzie; 18:00 jak wyzej. Zasada w tools/reel/README.md (sekcja 10:00).
 - 19.12.2026 18:40 (szef): Wizualizator v2 - flaga --logo (Enso na przedmiotach w scenie: sztabki, ekran ze zlotem, skarbiec), obrobka 'realizm', tryb --pion; zasada w tools/reel/README.md. Pierwszy test z logo po resecie puli 01:00.
+- 19.12.2026 18:50 (szef): tools/napisy/realne.py - napisy dopasowane do zdjecia (kolor sceny, zloty metal, szklo, slowo za przedmiotem, ziarno); zasada w tools/reel/README.md.
