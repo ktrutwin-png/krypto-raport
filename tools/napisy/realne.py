@@ -32,7 +32,7 @@ def tekstura(img, box, size):
     t = ImageEnhance.Contrast(t).enhance(1.25)
     return ImageEnhance.Brightness(t).enhance(1.15)
 
-def metal(img, xy, text, font, faktura, swiatlo=(-1, -1), cien=0.55, glow=None):
+def metal(img, xy, text, font, faktura, swiatlo=(-1, -1), cien=0.55, glow=None, kolor=None):
     """Napis z prawdziwego materialu: faktura + faza + cien od swiatla + delikatny light wrap."""
     W, H = img.size
     m = _maska_tekstu((W, H), xy, text, font)
@@ -52,7 +52,12 @@ def metal(img, xy, text, font, faktura, swiatlo=(-1, -1), cien=0.55, glow=None):
     # zloto: rowny gradient metalu w obrebie liter + drobny detal z prawdziwej faktury (bez dzikich pasow)
     ys = np.where(ma.max(1) > 0.5)[0]; y0, y1 = (ys.min(), ys.max()) if len(ys) else (0, H)
     t = np.clip((np.arange(H) - y0) / max(1, y1 - y0), 0, 1)
-    stops = np.array([[255, 236, 170], [242, 190, 80], [176, 110, 28], [232, 170, 66], [255, 222, 140]], np.float32)
+    if kolor:   # metal w kolorze dnia (10:00): ten sam blask i faza, inny odcien
+        c = np.array(kolor, np.float32)
+        stops = np.stack([np.minimum(255, c * 0.35 + 190), np.minimum(255, c * 1.05 + 25), c * 0.55,
+                          np.minimum(255, c * 0.95 + 15), np.minimum(255, c * 0.5 + 140)]).astype(np.float32)
+    else:       # naturalne zloto
+        stops = np.array([[255, 236, 170], [242, 190, 80], [176, 110, 28], [232, 170, 66], [255, 222, 140]], np.float32)
     pos = np.array([0, .35, .62, .82, 1.0])
     grad = np.stack([np.interp(t, pos, stops[:, c]) for c in range(3)], 1)[:, None, :].repeat(W, 1)
     det = np.asarray(faktura.convert("L").resize((W, H)).filter(ImageFilter.GaussianBlur(2))).astype(np.float32)
@@ -98,6 +103,21 @@ def za_przedmiotem(img, tlo_z_napisem, maska):
     out = tlo_z_napisem.convert("RGBA").copy()
     fg = img.convert("RGBA"); fg.putalpha(maska.filter(ImageFilter.GaussianBlur(1.2)))
     out.alpha_composite(fg); return out
+
+def wytlocz(img, maska_logo, box, kolor=None, glebia=0.45):
+    """Wytloczone/wybite logo na powierzchni (box = x0,y0,x1,y1), w kolorze dnia albo ciemne na metalu."""
+    x0, y0, x1, y1 = box; out = img.convert("RGBA")
+    m = maska_logo.convert("L").resize((x1 - x0, y1 - y0), Image.LANCZOS)
+    a = np.asarray(m).astype(np.float32) / 255
+    reg = np.asarray(out.crop(box).convert("RGB")).astype(np.float32)
+    lip = np.roll(a, 2, axis=0)
+    reg = reg * (1 - glebia * a[..., None])
+    hi = np.array(kolor if kolor else (255, 236, 190), np.float32)
+    reg = reg + np.clip(lip - a, 0, 1)[..., None] * hi * 0.55
+    if kolor:
+        reg = reg * (1 - 0.35 * a[..., None]) + np.array(kolor, np.float32) * 0.35 * a[..., None]
+    out.paste(Image.fromarray(np.clip(reg, 0, 255).astype(np.uint8)), (x0, y0))
+    return out
 
 def ziarno(img, sila=0.05):
     im = img.convert("RGB"); n = Image.effect_noise(im.size, 10).convert("RGB")
