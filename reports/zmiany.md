@@ -185,3 +185,7 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 
 - 2026-12-17 17:52 (szef): film 18:00 (format 20 s) - cichy podklad muzyczny przez caly film (music.py calm/gold, volume 0.40, lagodny ducking, lekki poglos na glosie), zeby wypelnic pauzy miedzy zdaniami lektora. Regula 5b w tools/reel/README.md. Od jutra (pt 18.12). Dzisiejszego filmu NIE poprawiac (szef 17:53).
 - 2026-12-18 04:56 | test_18_krotkie.md: baza 10–16.12 + Day 22 (Z085)
+- 2026-12-19 11:05 | Panel: lot TM rośnie z kontem (0,01 na 3000 $ salda, max 0,30)
+- 2026-12-19 11:05 | Panel: SHORT/LONG bez planu TM = lot jak TM (nie lot z konta)
+- 2026-12-19 11:05 | Panel: nazwy pozycji szef / szef TM / Fox / SPIDI / SPIDI przebicie / SPIDI SAR
+- 2026-12-19 11:05 | Raport 22:00: Panel rozbity na SPIDI / Fox / szef; poprawny offset w weekend
