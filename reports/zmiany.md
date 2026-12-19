@@ -204,3 +204,5 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 19.12.2026 19:10 (szef): Enso na roznych nosnikach (wiezowiec, jacht, auto, zegarek, moneta, hologram...) - kazdego dnia inny; tylko wlasne, wymyslone modele, nigdy cudze marki.
 - 19.12.2026 20:00 (szef: "zostawiam do twojej dyspozycji"): lokalny generator obrazow na serwerze (SDXL-Turbo OpenVINO, CPU, bez limitow) jako ostatnie ogniwo wizualizatora + zadanie Windows 'Hexa Nocna Fabryka' 01:30-07:00 -> bank_nocny (max 250 scen, niski priorytet).
 - 2026-12-19 21:01 | Hexa #5 na Instagramie
+
+- 2026-12-20 00:52 (szef): film 18:00 - glos Christophera glosniej, podklad ciszej. Miks w tools/reel/README.md 5b: glos weights 1.5 -> 2.2, muzyka volume 0.40 -> 0.28, sidechain ratio 2 -> 3. Od filmu 20.12.
