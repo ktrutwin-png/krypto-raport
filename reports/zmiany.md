@@ -201,3 +201,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 19.12.2026 18:57 (szef): 10:00 - warianty napisow (glebia/metal/oba) w kolorze dnia (tytuly, wytloczone znaki, wykresy); 18:00 - forma naturalna, kolory i wytloczenie dobiera Claude. realne.py: metal(kolor=), wytlocz().
 - 19.12.2026 18:59 (szef): kolor dnia z 10:00 obowiazuje tez w filmie 18:00 (swiatlo, akcenty, tytuly, znaki, wykresy) - ciaglosc dnia; przedmioty w naturalnych barwach.
 - 19.12.2026 19:07 (szef): tools/muzyka/kompozytor.py - wlasna muzyka bez slow, za kazdym razem inna (nastroj z Fear&Greed); 10:00 slajd 1 jako film z podkladem, 18:00 podklad z kompozytora.
+- 19.12.2026 19:10 (szef): Enso na roznych nosnikach (wiezowiec, jacht, auto, zegarek, moneta, hologram...) - kazdego dnia inny; tylko wlasne, wymyslone modele, nigdy cudze marki.
