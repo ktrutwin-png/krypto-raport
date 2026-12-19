@@ -48,6 +48,24 @@ def zapas(prompt, out, pion):
             Image.open(p).convert("RGB").save(out, quality=95); return
     raise RuntimeError("zapas bez pliku")
 
+BANK = r"C:\Hexa\generatory\bank_nocny"
+def bank_wez(opis, ujecie):
+    """Najlepiej pasujaca, NIEUZYTA scena z banku nocnej fabryki (dopasowanie slow kluczowych); po uzyciu plik idzie do uzyte\."""
+    import glob, shutil, re
+    pliki = glob.glob(os.path.join(BANK, "*.jpg"))
+    if not pliki: return None
+    slowa = set(re.findall(r"[a-z]{4,}", (opis + " " + ujecie).lower()))
+    def wynik(p):
+        txt = p + ".txt"
+        t = open(txt, encoding="utf-8").read().lower() if os.path.exists(txt) else ""
+        return len(slowa & set(re.findall(r"[a-z]{4,}", t)))
+    best = max(pliki, key=wynik)
+    if wynik(best) < 2: return None
+    os.makedirs(os.path.join(BANK, "uzyte"), exist_ok=True)
+    dst = os.path.join(BANK, "uzyte", os.path.basename(best)); shutil.move(best, dst)
+    if os.path.exists(best + ".txt"): shutil.move(best + ".txt", dst + ".txt")
+    return dst
+
 def realizm(src, dst):
     im = Image.open(src).convert("RGB")
     im = im.filter(ImageFilter.UnsharpMask(radius=1.4, percent=55, threshold=2))
@@ -99,7 +117,16 @@ def main():
             cf(prompt, raw, w, h, ref); zrodlo = "FLUX.2" + (" + logo" if ref else "")
         except Exception as e:
             print("cloudflare:", e, "-> zapas FLUX Krea (bez logo)")
-            zapas(prompt, raw, pion); zrodlo = "FLUX Krea"
+            try:
+                zapas(prompt, raw, pion); zrodlo = "FLUX Krea"
+            except Exception as e2:
+                print("krea:", e2, "-> LOKALNY generator na serwerze (bez limitow)")
+                bank = bank_wez(opis, u)
+                if bank:
+                    Image.open(bank).convert("RGB").save(raw, quality=95); zrodlo = "bank nocnej fabryki"
+                else:
+                    import lokalny
+                    lokalny.generuj(prompt[:900], raw, "pion" if pion else "poziom"); zrodlo = "LOKALNY"
         realizm(raw, out)
         print(f"OK {out} ({zrodlo})"); gotowe.append(out)
     tw, th = (w // 2, h // 2)
