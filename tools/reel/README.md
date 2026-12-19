@@ -54,6 +54,8 @@ Wylacznie raport 18:00. Styl, kolory, glos (Christopher/Sonia), postacie, tla, E
 - Publikacja: Windsor instagram create_video_post (raw URL mp4 z GitHuba).
 
 ## Zawsze, na kazdej publikacji
+
+- NAZWA CLAUDE W FILMACH (szef 19.12.2026 "zapamietaj"): gdziekolwiek w filmie/grafice pada imie Claude, piszemy pelna nazwe "Claude by Anthropic" (np. plakietka "BUILT WITH CLAUDE BY ANTHROPIC" tekstem). Logo Anthropic/Claude NIE wklejamy (znak towarowy - wyglada jak oficjalna wspolpraca/sponsoring; ryzyko dla marki).
 - Znak Enso: ostatni krok `python tools/znak/enso_znak.py <plik>` (plik marka/Enso_znak_wodny.png, nigdy nie generowac Enso od nowa). Bez znaku = nie publikuj.
 - Lektor tylko przez tools/reel/lektor.py (edge-tts, na SERWERZE) - powstaje .words.json do napisow karaoke.
 - Informacja neutralna: nigdy "dobre/zle wiadomosci" - podajemy fakty, ludzie oceniaja sami.
