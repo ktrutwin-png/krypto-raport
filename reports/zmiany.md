@@ -195,3 +195,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-19 15:57 | 18:00: lektor = Christopher +0% -14Hz (glos z promo SPIDI & FOX), zamiast Guy +5% (szef)
 
 - 19.12.2026 18:30 (szef): film 18:00 - 3-4 fotorealistyczne kinowe sceny z Wizualizatora (FLUX.2, zapas FLUX Krea) zamiast jednego ujecia FLUX na otwarcie; reszta formatu 20 s bez zmian. Zasada w tools/reel/README.md pkt 4.
+- 19.12.2026 18:31 (szef): caly profil IG fotorealistyczny - 10:00 okladka karuzeli = kinowa scena z Wizualizatora (zapas FLUX Krea najpierw), dane dalej rysowane w kodzie; 18:00 jak wyzej. Zasada w tools/reel/README.md (sekcja 10:00).
