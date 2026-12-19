@@ -193,3 +193,5 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-19 12:23 | Nowe zadanie: miesięczny przegląd prywatności (telefon/serwer/laptop), 1. dnia miesiąca 11:23, od 1.01.2027 – tylko raport, zmiany po "tak" szefa
 - 2026-12-19 15:22 | Nowy bot: Zegar Claude ⏰ (LAB_ZEGAR_XAU, magic 830300, konto Labu 5058971085, 0.02 lota) – Azja LONG 18:05–03:00 NY przy trendzie D1 w górę, NY SHORT 08:50–13:00 NY przy trendzie w dół; wiersz w raporcie 22:00; wpis w roju
 - 2026-12-19 15:57 | 18:00: lektor = Christopher +0% -14Hz (glos z promo SPIDI & FOX), zamiast Guy +5% (szef)
+
+- 19.12.2026 18:30 (szef): film 18:00 - 3-4 fotorealistyczne kinowe sceny z Wizualizatora (FLUX.2, zapas FLUX Krea) zamiast jednego ujecia FLUX na otwarcie; reszta formatu 20 s bez zmian. Zasada w tools/reel/README.md pkt 4.
