@@ -199,3 +199,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 19.12.2026 18:40 (szef): Wizualizator v2 - flaga --logo (Enso na przedmiotach w scenie: sztabki, ekran ze zlotem, skarbiec), obrobka 'realizm', tryb --pion; zasada w tools/reel/README.md. Pierwszy test z logo po resecie puli 01:00.
 - 19.12.2026 18:50 (szef): tools/napisy/realne.py - napisy dopasowane do zdjecia (kolor sceny, zloty metal, szklo, slowo za przedmiotem, ziarno); zasada w tools/reel/README.md.
 - 19.12.2026 18:57 (szef): 10:00 - warianty napisow (glebia/metal/oba) w kolorze dnia (tytuly, wytloczone znaki, wykresy); 18:00 - forma naturalna, kolory i wytloczenie dobiera Claude. realne.py: metal(kolor=), wytlocz().
+- 19.12.2026 18:59 (szef): kolor dnia z 10:00 obowiazuje tez w filmie 18:00 (swiatlo, akcenty, tytuly, znaki, wykresy) - ciaglosc dnia; przedmioty w naturalnych barwach.
