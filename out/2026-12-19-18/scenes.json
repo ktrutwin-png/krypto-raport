@@ -1,0 +1,33 @@
+{
+ "date": "19.12.2026",
+ "format": "TEST 18:00 '20 SEKUND - JEDEN TEMAT, UCZYMY' (tools/reel/README.md, szef 16.12.2026, 17-23.12) - sobota: pulapka tygodnia",
+ "day": 24,
+ "handle": "@erl.grey83",
+ "palette": "sob indygo #5B5BFF / #9A8CFF (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural rate +0% pitch -14Hz (szef 19.12 15:55), na serwerze tools/reel/lektor.py", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py 24.06 calm, miks wg README 5b",
+ "renderer": "out/2026-12-19-18/r24.py (PIL + ffmpeg, bez przyspieszania)",
+ "duration_s": 23.0,
+ "lines": [
+  {"kto": "lektor", "tekst": "This week, gold set a trap."},
+  {"kto": "hexa", "tekst": "High, thirty-seven forty-eight. Low, thirty-six fourteen."},
+  {"kto": "lektor", "tekst": "Thursday bounced to thirty-seven twenty. Friday erased it: thirty-six fifty-five. One green day isn't a reversal. Mark last week's high and low. Tomorrow: the new week's map."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d19_desk_lowangle.jpg", "opis": "szef patrzy w kamere miedzy zielonym i czerwonym monitorem; GOLD SET A TRAP"},
+  {"t": "flash", "opis": "caly tydzien 4h, THIS WEEK -2.1%"},
+  {"t": "hexa", "opis": "THE RANGE: HIGH $3,748 / LOW $3,614"},
+  {"t": "thursday", "opis": "THURSDAY - THE BOTTOM? odbicie do $3,720"},
+  {"t": "friday", "opis": "FRIDAY ERASED IT, $3,655"},
+  {"t": "lesson", "opis": "ONE GREEN DAY IS NOT A REVERSAL - strefa pulapki"},
+  {"t": "krok", "img": "tools/avatar/bank/d7_notebook_amber.jpg", "opis": "BEFORE MONDAY: MARK HIGH $3,748 / MARK LOW $3,614"},
+  {"t": "jutro", "opis": "TOMORROW THE NEW WEEK'S MAP, DAY 24"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank), wykres rysowany z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data XAU/USD 1day + 4h (14-19.12.2026)", "CoinGecko XAUT 3643 (+0.6% 24h)", "CMC global metrics: F&G 8"],
+  "xau_week_open": 3733.23, "xau_week_high": 3747.74, "xau_week_low": 3613.89, "xau_thu_high": 3719.88, "xau_close": 3655.01, "xau_week_pct": -2.10,
+  "btc": {"usd": 47249, "24h": 4.55}, "eth": {"usd": 1561.5, "24h": 4.60}, "xrp": {"usd": 0.797, "24h": 4.24}, "fear_greed_cmc": 8
+ },
+ "end": {"a": "Day 24", "b": "ERL.GREY83", "c": "Tomorrow: the new week's map"}
+}
