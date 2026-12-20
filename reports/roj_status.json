@@ -32,7 +32,7 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "19.12 03:3x – rój zgodny: brak nowych zadań harmonogramu od 14.12; serwer znów dostępny (konektor działa): 12× python, 6× pythonw, 9× MT5 – procesy botów żyją; Lab lista.json bez zmian od 12.12",
+   "ostatnio": "20.12 03:2x – rój: dopisany Strażnik prywatności (nowe zadanie harmonogramu z 19.12, 1. dnia miesiąca); serwer: 11× python, 7× pythonw, 9× MT5 żyją; Lab lista.json zmieniona 19.12 15:22 (Zegar Claude – już w roju)",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
@@ -408,6 +408,20 @@
    "teraz_pl": "Wystartował 19.12 na koncie demo Labu – czeka na otwarcie rynku.",
    "teraz_en": "Started on 19 Dec on the lab demo account – waiting for the market to open.",
    "ostatnio": "19.12 15:22 – proces działa na serwerze"
+  },
+  {
+   "n": "Strażnik prywatności",
+   "s": "czeka",
+   "ostatnio": "20.12 03:2x – dopisany (zadanie harmonogramu od 19.12, 1. dnia miesiąca)",
+   "typ": "agent",
+   "en": "Once a month checks the phone, server and laptop for tracking apps, unwanted programs and open ports. Only reports – changes need the boss's yes.",
+   "pl": "Raz w miesiącu sprawdza telefon, serwer i laptop pod kątem aplikacji śledzących, uciążliwych programów i otwartych portów. Tylko raportuje – zmiany zatwierdza szef.",
+   "gdzie": "Server",
+   "ikona": "🕵",
+   "tag": "Security",
+   "nazwa_en": "Privacy guard",
+   "teraz_en": "Waiting for the first monthly review on 1 January.",
+   "teraz_pl": "Czeka na pierwszy miesięczny przegląd 1 stycznia."
   }
  ],
  "usuniete_na_stale": [
