@@ -804,3 +804,4 @@ INSPEKCJA UPDATE: 2026-12-20 04:52 ponowne wywołanie dla UPDATE Mechanika 04:55
 2026-12-20 05:50 | Kalendarz | dziś brak ważnych danych | ok
 2026-12-20 09:47 | Reżyser (Reel) | karuzela 10:00: WEEK IN REVIEW: ALGO +15.6% IN 7 DAYS · BTC −3.9% | IG ok (media 18394180375234454), Ensō ✔, 3 slajdy; Reel nie robiony – obowiązuje tools/reel/README.md (szef 6.12: 10:00 = tylko karuzela) | ok
 2026-12-20 14:16 | Skanery | uśpiony decyzją szefa 11.12 (bez nowej decyzji) – bez procesu, bez restartu, Z071 wstrzymane; IB Skaner off od 9.12 | sygnały n=4: zamknięte 3 śr. −0.47R, traf. 33%; otwarty USDJPY DON long +0.53R (C 19.12 161.789, SL 158.414 nietknięty, bez opieki – DO RAPORTU: zostawić/zamknąć ręcznie, decyzja szefa; dane Twelve_Data D1) | ulepszenie: brak (skaner uśpiony) | ok
+2026-12-20 15:29 | Pisarz | kronika tygodnia + praca nad książką | – | ok
