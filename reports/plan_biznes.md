@@ -45,7 +45,7 @@ Zasada: agenci PRZYGOTOWUJĄ (oferty, produkty, szkice wiadomości); szef wysył
 - L6 (22.11) Handlowiec: „produkty 2–5 niegotowe” powtórzone w 4/4 przebiegach – to nie Twoja blokada (M5 Mechanik, P1 Pisarz); pisz raz w tygodniu z liczbą dni zwłoki.
 - ~~L5 (22.11) Jeden pakiet „gotowe do wysłania”~~ – zrobione 26.11 (GOTOWE_next_restaurant.md, 1 linia DO RAPORTU). Zostaje jako wzór: następny pakiet dopiero, gdy ten wyjdzie.
 - L7 (29.11, potw. 13.12) Zasada główna szefa (26.11: „czy to zbliża do życia z tradingu w 2027?”): lista 60 firm, 1 pakiet gotowy, 0 wysłanych od 9.11 → nie rozbudowuj listy i nie rób nowych Reeli-przykładów, dopóki pierwszy pakiet nie wyjdzie; przebieg = sprawdzenie, czy szef wysłał/KvK + jedna linia statusu z liczbą dni czekania. Stosowane 4/4 przebiegi (do 10.12: „14. dzień”, 31 dni bez wysyłki) – trzymaj, krótko.
-- L8 (13.12) Jedna linia na przebieg: 7.12 i 10.12 status i DO RAPORTU mówią to samo dwa razy. Pisz jedną: `status: pakiet N. dzień, 0 wysłanych od 9.11 (N dni), P1 N dni | DO RAPORTU: … | ok`.
+- L8 (13.12, akt. 20.12) Jedna linia na przebieg: `status: pakiet N. dzień, 0 wysłanych od 9.11 (N dni), P1 N dni | DO RAPORTU: … | ok`. Od 11.12 uśpiony razem ze skanerami – 13–19.12 0 wpisów (zgodnie z decyzją szefa, nie błąd); po przebudzeniu pierwszy przebieg = sprawdzenie, czy pakiet Next Restaurant nadal aktualny (ceny/źródła z datą, L3), zanim cokolwiek nowego.
 
 ## Lista oczekująca: publiczne repo marki (decyzja szefa 13.11.2026)
 - Idea: oddać społeczności coś w zamian — publikować wybrane narzędzia jako open source pod marką Erl.grey83.

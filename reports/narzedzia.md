@@ -67,3 +67,9 @@ Wszystkie klucze szefa: C:\Hexa\sejf\ na serwerze, spis w SPIS.md (bez wartości
 - Alpha_Vantage GOLD_SILVER_SPOT / GOLD_SILVER_HISTORY (konektor, plan darmowy z limitem) | srebro XAG, którego plan Twelve Data nie daje | 🔭 Zwiadowca | 13.12.2026
 - Pozostałe nowe w sesji (OpusClip, Descript, Picsart, Orshot, Postiz, TradeOS, crypto-spot-futures-analyzer, Bright Data, Tavily) – płatne/konto albo dublują obecne narzędzia przy zamrożonych formatach i odchudzonym składzie; nie przydzielone (zasada „mało, ale najlepsze”). tradingcalc / fxmacrodata – skille bez podłączonego konektora, nieużywalne.
 - WebSearch 13.12 (Instagram Reels, Freqtrade): brak nowego darmowego narzędzia z realnym zyskiem (Freqtrade/Kraken wyłączony 11.12) – 0 propozycji DO RAPORTU.
+
+## Przegląd Nauczyciela 20.12.2026 (nazwa | do czego | komu | od kiedy)
+- Metoda MT5 /skipupdate (dokumentacja MT5 Live Update + forum MQL5 519376, bez instalacji) | start terminali bez stosowania pobranej aktualizacji – przyczyna Z082/Z089 | 🔧 Mechanik | 20.12.2026 (wdrożenie po „wdróż”)
+- Nowe w sesji (Bird, Calendly, Miro, MyChatBot, Wispr Flow, Zillow, TradingFlow – opcje USA, Windsor_ai_for_Social_Media – dubel obecnego Windsor IG, a1-gallery, modern-web-guidance) – bez realnego zadania dla odchudzonego składu albo płatne/konto; nie przydzielone (zasada „mało, ale najlepsze”).
+- WebSearch 20.12 (Instagram Reels, MT5): asystent AI Instagrama/Edits do analizy Reelsów – już zaproponowany 6.12, bez nowej propozycji; 0 propozycji DO RAPORTU w tym tygodniu.
+
