@@ -54,6 +54,7 @@ Wylacznie raport 18:00. Styl, kolory, glos (Christopher/Sonia), postacie, tla, E
 - Publikacja: Windsor instagram create_video_post (raw URL mp4 z GitHuba).
 
 ## Zawsze, na kazdej publikacji
+- PRAWDA NA PIERWSZYM MIEJSCU (szef 20.12.2026 01:59): rzeczywistosc w danych, w grafice i w informacjach. Wykresy i liczby TYLKO z prawdziwych danych, rysowane w kodzie i wklejane w scene (ekran laptopa, monitor) - model nigdy nie rysuje wykresu ani liczb. Fotorealistyczna scena to ilustracja: nie udaje zdjecia prawdziwego wydarzenia, miejsca ani naszego majatku (jacht ENSO = wizja). Gdy realizm gryzie sie z czytelnoscia albo prawda - wygrywa prawda i czytelnosc.
 
 - NAZWA CLAUDE W FILMACH (szef 19.12.2026 "zapamietaj", 15:59 doprecyzowal): gdziekolwiek w filmie/grafice pada imie Claude, wyraznie piszemy samo "CLAUDE" (bez "by Anthropic"), np. plakietka "BUILT WITH CLAUDE" naszym neonem. Logo Claude/Anthropic (pomaranczowe slonce/rozprysk) ani jego przerobek NIE wklejamy i nie rysujemy - zastrzezony znak firmy, wyglada jak oficjalna wspolpraca.
 - STRATEGIA "NIECH ONI SIE ODEZWA" (szef 19.12.2026 16:01): nie prosimy Anthropic o zgode/wspolprace - robimy materialy tak dobre, zeby sami to zauwazyli. W opisie kazdego filmu, w ktorym pokazujemy, co zbudowal Claude: oznacz oficjalne konto @claudeai (Instagram) i jedno zdanie "Built with Claude". NIGDY #ClaudePartner ani "partner/sponsored" - to hasztag ich platnych wspolprac, a my nimi nie jestesmy.
