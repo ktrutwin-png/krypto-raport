@@ -125,6 +125,9 @@ def main():
                 if bank:
                     Image.open(bank).convert("RGB").save(raw, quality=95); zrodlo = "bank nocnej fabryki"
                 else:
+                    import datetime as _dt
+                    if _dt.datetime.now().weekday() not in (5, 6):  # szef 20.12.2026: grafika nie kosztem botow - lokalny (9 GB RAM) tylko sob/nd
+                        print(f"POMINIETE ujecie {i}: pule puste, a lokalny generator w dni robocze wylaczony (RAM dla botow)"); continue
                     import lokalny
                     lokalny.generuj(prompt[:900], raw, "pion" if pion else "poziom"); zrodlo = "LOKALNY"
         realizm(raw, out)
