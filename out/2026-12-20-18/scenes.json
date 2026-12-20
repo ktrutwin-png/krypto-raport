@@ -1,0 +1,31 @@
+{
+ "date": "20.12.2026",
+ "format": "TEST 18:00 '20 SEKUND - JEDEN TEMAT, UCZYMY' (tools/reel/README.md, szef 16.12.2026, 17-23.12) - niedziela: mapa zlota na nowy tydzien",
+ "day": 25,
+ "handle": "@erl.grey83",
+ "palette": "nd fiolet #B44BFF / #FF6AD8 (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural rate +0% pitch -14Hz (szef 19.12 15:55), na serwerze tools/reel/lektor.py", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py 26.2 calm, miks wg README 5b + zmiana szefa 20.12 00:52 (vol 0.28, ratio 3, weights 1 2.2)",
+ "renderer": "out/2026-12-20-18/r25.py (PIL + ffmpeg, bez przyspieszania)",
+ "duration_s": 25.1,
+ "lines": [
+  {"kto": "lektor", "tekst": "Gold's map for the new week."},
+  {"kto": "hexa", "tekst": "High, thirty-seven forty-eight. Low, thirty-six fourteen. Middle, thirty-six eighty-one."},
+  {"kto": "lektor", "tekst": "Gold closed near thirty-six fifty-five, under the middle. Christmas week is reportedly thin, so expect fake moves. Draw these three lines tonight. Tomorrow: the value area."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d17_floor_tablet.jpg", "opis": "szef na parapecie w deszczu z tabletem; GOLD'S MAP / NEW WEEK"},
+  {"t": "hexa", "opis": "wykres 4h 14-18.12, linie HIGH $3,748 / LOW $3,614 / MIDDLE $3,681 rysowane kolejno"},
+  {"t": "close", "opis": "CLOSE $3,655 UNDER THE MIDDLE"},
+  {"t": "christmas", "opis": "CHRISTMAS WEEK THIN = FAKE MOVES, pulsujaca strefa wokol srodka"},
+  {"t": "krok", "img": "tools/avatar/bank/d13_whiteboard.jpg", "opis": "szef rysuje linie na szklanej tablicy; DRAW TONIGHT: 3 poziomy"},
+  {"t": "jutro", "opis": "TOMORROW THE VALUE AREA, DAY 25"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank), wykres rysowany z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data XAU/USD 1day + 4h (14-20.12.2026)", "CoinGecko XAUT 3637 (-0.2% 24h)", "CMC global metrics: F&G 8", "Kitco 18.12.2026 (holiday-thin markets, dollar near 21-month high)"],
+  "xau_week_high": 3747.74, "xau_week_low": 3613.89, "xau_mid": 3680.8, "xau_close": 3655.01, "xau_now": 3656.14,
+  "btc": {"usd": 46361, "24h": -1.89}, "eth": {"usd": 1532.75, "24h": -1.88}, "xrp": {"usd": 0.781, "24h": -2.01}, "fear_greed_cmc": 8
+ },
+ "end": {"a": "Day 25", "b": "ERL.GREY83", "c": "Tomorrow: the value area"}
+}
