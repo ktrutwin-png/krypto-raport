@@ -206,3 +206,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-19 21:01 | Hexa #5 na Instagramie
 
 - 2026-12-20 00:52 (szef): film 18:00 - glos Christophera glosniej, podklad ciszej. Miks w tools/reel/README.md 5b: glos weights 1.5 -> 2.2, muzyka volume 0.40 -> 0.28, sidechain ratio 2 -> 3. Od filmu 20.12.
+- 2026-12-20 01:45: nocna fabryka - straznik pamieci (zwalnia model powyzej 5 GB, czeka gdy wolnego RAM < 2,5 GB). Powod: 9 GB z 12 zajete o 01:35.

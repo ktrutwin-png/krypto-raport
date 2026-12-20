@@ -33,6 +33,16 @@ def main():
             open(out + ".txt", "w", encoding="utf-8").write(opis + f" | {uklad}")
         except Exception as e:
             print("blad", e); time.sleep(30)
+        # STRAZNIK PAMIECI (szef 20.12.2026: fabryka zajela 9 GB z 12) - boty maja pierwszenstwo
+        try:
+            import psutil, gc
+            rss = psutil.Process().memory_info().rss / 1e9
+            if rss > 5.0:
+                print(f"pamiec {rss:.1f} GB -> zwalniam model", flush=True); lokalny._pipe = None; gc.collect()
+            while psutil.virtual_memory().available / 1e9 < 2.5 and datetime.datetime.now().hour < KONIEC_GODZ:
+                lokalny._pipe = None; gc.collect(); time.sleep(120)
+        except Exception as e:
+            print("straznik", e)
     print("KONIEC, w banku:", ile_w_banku())
 if __name__ == "__main__":
     main()
