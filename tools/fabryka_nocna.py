@@ -22,6 +22,9 @@ KADR = ["close-up macro shot", "wide establishing shot", "low angle hero shot", 
 STYL = "ultra photorealistic photograph, real camera, cinematic lighting, sharp detail, natural imperfections, no text, no letters, no watermark"
 def ile_w_banku(): return len(glob.glob(os.path.join(BANK, "*.jpg")))
 def main():
+    # 20.12.2026: generator bierze ok. 9 GB z 12 GB RAM juz przy 1. obrazie -> tylko gdy rynek zlota stoi (noce sob i nd), dopoki nie ma lzejszego modelu
+    if datetime.datetime.now().weekday() not in (5, 6):
+        print("dzien roboczy - fabryka stoi (RAM dla botow)"); return
     rng = random.Random()
     while datetime.datetime.now().hour < KONIEC_GODZ and ile_w_banku() < MAX:
         uklad = rng.choice(["pion", "pion", "poziom"])
