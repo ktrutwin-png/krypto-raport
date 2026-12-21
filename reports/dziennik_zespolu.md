@@ -816,3 +816,4 @@ INSPEKCJA UPDATE: 2026-12-21 03:30 Social Media/Opiekun 03:4x (reports/roj_statu
 2026-12-21 03:30 | Inspektor | DO RAPORTU: Z090 – Raport 22:00 drugi dzień zgłasza „BŁĄD” przy poprawnym raporcie (9 wierszy po zmianie 19.12, kwoty w $, niedziela bez zamknięć) – Mózg poprawia prompt Raportu 22, inaczej fałszywe alarmy co wieczór
 INSPEKCJA UPDATE: 2026-12-21 03:35 ponowne wywołanie dla UPDATE Social Media 03:45 (roj_status.json, commit 67b6bce) – już sprawdzone we wpisie 03:30: JSON poprawny, 390 px bez poziomego przewijania (index i brain), 0 błędów JS, kod strony bez zmian → impeccable niepotrzebny; od 67b6bce brak nowych zmian, bez nowych zgłoszeń | ok
 2026-12-21 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z056, Z087, Z088, Z089 czekają na wdróż Mózgu); poniedziałek – bez przeglądu | ok
+2026-12-21 05:50 | Kalendarz | dziś brak ważnych danych (najbliższe: śr. 23.12 14:30 PL USD Final GDP q/q, Core PCE m/m) | ok
