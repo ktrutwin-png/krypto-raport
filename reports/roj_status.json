@@ -32,16 +32,16 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "20.12 03:2x – rój: dopisany Strażnik prywatności (nowe zadanie harmonogramu z 19.12, 1. dnia miesiąca); serwer: 11× python, 7× pythonw, 9× MT5 żyją; Lab lista.json zmieniona 19.12 15:22 (Zegar Claude – już w roju)",
+   "ostatnio": "21.12 03:3x – rój: dopisana Nocna Fabryka (zadanie Windows „Hexa Nocna Fabryka” od 21.12 01:30, wynik 0); serwer: 11× python, 7× pythonw, 9× MT5 żyją; Lab lista.json bez zmian od 19.12; harmonogram bez nowych agentów; IG 113 obs.",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
    "ikona": "🛠",
    "tag": "Quality",
    "nazwa_en": "Caretaker",
-   "teraz_en": "Checked that the swarm matches reality and logged Instagram growth.",
+   "teraz_en": "Checked that the swarm matches reality and logged the weekly Instagram growth.",
    "pl": "Dba o kanał: zasięgi, obserwujących i jedno małe ulepszenie filmów każdego dnia.",
-   "teraz_pl": "Sprawdził zgodność roju z rzeczywistością i zapisał wzrost Instagrama."
+   "teraz_pl": "Sprawdził zgodność roju z rzeczywistością i zapisał tygodniowy wzrost Instagrama."
   },
   {
    "n": "Inspektor",
@@ -422,6 +422,20 @@
    "nazwa_en": "Privacy guard",
    "teraz_en": "Waiting for the first monthly review on 1 January.",
    "teraz_pl": "Czeka na pierwszy miesięczny przegląd 1 stycznia."
+  },
+  {
+   "n": "Nocna Fabryka",
+   "s": "czeka",
+   "ostatnio": "21.12 03:3x – dopisany (zadanie Windows od 21.12, co noc 01:30–07:00; 1. noc wynik 0)",
+   "typ": "agent",
+   "en": "Every night a local image generator on our server draws a stock of scenes for the reports. Low priority – the bots always come first.",
+   "pl": "Co noc lokalny generator na naszym serwerze rysuje zapas scen do raportów. Niski priorytet – boty zawsze mają pierwszeństwo.",
+   "gdzie": "Server",
+   "ikona": "🏭",
+   "tag": "Content",
+   "nazwa_en": "Night factory",
+   "teraz_en": "Resting until tonight's drawing shift.",
+   "teraz_pl": "Odpoczywa do nocnej zmiany rysowania."
   }
  ],
  "usuniete_na_stale": [
