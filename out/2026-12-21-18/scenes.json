@@ -1,0 +1,32 @@
+{
+ "date": "21.12.2026",
+ "format": "TEST 18:00 '20 SEKUND - JEDEN TEMAT, UCZYMY' (tools/reel/README.md, szef 16.12.2026, 17-23.12) - poniedzialek: lekcja zlota VAH/VAL z poprzedniej sesji (pt 18.12) i reakcja ceny",
+ "day": 26,
+ "handle": "@erl.grey83",
+ "palette": "pon czerwony #FF3B3B / #FF8A5C (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural rate +0% pitch -14Hz (szef 19.12 15:55), na serwerze tools/reel/lektor.py", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py T+1 calm, miks wg README 5b (vol 0.28, ratio 3, weights 1 2.2)",
+ "renderer": "out/2026-12-21-18/r26.py (PIL + ffmpeg, bez przyspieszania), Enso tools/znak/enso_znak.py",
+ "lines": [
+  {"kto": "lektor", "tekst": "Gold broke above Friday's value area, then got sold right back in."},
+  {"kto": "hexa", "tekst": "Friday's top: thirty-six seventy-three. Bottom: thirty-six twenty-seven."},
+  {"kto": "lektor", "tekst": "It hit thirty-six ninety, failed, and fell to thirty-six thirteen. Failed breakouts often run to the other side. Mark that zone before London. Tomorrow: the hot story."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d15_desk_lean.jpg", "opis": "szef przy biurku z monitorami, noc; GOLD BROKE OUT / THEN GOT SOLD"},
+  {"t": "intro", "opis": "wykres 30m pon 21.12, kolko na szczycie 3690; FRIDAY'S VALUE AREA"},
+  {"t": "hexa", "opis": "Hexa rysuje FRI TOP 3673 i FRI BOTTOM 3627.5, strefa wartosci"},
+  {"t": "fail", "opis": "ABOVE · FAILED / THEN ALL THE WAY DOWN, kolka 3690 i 3613"},
+  {"t": "lekcja", "opis": "FAILED BREAKOUT OFTEN RUNS TO THE OTHER SIDE, pulsujaca strefa"},
+  {"t": "krok", "img": "tools/avatar/bank/d21_line_touch.jpg", "opis": "szef wskazuje linie na monitorze; BEFORE LONDON: MARK THE TOP / MARK THE BOTTOM"},
+  {"t": "jutro", "opis": "TOMORROW THE HOT STORY, DAY 26"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank), wykres rysowany z danych MT5",
+ "data": {
+  "zrodla": ["MT5 serwer XAUUSD M1 (C:\\Hexa\\quant\\vp_d26.py): profil pt 18.12 i pon 21.12", "Twelve Data XAU/USD 30min (dzis H ~3688, L ~3615)", "CoinGecko + CoinMarketCap quotes 21.12 ~17:00", "CMC global metrics F&G 7"],
+  "xau_fri": {"POC": 3654, "VAH": 3673, "VAL": 3627.5, "H": 3712.4, "L": 3627.9},
+  "xau_mon": {"H": 3690.0, "L": 3612.7, "C_17h": 3629.9},
+  "btc": {"usd": 45120, "24h": -2.6}, "eth": {"usd": 1477, "24h": -3.6}, "xrp": {"usd": 0.749, "24h": -4.1}, "xaut": {"usd": 3613, "24h": -0.6}, "fear_greed_cmc": 7
+ },
+ "end": {"a": "Day 26", "b": "ERL.GREY83", "c": "Tomorrow: the hot story"}
+}
