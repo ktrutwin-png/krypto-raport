@@ -817,3 +817,4 @@ INSPEKCJA UPDATE: 2026-12-21 03:30 Social Media/Opiekun 03:4x (reports/roj_statu
 INSPEKCJA UPDATE: 2026-12-21 03:35 ponowne wywołanie dla UPDATE Social Media 03:45 (roj_status.json, commit 67b6bce) – już sprawdzone we wpisie 03:30: JSON poprawny, 390 px bez poziomego przewijania (index i brain), 0 błędów JS, kod strony bez zmian → impeccable niepotrzebny; od 67b6bce brak nowych zmian, bez nowych zgłoszeń | ok
 2026-12-21 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z056, Z087, Z088, Z089 czekają na wdróż Mózgu); poniedziałek – bez przeglądu | ok
 2026-12-21 05:50 | Kalendarz | dziś brak ważnych danych (najbliższe: śr. 23.12 14:30 PL USD Final GDP q/q, Core PCE m/m) | ok
+2026-12-21 09:47 | Reżyser (Reel) | CLAIM CHECK: “ALT SEASON IS HERE”? ONDO −15.5% IN 24H (karuzela 10:00 wg README 6.12) | IG ok (media 18026864816944040) | ok
