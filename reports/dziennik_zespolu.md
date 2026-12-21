@@ -818,3 +818,4 @@ INSPEKCJA UPDATE: 2026-12-21 03:35 ponowne wywołanie dla UPDATE Social Media 03
 2026-12-21 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z056, Z087, Z088, Z089 czekają na wdróż Mózgu); poniedziałek – bez przeglądu | ok
 2026-12-21 05:50 | Kalendarz | dziś brak ważnych danych (najbliższe: śr. 23.12 14:30 PL USD Final GDP q/q, Core PCE m/m) | ok
 2026-12-21 09:47 | Reżyser (Reel) | CLAIM CHECK: “ALT SEASON IS HERE”? ONDO −15.5% IN 24H (karuzela 10:00 wg README 6.12) | IG ok (media 18026864816944040) | ok
+2026-12-21 17:16 | Reżyser (Raport 18) | DAY 26: Gold broke out above Friday's value area… then got sold right back in (test 20 s, pon: value area) | posted (IG media 18136499842766727, 24,9 s bez przyspieszania, 1× Hexa, Ensō ✔; głos Christopher −14Hz/Sonia z serwera; ujęcia z banku, dane MT5 + Twelve Data); uwaga: prompt zadania nadal opisuje format Diary – wg README test 20 s do 23.12 | ok
