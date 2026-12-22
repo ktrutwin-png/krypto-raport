@@ -1,0 +1,33 @@
+{
+ "date": "22.12.2026",
+ "format": "TEST 18:00 '20 SEKUND - JEDEN TEMAT, UCZYMY' (tools/reel/README.md, szef 16.12.2026, 17-23.12) - wtorek: gorace wydarzenie ze swiata i co zrobilo ze zlotem i dolarem; tytul serii w opisie 'The Trader's Diary · Day 27'",
+ "day": 27,
+ "style": "news",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "palette": "wt pomarancz #FF8A1F (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz (szef 19.12), serwer tools/reel/lektor.py", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py T+1 calm, miks wg README 5b (vol 0.28, ratio 3, weights 1 2.2)",
+ "renderer": "out/2026-12-22-18/r27.py (PIL + ffmpeg, bez przyspieszania), Enso tools/znak/enso_znak.py",
+ "ticker": "XAU ~$3,600 (-0.5%) · BTC ~$45,500 (+0.9%) · ETH ~$1,474 (-0.3%) · XRP ~$0.744 (-0.6%) · F&G 7",
+ "lines": [
+  {"kto": "lektor", "tekst": "The ten-year Treasury yield reportedly topped five percent today. Look what gold did."},
+  {"kto": "hexa", "tekst": "High: thirty-six thirty. Low: thirty-five sixty-eight."},
+  {"kto": "lektor", "tekst": "Gold pays no interest, so when yields climb, it often slips. The dollar also held firm before tomorrow's inflation data. Your step: put the ten-year yield next to your gold chart. Tomorrow: the crypto story."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d7_snow_window.jpg", "opis": "szef z herbata przy oknie, snieg, fiolet/turkus; YIELDS 5%+ / GOLD SLIPPED"},
+  {"t": "intro", "bg": "tools/avatar/bank/d5_dawn.jpg (rozmyte)", "opis": "wykres 30m rysuje sie; US 10Y YIELD ABOVE 5% (REPORTEDLY)"},
+  {"t": "hexa", "bg": "d5_dawn (to samo tlo co intro - jedna scena wykresu)", "opis": "Hexa rysuje HIGH 3630 i LOW 3568"},
+  {"t": "dlaczego", "bg": "tools/avatar/bank/d13_train_window.jpg (rozmyte)", "opis": "GOLD PAYS NO INTEREST / YIELDS UP - GOLD OFTEN DOWN"},
+  {"t": "dolar", "img": "tools/avatar/bank/d11_metro.jpg", "opis": "szef w metrze z tabletem; DOLLAR FIRM, EUR/USD ~1.070, US INFLATION DATA TOMORROW"},
+  {"t": "krok", "img": "tools/avatar/bank/d9_kitchen_dawn.jpg", "opis": "szef nalewa wode, tablet; YOUR STEP: ADD THE 10Y YIELD NEXT TO YOUR GOLD CHART"},
+  {"t": "jutro", "opis": "TOMORROW THE CRYPTO STORY, DAY 27"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank), kazdy uzyty raz; wykres rysowany z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data XAU/USD quote + 30min (H 3630.0, L 3567.6, ~3600.6, -0.54%)", "CoinGecko XAUT ~3585 (-0.8%)", "CoinGecko + CoinMarketCap BTC/ETH/XRP 22.12 ~17:00 CET", "CMC global F&G 7", "USAGold 22.12: 'Gold slides to $3,607 as 10-year yield tops 5%' (WebSearch)", "Kitco 22.12: 'Gold extends losses as dollar firms ahead of US inflation data' (WebSearch)", "Twelve Data EUR/USD 1.0704"],
+  "btc": {"usd": 45500, "24h": 0.9, "7d": 1.1}, "eth": {"usd": 1474, "24h": -0.3, "7d": 6.5}, "xrp": {"usd": 0.744, "24h": -0.6, "7d": -0.1}, "xau": {"usd": 3600.6, "24h": -0.54}, "fear_greed_cmc": 7
+ },
+ "end": {"a": "Day 27.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
