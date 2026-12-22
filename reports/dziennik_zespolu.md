@@ -823,3 +823,4 @@ INSPEKCJA UPDATE: 2026-12-21 03:35 ponowne wywołanie dla UPDATE Social Media 03
 BŁĄD: raport 22:00 – krok 1 (zbierz_dzis.py): dzis.json ma 9 wierszy zamiast 6 (dodatkowo Panel SPIDI, Panel Fox, Panel szef, Zegar Claude zamiast jednego „Panel”); grafiki NIE wysłano, żeby nie pokazać szefowi Foxa/wyłączonych – tarcza zielona
 2026-12-22 03:40 | Social Media (Opiekun IG) | roj: tylko odswiezony wpis Opiekuna (harmonogram, serwer, Lab bez zmian; strona bez zmian) | IG 113 obs., 7 dni zasieg 155, 0 komentarzy obcych | UWAGA PLAN: obrazy 2x w r26.py (5. dzien) – dla Rezysera | ok
 2026-12-22 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z056, Z087, Z088, Z089, Z090 czekają na wdróż Mózgu); wtorek – bez przeglądu | ok
+2026-12-22 05:50 | Kalendarz | dziś brak ważnych danych (najbliższe: śr 23.12 14:30 PL USD Final GDP + Core PCE; czw 24.12 02:05 PL JPY BOJ Ueda) | ok
