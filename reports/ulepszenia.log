@@ -44,3 +44,4 @@
 2026-12-19 | opiekun | bez zmian – obserwacja dla Rezysera: Day 22 (17.12) dostal 84 zasiegu (81 spoza obserwujacych), ale skip 97.6% i sr. 3.7 s; klatka 0 = tekst na rozmytym tle. Reele testu 20 s renderuja sie skryptami dnia (out/…/r2x.py), nie kino.py – poprawka haka nalezy do Rezysera (twarz/ruch + liczba w 1. sekundzie), bez zmian w tools/
 2026-12-20 03:2x | Social Media | bez zmian (dzis tylko pomiar; powtarzajacy sie problem 'kazdy obraz raz' to sprawa Rezysera/r24.py, nie kino.py)
 2026-12-21 03:4x | Opiekun | bez zmian – glowny problem (obrazy 2x w r24/r25, skip 91% Day 25) to sprawa promptu Rezysera, nie kino.py/reel; bez realnego zysku z poprawki narzedzi dzis
+2026-12-22 03:3x | Opiekun | bez zmian – powtarzajacy sie problem (obrazy 2x w r2x.py, skip 60-97%) to sprawa promptu Rezysera, nie kino.py/reel; brak realnego zysku z poprawki narzedzi dzis
