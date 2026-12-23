@@ -1,0 +1,33 @@
+{
+ "date": "23.12.2026",
+ "format": "TEST 18:00 '20 SEKUND - JEDEN TEMAT, UCZYMY' (tools/reel/README.md, szef 16.12.2026, 17-23.12) - sroda: temat krypto dnia; tytul serii w opisie 'The Trader's Diary · Day 28'",
+ "day": 28,
+ "style": "news",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "palette": "sr zolty #FFD21F (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz (szef 19.12), serwer tools/reel/lektor.py", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py T+1 calm, miks wg README 5b (vol 0.28, ratio 3, weights 1 2.2)",
+ "renderer": "out/2026-12-23-18/r28.py (PIL + ffmpeg, bez przyspieszania), Enso tools/znak/enso_znak.py",
+ "ticker": "BTC ~$46,600 (+2.3%) · ETH ~$1,498 (+1.6%) · XRP ~$0.761 (+2.2%) · XAU ~$3,579 (-0.5%) · F&G 8",
+ "lines": [
+  {"kto": "lektor", "tekst": "Bitcoin spiked near forty-nine six last night. Most of it is gone."},
+  {"kto": "hexa", "tekst": "High: forty-nine, five eighty-eight. Now: forty-six, six."},
+  {"kto": "lektor", "tekst": "Open interest jumped fourteen percent. Leverage builds fast spikes, and they often fade. Your step: check open interest before you chase a candle. Tomorrow: a trading lesson."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d13_elevator.jpg", "opis": "szef w windzie z tabletem, patrzy w kamere; BTC SPIKED / THEN FADED"},
+  {"t": "intro", "bg": "tools/avatar/bank/d11_rooftop.jpg (rozmyte)", "opis": "wykres BTC 30m rysuje sie; $45,425 > $49,588 TUESDAY NIGHT (UTC)"},
+  {"t": "hexa", "bg": "d11_rooftop (ta sama scena wykresu)", "opis": "Hexa: HIGH $49,588, NOW ~$46,600"},
+  {"t": "dzwignia", "img": "tools/avatar/bank/d21_bridge_rain.jpg", "opis": "szef na moscie w deszczu z telefonem; OPEN INTEREST +14% IN 24H, BTC LIQUIDATIONS ~$298M (CMC)"},
+  {"t": "lekcja", "bg": "tools/avatar/bank/d21_empty_floor.jpg (rozmyte)", "opis": "LEVERAGE BUILDS SPIKES / FAST SPIKES OFTEN FADE na wykresie"},
+  {"t": "krok", "img": "tools/avatar/bank/d5_notebook.jpg", "opis": "szef pisze w notesie; YOUR STEP: CHECK OPEN INTEREST BEFORE YOU CHASE A CANDLE"},
+  {"t": "jutro", "opis": "TOMORROW A TRADING LESSON, DAY 28"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank, nieuzyte w ostatnich 3 odcinkach), kazdy uzyty raz; wykres rysowany z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data BTC/USD 30min 22.12 20:00 - 23.12 15:30 UTC (high 49588 @22:00 bar, low 45424.73, close 46611.54)", "CoinGecko BTC 46558 (+2.25% 24h), sparkline peak ~48,022", "CoinMarketCap BTC 46614 (+2.38% 24h, +9.0% 7d)", "CMC global: open interest +14.1% 24h, BTC liquidations 24h $297.99M, F&G 8", "crypto.news (WebSearch): 'Bitcoin pushes past $49k as crypto liquidations exceed $135m'", "Twelve Data XAU/USD 3579.5 (-0.47%), CoinGecko XAUT 3565 (-0.6%)"],
+  "btc": {"usd": 46600, "24h": 2.3, "7d": 9.0}, "eth": {"usd": 1498, "24h": 1.6, "7d": 14.2}, "xrp": {"usd": 0.761, "24h": 2.2, "7d": 5.5}, "xau": {"usd": 3579.5, "24h": -0.47}, "fear_greed_cmc": 8
+ },
+ "end": {"a": "Day 28.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
