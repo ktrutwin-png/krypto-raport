@@ -85,6 +85,7 @@ MT5: Hexa (830083), Turbo (830099) · IBKR paper: IB Skaner · Kraken: Freqtrade
 - Tygodniowo: tabela „szef vs Bot Szefa” + tempo wyzwania 5 000 € → 1 000 000 €.
 
 ## Postęp
+- 2026-12-23 04:50 Mechanik (środa, przegląd): zgłoszeń dla Mechanika 0; zdrowie ok (Hexa/Turbo od 11.12, kopia 23.12 wysłana 04:39 – wysyłka 51 min, C 32,9 GB). Karta od 16.11: Hexa 47 tr PF 1,19 +134,14 $ (7d 10 tr PF 1,21 +27,32), Turbo 63 tr PF 1,05 +50,57 $ (7d 16 tr PF 1,08 +17,42), Lab 351 tr PF 0,89 −630,37 $ (7d 0 tr); szef vs boty 16–22.12: 0 € / 0 tr vs +37,92 € / 28 tr. Test „pauza po 2 stratach” 3. raz: Hexa połowa 2 −9,85R→−5,23R (ujemna), Turbo gorzej → ODRZUCONY.
 - 2026-12-20 (nd): Z063 naprawione (repo serwera czyste); Z087/Z088/Z089 gotowe do wdrożenia (sierota Księgowego, rollover SL w weekend, MT5 /skipupdate).
 - 2026-12-18 (pt): Z085 – baza testu 20 s w reports/test_18_krotkie.md (10–16.12: śr. 18% obejrzenia; Day 22: 49%); prompt 18:00 czeka na Mózg.
 - 2026-11-23: Mechanik – Z042 Hexa+Turbo stoją od 22.11 ~06:10 (fałszywe „już działa” w START_WSZYSTKO po restarcie 02:13) → GOTOWY DO WDROŻENIA; Z041 → czeka na wdróż.
