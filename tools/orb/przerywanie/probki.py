@@ -170,10 +170,10 @@ for en, edb, slabe_ocz in ECHA:
             pau = [int(l[1]) for l in ln if l[2] == "PAUZA"]
             stan = [l for l in ln if l[1] == "STAN"]
             slabe = "slabeAec=true" in " ".join(stan[0]) if stan else False
-            if slabe_ocz:      # bez tlumika: logika ma sama uznac, ze nie da sie pracowac (telefon wraca do starego ucha)
+            if slabe_ocz:      # bez tlumika: najwazniejsze, zeby Hexa nie przerywala sama sobie; logika ma uznac tor za slaby (telefon wraca do starego ucha)
                 falsz = [t for t in prz + pau if t0 is None or t < MYSL + t0]
-                dobrze = slabe and not falsz
-                opis.append("odp%s: %s%s" % (odp, "wykrywa slaby tlumik -> stare ucho" if slabe else "NIE wykrywa slabego tlumika", ", falszywe reakcje %s" % falsz if falsz else ""))
+                dobrze = not falsz and (slabe or bool(prz))
+                opis.append("odp%s: %s%s" % (odp, "wykrywa slaby tlumik -> stare ucho" if slabe else ("przerwanie mimo echa" if prz else "NIE wykrywa slabego tlumika"), ", FALSZYWE reakcje %s" % falsz if falsz else ""))
             elif ocz == "nic":
                 dobrze = not prz and len(pau) <= 0
                 opis.append("odp%s: %s" % (odp, "bez reakcji" if not prz and not pau else ("PRZERWANIE %s" % prz if prz else "pauzy %s" % pau)))

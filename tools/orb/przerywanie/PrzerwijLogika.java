@@ -24,12 +24,12 @@ class PrzerwijLogika {
     float minDb = -52f;         // ponizej tego nic nie jest mowa
     float refCisza = -55f, refGlosno = -40f;
     int okno = 20, trzebaAkt = 15, dzwNiepewny = 5;                 // niepewna: 300 ms mowy w oknie 400 ms
-    int aktPewny = 12, dzwPewny = 6;                                // pewna: 240 ms, w tym 120 ms dzwiecznej, duzo ponad echo
+    int aktPewny = 12, dzwPewny = 4;                                // pewna: 240 ms, w tym 80 ms dzwiecznej ("Hexa", "stop"), duzo ponad echo
     float nadTlo = 6f;          // dB ponad najglosniejsze dzwieki tla (telewizor, rozmowy obok)
     float tloMax = -38f;        // tlo nigdy nie podnosi progu ponad -32 dBFS (normalna mowa przy telefonie zawsze przejdzie)
     int zbieznosc = 15, kal = 15;     // ramki "glosne": czekanie na tlumik echa + nauka echa
     int odplyw = 10, potwOkno = 30, potwAkt = 6, potwDzw = 2;       // potwierdzanie po pauzie
-    float slabeAecDb = -34f;    // echo glosniejsze niz to = tlumik echa za slaby (wracamy do starego ucha)
+    float slabeAecDb = -40f;    // echo glosniejsze niz to = tlumik echa za slaby (wracamy do starego ucha)
 
     // ---- stan miedzy odpowiedziami (ten sam telefon, ten sam glosnik) ----
     static float C = 0f; static boolean cZnane = false; static float dodMarg = 0f;
