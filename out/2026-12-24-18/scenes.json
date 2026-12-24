@@ -1,0 +1,73 @@
+{
+ "date": "24.12.2026",
+ "day": 29,
+ "format": "JEDNORAZOWO ~60 s (szef 24.12 11:31/11:35, reports/2026-12-24-18/ZLECENIE_SZEFA.md): 24 viral 'predictions' vs 10 themes of The Economist's The World Ahead 2027; seria w opisie 'The Trader's Diary · Day 29'",
+ "style": "news",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "palette": "czw zielony #2EE66B",
+ "voice": {
+  "lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz (serwer tools/reel/lektor.py)",
+  "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"
+ },
+ "music": "tools/reel/music.py T+1 calm, miks README 5b (vol 0.28, ratio 3, weights 1 2.2)",
+ "ticker": "XAU/USD ~3,633 (Twelve Data, +0.6% d/d; XAUT CoinGecko 3,615) | BTC ~49,430 (CoinGecko, +5.9% 24h)",
+ "sources": [
+  "The Economist Group press release 17.11.2026 (The World Ahead 2027, ed. Tom Standage)",
+  "Twelve Data XAU/USD quote + 1h series",
+  "CoinGecko XAUT/BTC"
+ ],
+ "licencje": "tla: wlasne generacje FLUX (tools/avatar/bank, tools/kino/bank); plansze wlasne (grafiki/build.py); brak okladki/logo The Economist",
+ "end": {
+  "a": "Day 29.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "renderer": "r29.py (zero przyspieszania), Enso tools/znak/enso_znak.py",
+ "duration_s": 63.0,
+ "scenes": [
+  {
+   "tekst": "Twenty-four predictions for 2027 are going viral. The Economist published ten.",
+   "audio": "g1.wav",
+   "plansza": "reports/2026-12-24-18/grafiki/g1.png",
+   "tlo": "d19_hologram_point.jpg + empty_office_night_rain_01.jpg"
+  },
+  {
+   "tekst": "The viral list reads the cover like a prophecy: a stock crash, a banking crisis, a new world order.",
+   "audio": "g2.wav",
+   "plansza": "reports/2026-12-24-18/grafiki/g2.png",
+   "tlo": "crystal_ball_mood_not_future_hall_01.jpg -> d15_archive.jpg"
+  },
+  {
+   "tekst": "The magazine named ten themes: the post-Trump era, Iran, record heat, an A.I. backlash, Europe's populists, bond pressure, Taiwan, Ozempic, space, and Hollywood.",
+   "audio": "g3.wav",
+   "plansza": "reports/2026-12-24-18/grafiki/g3.png",
+   "tlo": "exchange_hall_green_screens_01.jpg -> d13_whiteboard.jpg"
+  },
+  {
+   "tekst": "Not on the list: a financial reset, digital currencies, or a new world order.",
+   "audio": "h1.wav",
+   "plansza": "reports/2026-12-24-18/grafiki/g4.png",
+   "tlo": "claim_check_magnifier_holo_01.jpg",
+   "kto": "hexa"
+  },
+  {
+   "tekst": "Some points got stretched. The report flags crash risk from A.I. debt, not a global crash. A reported army deadline, not an invasion.",
+   "audio": "g5.wav",
+   "plansza": "reports/2026-12-24-18/grafiki/g5.png",
+   "tlo": "d17_floor_tablet.jpg -> bond_weight_yield_up_holo_01.jpg"
+  },
+  {
+   "tekst": "For gold traders: bond yields, Iran and Taiwan. Yields often press gold. Risk headlines often lift it.",
+   "audio": "g6.wav",
+   "plansza": "reports/2026-12-24-18/grafiki/g6.png",
+   "tlo": "gold_vault_corridor_01.jpg + XAU/USD 1h chart (Twelve Data)"
+  },
+  {
+   "tekst": "A cover is a picture. The report is the text. Open the source before you share. Tomorrow, back to gold lessons.",
+   "audio": "g7.wav",
+   "plansza": "reports/2026-12-24-18/grafiki/g7.png",
+   "tlo": "d19_desk_lowangle.jpg + end card"
+  }
+ ]
+}
