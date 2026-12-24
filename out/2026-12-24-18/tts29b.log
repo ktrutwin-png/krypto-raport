@@ -7,3 +7,14 @@ g6 rc=0
 g7 rc=0 
 git add out/2026-12-24-18 rc=0  warning: in the working copy of 'out/2026-12-24-18/tts29.py', LF will be replaced by CRLF the next time Git touches it
 
+git commit -m 18:00 24.12: glosy Day 29 v2 (krotsze, ok. 60 s) -- out/2026-12-24-18 rc=0 [main 6343d0a] 18:00 24.12: glosy Day 29 v2 (krotsze, ok. 60 s)
+ 16 files changed, 51 insertions(+), 16 deletions(-)
+ create mode 100644 out/2026-12-24-18/tts29b.log
+ warning: in the working copy of 'out/2026-12-24-18/tts29.py', LF will be replaced by CRLF the next time Git touches it
+
+git pull --rebase --autostash rc=0 Current branch main is up to date.
+ 
+git push rc=0  To https://github.com/ktrutwin-png/krypto-raport
+   3b3c5db..6343d0a  main -> main
+
+DONE
