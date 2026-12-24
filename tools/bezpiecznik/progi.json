@@ -4,7 +4,7 @@
  "co_ile_sek": 30,
  "czas_serwera_domyslnie_sek": 7200,
  "dzienny_limit_straty_proc": 5,
- "_dzienny_limit": "5% = ta sama granica, ktora szef ustawil juz w Panelu (blokada -5% dnia). Liczone od polnocy NL: zamkniete + otwarte.",
+ "_dzienny_limit": "5% = ta sama granica, ktora szef ustawil juz w Panelu (blokada -5% dnia). Liczone jako zmiana kapitalu (equity) od pierwszego obiegu po polnocy NL.",
  "bez_sl_po_sek": 60,
  "_bez_sl": "pozycja bez stop-lossa dluzej niz tyle sekund = alarm",
  "lot_max_pozycji": 0.30,
