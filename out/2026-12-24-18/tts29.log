@@ -1,0 +1,12 @@
+g1 rc=0 
+g2 rc=0 
+g3 rc=0 
+h1 rc=0 
+g5 rc=0 
+g6 rc=0 
+g7 rc=0 
+git stash rc=1 Saved working directory and index state WIP on main: 586910d 18:00 24.12: glosy Day 29 (serwer edge-tts)
+ warning: in the working copy of 'out/2026-12-24-18/tts29.py', LF will be replaced by CRLF the next time Git touches it
+error: unable to unlink old 'out/2026-12-24-18/tts29.log': Invalid argument
+fatal: Could not reset index file to revision 'HEAD'.
+
