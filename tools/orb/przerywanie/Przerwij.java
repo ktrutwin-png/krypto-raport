@@ -22,7 +22,7 @@ import android.util.Log;
 class Przerwij {
     private static final Handler H = new Handler(Looper.getMainLooper());
     static volatile boolean pauza = false;          // Hexa wstrzymana w pol slowa (czekamy na potwierdzenie)
-    static volatile String zrodloTest = null;       // "rozpoznanie" = pomiar bez tlumika echa (tylko test)
+    private static volatile long pauzaOd = 0;
     private static volatile PrzerwijLogika log;
     private static volatile boolean run = false;
     private static Thread th;
@@ -39,13 +39,16 @@ class Przerwij {
     static void nowyTrack(int rate) { PrzerwijLogika l = log; if (l != null) l.nowyTrack(rate); }
 
     /** start sluchania na czas jednej odpowiedzi Hexy; false = wylaczone (stare ucho) */
-    static boolean start(final Activity a, final Rozmowa.Cb cb, final int g) {
+    static boolean start(final Activity a, final Rozmowa.Cb cb, final int g) { return start(a, cb, g, false); }
+
+    /** bezTlumika = tylko do pomiaru w tescie (ile echa wraca bez tlumika) */
+    static boolean start(final Activity a, final Rozmowa.Cb cb, final int g, final boolean bezTlumika) {
         stop();
         if (!wlaczone(a)) return false;
         final PrzerwijLogika l = new PrzerwijLogika();
         synchronized (Przerwij.class) {
             log = l; run = true; pauza = false;
-            th = new Thread(() -> petla(a, cb, g, l), "hexa-przerwij");
+            th = new Thread(() -> petla(a, cb, g, l, bezTlumika), "hexa-przerwij");
             th.start();
         }
         return true;
@@ -61,11 +64,21 @@ class Przerwij {
         try { t.join(300); } catch (InterruptedException ignored) { }
     }
 
-    private static void petla(Activity a, Rozmowa.Cb cb, int g, PrzerwijLogika l) {
+    /** dla watku glosu: czy Hexa jest wstrzymana; bezpiecznik - pauza nigdy nie trwa dluzej niz 2,5 s */
+    static boolean pauzaTrwa() {
+        if (!pauza) return false;
+        if (android.os.SystemClock.uptimeMillis() - pauzaOd > 2500) {
+            pauza = false; Rozmowa.pauzaGlosu(false);
+            Log.w("ORB", "przerwij: bezpiecznik - pauza za dluga, Hexa mowi dalej");
+            return false;
+        }
+        return true;
+    }
+
+    private static void petla(Activity a, Rozmowa.Cb cb, int g, PrzerwijLogika l, boolean bezTlumika) {
         AudioRecord r = null; AcousticEchoCanceler aec = null; NoiseSuppressor ns = null;
         String koniec = "";
         try {
-            boolean bezTlumika = "rozpoznanie".equals(zrodloTest);
             int src = bezTlumika ? MediaRecorder.AudioSource.VOICE_RECOGNITION : MediaRecorder.AudioSource.VOICE_COMMUNICATION;
             int min = AudioRecord.getMinBufferSize(PrzerwijLogika.SR, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT);
             r = new AudioRecord(src, PrzerwijLogika.SR, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT, Math.max(min, 6400));
@@ -91,7 +104,7 @@ class Przerwij {
                 if (++n % 25 == 0 && l.ostRef > -100f)
                     Log.i("ORB", String.format(java.util.Locale.ROOT, "przerwij: mic=%.0f ref=%.0f prog=%.0f echo=%.0f C=%.0f szum=%.0f tlo=%.0f uzbr=%b", l.ostDb, l.ostRef, l.ostProg, l.echoSzczyt, PrzerwijLogika.C, l.szum, PrzerwijLogika.tlo, l.uzbrojony));
                 if (akcja == PrzerwijLogika.PAUZA) {
-                    pauza = true; Rozmowa.pauzaGlosu(true);
+                    pauzaOd = android.os.SystemClock.uptimeMillis(); pauza = true; Rozmowa.pauzaGlosu(true);
                     Log.i("ORB", String.format(java.util.Locale.ROOT, "przerwij: PAUZA (mic=%.0f prog=%.0f) - sprawdzam, czy ktos mowi", l.ostDb, l.ostProg));
                 } else if (akcja == PrzerwijLogika.WZNOW) {
                     Rozmowa.pauzaGlosu(false); pauza = false;

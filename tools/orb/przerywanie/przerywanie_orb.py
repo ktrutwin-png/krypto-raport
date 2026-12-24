@@ -61,16 +61,15 @@ NOWE = '''    // ===== 24.12.2026: przerywanie glosem (Przerwij.java) =====
         k.rate = 24000; k.ruszyl = true; k.dane.offer(KONIEC);
         synchronized (kaw) { kaw.clear(); kaw.add(k); }
         czytanieKoniec = true; gra = -1; powiedziane.setLength(0); powiedziane.append("test "); aktywna = true;
-        Przerwij.zrodloTest = "rozpoznanie".equals(tryb) ? "rozpoznanie" : null;
         final Cb cb = new Cb() {
             public void zdanie(String s) { }
             public void koniec(String f) { }
-            public void cisza() { Log.i("ORB", "przerwij test: KONIEC bez przerwania"); Przerwij.zrodloTest = null; }
-            public void przerwano(String s) { Log.i("ORB", "przerwij test: PRZERWANO"); Przerwij.zrodloTest = null; }
+            public void cisza() { Log.i("ORB", "przerwij test: KONIEC bez przerwania"); }
+            public void przerwano(String s) { Log.i("ORB", "przerwij test: PRZERWANO"); }
             public void blad() { }
         };
         Log.i("ORB", "przerwij test: start (" + tryb + ")");
-        Przerwij.start(a, cb, g);
+        Przerwij.start(a, cb, g, "rozpoznanie".equals(tryb));
         final long t0 = android.os.SystemClock.uptimeMillis();
         H.postDelayed(() -> { if (g == gen) new Thread(() -> graj(c, a, cb, g, t0), "hexa-glos").start(); }, 1200);
     }
@@ -88,7 +87,7 @@ patch("Rozmowa.java", [
     ("                    t.write(ch, 0, ch.length);\n",
      "                    Przerwij.grane(ch, ch.length, rateAt);\n"
      "                    for (int off = 0; off < ch.length && g == gen; ) {\n"
-     "                        if (Przerwij.pauza) { Thread.sleep(15); continue; }\n"
+     "                        if (Przerwij.pauzaTrwa()) { Thread.sleep(15); continue; }\n"
      "                        int wr = t.write(ch, off, ch.length - off);\n"
      "                        if (wr < 0) break;\n"
      "                        if (wr == 0) Thread.sleep(10);\n"
