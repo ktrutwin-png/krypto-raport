@@ -1,12 +1,12 @@
 """Karuzela 10:00 CRYPTO & GOLD REPORT (uklad od 2.12.2026, tools/reel/README.md). Czwartek = paleta_dnia(3), filar BTC vs GOLD.
 Slajd 1: fotorealistyczna scena z banku (btc_vs_gold_arena_holo_01) pod kartami; slajdy 2-3: ta sama scena rozmyta.
 Uzycie: python3 build.py  -> slide1-3.jpg (1080x1350)"""
-import asyncio, os, sys, base64, io
+import asyncio, os, sys
 from playwright.async_api import async_playwright
-from PIL import Image, ImageFilter, ImageEnhance
 OUT = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(os.path.join(OUT, "..", "..", "tools", "raport"))
 from paleta_dnia import paleta
+from tlo_dnia import wybierz, tlo_uri, cien
 P = paleta(3)
 A, B, MU = P["A"], P["B"], P["muted"]
 UP, DN = "#3dffa8", "#ff5470"
@@ -24,15 +24,8 @@ GOLD_YTD = p7(3654.65, 4315.09)
 GY = f"{GOLD_YTD:.1f}%".replace("-", "−")
 G7 = f"{GOLD[3]:+.1f}%".replace("-", "−")
 SRC1 = "Sources: CoinMarketCap, CoinGecko, Twelve Data"
-BG = os.path.join(OUT, "..", "..", "tools", "kino", "bank", "btc_vs_gold_arena_holo_01.jpg")
-def bg_uri(blur):
-    im = Image.open(BG).convert("RGB")
-    w, h = im.size; nh = int(w * 1350 / 1080); top = (h - nh) // 2 + 120
-    im = im.crop((0, top, w, top + nh)).resize((1080, 1350), Image.LANCZOS)
-    if blur:
-        im = ImageEnhance.Brightness(im.filter(ImageFilter.GaussianBlur(22))).enhance(0.55)
-    b = io.BytesIO(); im.save(b, "JPEG", quality=92)
-    return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+# TLO: codziennie inny obraz w kolorze dnia - data + slowa tematu (tools/raport/tlo_dnia.py)
+BG = wybierz("2026-12-24", ["btc_vs_gold"])
 def pc(v, arrow=True):
     c = UP if v >= 0 else DN; a = ("▲ " if v >= 0 else "▼ ") if arrow else ""
     return f'<span style="color:{c};text-shadow:0 0 14px {c}66">{a}{"+" if v >= 0 else "−"}{abs(v):.2f}%</span>'
@@ -69,8 +62,7 @@ def head(big, blur=False):
              f'<div style="font-size:34px;letter-spacing:10px;font-weight:300;margin-top:16px">{DATE}</div><div class="lbl" style="color:{A}">{ASOF}</div>')
     else:
         t = f'<div class="t1" style="margin-top:12px;font-size:64px;max-width:760px">CRYPTO &amp; <span class="t2">GOLD REPORT</span></div>'
-    shade = (f'linear-gradient(180deg,{P["bg3"]}f2 0%,{P["bg3"]}b0 26%,{P["bg2"]}55 48%,{P["bg3"]}cc 80%,{P["bg3"]}f5 100%)' if not blur else f'linear-gradient(180deg,{P["bg3"]}cc,{P["bg2"]}99 50%,{P["bg3"]}dd)')
-    return f'<div class="bgimg" style="background-image:url({bg_uri(blur)})"></div><div class="shade" style="background:{shade}"></div><div class="grid"></div><div class="glow"></div>{SKY}<div class="wrap"><div class="kick">{KICK}</div>{tr}{t}'
+    return f'<div class="bgimg" style="background-image:url({tlo_uri(BG, P, blur)})"></div><div class="shade" style="background:{cien(P, blur)}"></div><div class="grid"></div><div class="glow"></div>{SKY}<div class="wrap"><div class="kick">{KICK}</div>{tr}{t}'
 
 def foot(src): return f'<div class="foot"><span>{src}</span><span>For information only, not investment advice.</span></div></div>'
 
