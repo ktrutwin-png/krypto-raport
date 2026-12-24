@@ -2,6 +2,8 @@
 
 Zlecenie szefa z 10.12.2026 (zrobione 24.12.2026). **To tylko badanie – nic nie zostało wdrożone, żaden bot nie powstał, nic działającego nie ruszone.**
 
+> **DECYZJA SZEFA 24.12.2026: rezygnujemy i nie wracamy do tego tematu.** Żadnych dalszych badań tej zasady na krypto (punkt 3 z „Co proponuję dalej” też odpada).
+
 ## Werdykt
 
 **Nie działa na krypto. Zasada VAH / VAL / POC z poprzedniego dnia nie daje na BTC ani ETH przewagi, którą dałoby się zarobić – ani w całości danych, ani w teście poza próbą.**
