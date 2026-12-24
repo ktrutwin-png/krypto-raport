@@ -1,0 +1,21 @@
+{
+ "_opis": "Progi bezpiecznika konta. tryb = obserwacja (tylko zapisuje, co BY zrobil). Zmiana progow: tylko za zgoda szefa.",
+ "tryb": "obserwacja",
+ "co_ile_sek": 30,
+ "czas_serwera_domyslnie_sek": 7200,
+ "dzienny_limit_straty_proc": 5,
+ "_dzienny_limit": "5% = ta sama granica, ktora szef ustawil juz w Panelu (blokada -5% dnia). Liczone od polnocy NL: zamkniete + otwarte.",
+ "bez_sl_po_sek": 60,
+ "_bez_sl": "pozycja bez stop-lossa dluzej niz tyle sekund = alarm",
+ "lot_max_pozycji": 0.30,
+ "_lot": "0,30 lota = obecny limit jednej pozycji w Panelu",
+ "terminale": {
+  "Hexa": "C:\\Hexa\\MT5_hexa\\terminal64.exe",
+  "Turbo": "C:\\Hexa\\MT5_turbo\\terminal64.exe",
+  "Fox (lis)": "C:\\Hexa\\MT5_lis\\terminal64.exe",
+  "Panel szefa": "C:\\Hexa\\MT5_panel\\terminal64.exe",
+  "SPIDI A": "C:\\Hexa\\MT5_spidiA\\terminal64.exe",
+  "SPIDI B": "C:\\Hexa\\MT5_spidiB\\terminal64.exe",
+  "Lab (boty)": "C:\\Hexa\\MT5_boty\\terminal64.exe"
+ }
+}
