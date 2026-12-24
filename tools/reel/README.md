@@ -12,7 +12,7 @@
 
 ## 18:00 - CO OBOWIAZUJE TERAZ (szef 18.12.2026 i 24.12.2026 11:31)
 - **FORMAT 20 s ZOSTAJE** - szef 18.12: test przedluzony do 21 filmow, ostatni 6.01.2027, potem porownanie z poprzednim formatem; szef 24.12: "normalnie maja byc te 20-sekundowe, w ktorych uczymy nasza publicznosc o gieldzie i o rynku zlota". Data "do 23.12" nizej jest NIEAKTUALNA - NIE wracac do dlugiego filmu. Po kazdym odcinku dopisz wiersz do reports/test_18_krotkie.md.
-- **CZW 24.12.2026 - JEDNORAZOWY TEMAT:** viralowa lista 24 "przepowiedni" kontra 10 tematow, ktore naprawde podal The Economist. Fakty, szkic lektora, zakazy i opis: reports/2026-12-24-18/ZLECENIE_SZEFA.md - PRZECZYTAJ PRZED PRACA. Od 25.12 zwykla rotacja lekcji.
+- **CZW 24.12.2026 - JEDNORAZOWY TEMAT, WYJATKOWO ok. 60 s (szef 11:35), z gotowymi planszami porownan w reports/2026-12-24-18/grafiki/:** viralowa lista 24 "przepowiedni" kontra 10 tematow, ktore naprawde podal The Economist. Fakty, szkic lektora, zakazy i opis: reports/2026-12-24-18/ZLECENIE_SZEFA.md - PRZECZYTAJ PRZED PRACA. Od 25.12 zwykla rotacja lekcji.
 
 ## TEST 18:00 "20 SEKUND - JEDEN TEMAT, UCZYMY" (szef 16.12.2026 07:03: "Tak wdrozyc") - czw 17.12 do sr 23.12.2026
 **Na czas testu ZASTEPUJE film 18:00 opisany nizej (sekcja "18:00 - pelny raport dnia" jest w tym tygodniu WSTRZYMANA). 10:00 i sobota 21:00 bez zmian. Dzis 16.12 jeszcze stary format.**
