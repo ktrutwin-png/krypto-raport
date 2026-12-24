@@ -843,3 +843,4 @@ BŁĄD: raport 22:00 – krok 1 (zbierz_dzis.py): dzis.json ma 9 wierszy zamiast
 UPDATE: 2026-12-24 04:50 C:\Hexa\narzedzia\straz_lokalny.py – KLUCZOWE + sl_reczny.py, linie_mt5_telefon.py (Z092)
 INSPEKCJA UPDATE: 2026-12-24 04:47 straz_lokalny.py (Z092, Mechanik 04:50) – plik 04:44 z dopisanym „SL reczny”/„Linie MT5 telefon” (l.16), py_compile OK, oba procesy żyją (1792, 24612), Hexa/Turbo launch_demo_boty żyją, MT5_boty 1 egz.; zadanie „Hexa Straz lokalny” rc 0, ale ostatni przebieg 04:35 był przed zmianą – nowa lista działa od 05:35 (do potwierdzenia w csv); to nie strona → test 390 px/impeccable nie dotyczy; nic nie zepsute | ok
 2026-12-24 04:47 | Inspektor | DO RAPORTU: Desktop Commander (konektor serwera) – zużyte 80% miesięcznego limitu 24.12 – gdy się skończy, Inspektor i Mechanik stracą wgląd w serwer do resetu; Mózg decyduje: oszczędniejsze przebiegi albo wyższy plan
+2026-12-24 05:50 | Kalendarz | dziś: 05:35 JPY BOJ Gov Ueda Speaks | ok
