@@ -10,3 +10,29 @@ git stash rc=1 Saved working directory and index state WIP on main: 586910d 18:0
 error: unable to unlink old 'out/2026-12-24-18/tts29.log': Invalid argument
 fatal: Could not reset index file to revision 'HEAD'.
 
+git pull --rebase rc=128  error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+
+git add out/2026-12-24-18 rc=0  
+git commit -m 18:00 24.12: glosy Day 29 (serwer edge-tts) rc=0 eate mode 100644 out/2026-12-24-18/g6.wav
+ create mode 100644 out/2026-12-24-18/g6.wav.words.json
+ create mode 100644 out/2026-12-24-18/g7.wav
+ create mode 100644 out/2026-12-24-18/g7.wav.words.json
+ create mode 100644 out/2026-12-24-18/h1.wav
+ create mode 100644 out/2026-12-24-18/h1.wav.words.json
+ 
+git push rc=0  To https://github.com/ktrutwin-png/krypto-raport
+   586910d..3b3c5db  main -> main
+
+git stash pop rc=0 ps1
+	tools/kino/r_d6.ps1
+	tools/kino/r_d7.ps1
+	tools/kino/render_d13.ps1
+	tools/reel/README.md.bak_20261122
+	tools/reel/README.md.bak_20261129
+	tools/reel/tlo_neon.js
+
+no changes added to commit (use "git add" and/or "git commit -a")
+Dropped refs/stash@{0} (4aeb1b62cc88030dfb4ada0f793fbefcf4f1cd28)
+ 
+DONE
