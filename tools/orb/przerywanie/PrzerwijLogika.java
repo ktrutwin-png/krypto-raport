@@ -29,7 +29,9 @@ class PrzerwijLogika {
     float tloMax = -38f;        // tlo nigdy nie podnosi progu ponad -32 dBFS (normalna mowa przy telefonie zawsze przejdzie)
     int zbieznosc = 15, kal = 15;     // ramki "glosne": czekanie na tlumik echa + nauka echa
     int odplyw = 10, potwOkno = 30, potwAkt = 6, potwDzw = 2;       // potwierdzanie po pauzie
-    float slabeAecDb = -40f;    // echo glosniejsze niz to = tlumik echa za slaby (wracamy do starego ucha)
+    float slabeAecDb = -40f;
+    float cMin = -30f;          // zakladamy, ze do mikrofonu moze wrocic co najmniej tyle echa (telefon potrafi oddawac
+                                // idealna cisze, a potem przepuscic kawalek glosu Hexy - nie wolno sie na to nabrac)    // echo glosniejsze niz to = tlumik echa za slaby (wracamy do starego ucha)
 
     // ---- stan miedzy odpowiedziami (ten sam telefon, ten sam glosnik) ----
     static float C = 0f; static boolean cZnane = false; static float dodMarg = 0f;
@@ -39,7 +41,7 @@ class PrzerwijLogika {
     volatile boolean martwy = false, wylaczona = false, slabeAec = false, uzbrojony = false;
     String powod = "";
     float szum = -60f, echoSzczyt = -120f, ostDb = -120f, ostRef = -120f, ostProg = 0f;
-    int falszywe = 0;
+    int falszywe = 0, zerRazem = 0;
     boolean dbgAkt, dbgDzw;
 
     // ---- obwiednia granego dzwieku (biny 20 ms wg pozycji odtwarzania) ----
@@ -119,7 +121,7 @@ class PrzerwijLogika {
             float y = s - hpX + 0.97f * hpY; hpX = s; hpY = y;   // bez skladowej stalej i dudnienia
             w[N + i] = y; e += (double) y * y;
         }
-        if (zera) { if (++zer >= 30) martwy = true; } else zer = 0;
+        if (zera) { zerRazem++; if (++zer >= 30) martwy = true; } else zer = 0;
         float d = db(e / N), ref = refDb(head);
         ostDb = d; ostRef = ref;
         if (pocz < 5) { szum = pocz == 0 ? Math.max(-75f, Math.min(-35f, d)) : Math.min(szum, Math.max(-75f, d)); pocz++; }
@@ -162,7 +164,7 @@ class PrzerwijLogika {
             if (glosne <= zbieznosc) {
                 /* tlumik echa dopiero sie stroi - nie uczymy sie i nie reagujemy */
             } else if (!cZnane) {                 // pierwsza odpowiedz po starcie aplikacji: nauka od zera
-                if (ucz == 0 || r > C) C = r;
+                if (ucz == 0 || r > C) C = Math.max(r, cMin);
                 echoSzczyt = Math.max(d, echoSzczyt - 0.05f);
                 if (++ucz >= kal) { cZnane = true; uzbrojony = true; }
             } else {
@@ -170,7 +172,7 @@ class PrzerwijLogika {
                 if (!akt) {
                     if (r > C) C += Math.min(r - C, 0.25f); else C -= 0.006f;
                     if (r > C - 6f) dalekoC = 0; else if (++dalekoC > 50) C -= 0.1f;   // C zawyzone -> szybciej w dol
-                    if (C < -70f) C = -70f;
+                    if (C < cMin) C = cMin;
                     echoSzczyt = Math.max(d, echoSzczyt - 0.05f);
                     ucz++;
                 }

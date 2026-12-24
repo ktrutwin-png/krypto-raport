@@ -39,16 +39,17 @@ class Przerwij {
     static void nowyTrack(int rate) { PrzerwijLogika l = log; if (l != null) l.nowyTrack(rate); }
 
     /** start sluchania na czas jednej odpowiedzi Hexy; false = wylaczone (stare ucho) */
-    static boolean start(final Activity a, final Rozmowa.Cb cb, final int g) { return start(a, cb, g, false); }
+    static boolean start(final Activity a, final Rozmowa.Cb cb, final int g) { return start(a, cb, g, 0); }
 
-    /** bezTlumika = tylko do pomiaru w tescie (ile echa wraca bez tlumika) */
-    static boolean start(final Activity a, final Rozmowa.Cb cb, final int g, final boolean bezTlumika) {
+    /** tryb: 0 = normalnie; pomiary w tescie (nic nie przerywaja, tylko pisza do logcat): 1 = tlumik echa + odszumianie,
+     *  2 = sam tlumik echa, 3 = surowy mikrofon bez tlumika */
+    static boolean start(final Activity a, final Rozmowa.Cb cb, final int g, final int tryb) {
         stop();
         if (!wlaczone(a)) return false;
         final PrzerwijLogika l = new PrzerwijLogika();
         synchronized (Przerwij.class) {
             log = l; run = true; pauza = false;
-            th = new Thread(() -> petla(a, cb, g, l, bezTlumika), "hexa-przerwij");
+            th = new Thread(() -> petla(a, cb, g, l, tryb), "hexa-przerwij");
             th.start();
         }
         return true;
@@ -75,9 +76,20 @@ class Przerwij {
         return true;
     }
 
-    private static void petla(Activity a, Rozmowa.Cb cb, int g, PrzerwijLogika l, boolean bezTlumika) {
+    /** czy system wyciszyl nam mikrofon (np. inna aplikacja ma pierwszenstwo) */
+    private static boolean wyciszony(Context c, AudioRecord r) {
+        try {
+            android.media.AudioManager am = (android.media.AudioManager) c.getSystemService(Context.AUDIO_SERVICE);
+            for (android.media.AudioRecordingConfiguration k : am.getActiveRecordingConfigurations())
+                if (k.getClientAudioSessionId() == r.getAudioSessionId()) return android.os.Build.VERSION.SDK_INT >= 29 && k.isClientSilenced();
+        } catch (Throwable ignored) { }
+        return false;
+    }
+
+    private static void petla(Activity a, Rozmowa.Cb cb, int g, PrzerwijLogika l, int tryb) {
         AudioRecord r = null; AcousticEchoCanceler aec = null; NoiseSuppressor ns = null;
-        String koniec = "";
+        String koniec = "", powodStare = "blad";
+        final boolean bezTlumika = tryb == 3, pomiar = tryb != 0;
         try {
             int src = bezTlumika ? MediaRecorder.AudioSource.VOICE_RECOGNITION : MediaRecorder.AudioSource.VOICE_COMMUNICATION;
             int min = AudioRecord.getMinBufferSize(PrzerwijLogika.SR, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT);
@@ -86,23 +98,36 @@ class Przerwij {
             boolean aecOk = false, nsOk = false;
             if (!bezTlumika) {
                 try { if (AcousticEchoCanceler.isAvailable()) { aec = AcousticEchoCanceler.create(r.getAudioSessionId()); if (aec != null) { aec.setEnabled(true); aecOk = aec.getEnabled(); } } } catch (Throwable e) { Log.w("ORB", "przerwij aec " + e); }
-                try { if (NoiseSuppressor.isAvailable()) { ns = NoiseSuppressor.create(r.getAudioSessionId()); if (ns != null) { ns.setEnabled(true); nsOk = ns.getEnabled(); } } } catch (Throwable e) { Log.w("ORB", "przerwij ns " + e); }
+                if (tryb != 2) try { if (NoiseSuppressor.isAvailable()) { ns = NoiseSuppressor.create(r.getAudioSessionId()); if (ns != null) { ns.setEnabled(true); nsOk = ns.getEnabled(); } } } catch (Throwable e) { Log.w("ORB", "przerwij ns " + e); }
             }
             r.startRecording();
             synchronized (Przerwij.class) {
                 if (!run || log != l) throw new InterruptedException();
                 rec = r;
             }
-            Log.i("ORB", "przerwij: slucham (tlumik echa=" + aecOk + ", odszumianie=" + nsOk + (bezTlumika ? ", TEST bez tlumika" : "") + ")");
+            Log.i("ORB", "przerwij: slucham (tlumik echa=" + aecOk + ", odszumianie=" + nsOk + (pomiar ? ", POMIAR tryb " + tryb : "") + ")");
             short[] buf = new short[PrzerwijLogika.N];
-            int n = 0;
+            int n = 0, cisz = 0, zerPoprz = 0;
             while (run && log == l && Rozmowa.gen() == g) {
                 int k = 0;
                 while (k < buf.length) { int m = r.read(buf, k, buf.length - k); if (m <= 0) { k = -1; break; } k += m; }
-                if (k < 0) { if (run && log == l) koniec = "stare"; break; }
+                if (k < 0) { if (run && log == l) { koniec = "stare"; powodStare = "mikrofon przestal dawac dzwiek"; } break; }
                 int akcja = l.ramka(buf, Rozmowa.glowa());
-                if (++n % 25 == 0 && l.ostRef > -100f)
-                    Log.i("ORB", String.format(java.util.Locale.ROOT, "przerwij: mic=%.0f ref=%.0f prog=%.0f echo=%.0f C=%.0f szum=%.0f tlo=%.0f uzbr=%b", l.ostDb, l.ostRef, l.ostProg, l.echoSzczyt, PrzerwijLogika.C, l.szum, PrzerwijLogika.tlo, l.uzbrojony));
+                n++;
+                if (pomiar) {            // sam pomiar: nic nie przerywamy, piszemy co 100 ms
+                    if (akcja != PrzerwijLogika.NIC) Log.i("ORB", "pm: DECYZJA " + (akcja == PrzerwijLogika.PAUZA ? "PAUZA" : akcja == PrzerwijLogika.WZNOW ? "WZNOW" : "PRZERWIJ " + l.powod));
+                    if (n % 5 == 0) {
+                        Log.i("ORB", String.format(java.util.Locale.ROOT, "pm: %d mic=%.0f ref=%.0f prog=%.0f C=%.0f szum=%.0f tlo=%.0f zera=%d/5 akt=%b dzw=%b wycisz=%b",
+                                n * 20, l.ostDb, l.ostRef, l.ostProg, PrzerwijLogika.C, l.szum, PrzerwijLogika.tlo, l.zerRazem - zerPoprz, l.dbgAkt, l.dbgDzw, n % 25 == 0 && wyciszony(a, r)));
+                        zerPoprz = l.zerRazem;
+                    }
+                    continue;
+                }
+                if (n % 25 == 0) {
+                    if (l.ostRef > -100f)
+                        Log.i("ORB", String.format(java.util.Locale.ROOT, "przerwij: mic=%.0f ref=%.0f prog=%.0f echo=%.0f C=%.0f szum=%.0f tlo=%.0f uzbr=%b", l.ostDb, l.ostRef, l.ostProg, l.echoSzczyt, PrzerwijLogika.C, l.szum, PrzerwijLogika.tlo, l.uzbrojony));
+                    if (wyciszony(a, r)) { if (++cisz >= 2) { koniec = "stare"; powodStare = "system wyciszyl mikrofon"; break; } } else cisz = 0;
+                }
                 if (akcja == PrzerwijLogika.PAUZA) {
                     pauzaOd = android.os.SystemClock.uptimeMillis(); pauza = true; Rozmowa.pauzaGlosu(true);
                     Log.i("ORB", String.format(java.util.Locale.ROOT, "przerwij: PAUZA (mic=%.0f prog=%.0f) - sprawdzam, czy ktos mowi", l.ostDb, l.ostProg));
@@ -110,7 +135,7 @@ class Przerwij {
                     Rozmowa.pauzaGlosu(false); pauza = false;
                     Log.i("ORB", "przerwij: falszywy alarm nr " + l.falszywe + " - Hexa mowi dalej");
                 } else if (akcja == PrzerwijLogika.PRZERWIJ) { koniec = "przerwij"; break; }
-                if (l.martwy || l.wylaczona || l.slabeAec) { koniec = "stare"; break; }
+                if (l.wylaczona || l.slabeAec) { koniec = "stare"; powodStare = l.slabeAec ? "tlumik echa za slaby" : "falszywe alarmy"; break; }
             }
         } catch (InterruptedException ignored) {
         } catch (Throwable e) { Log.w("ORB", "przerwij " + e); koniec = "stare"; }
@@ -129,7 +154,7 @@ class Przerwij {
             H.post(() -> cb.przerwano(""));
         } else if ("stare".equals(koniec)) {
             if (pauza) { Rozmowa.pauzaGlosu(false); pauza = false; }
-            Log.i("ORB", String.format(java.util.Locale.ROOT, "przerwij: wracam do starego ucha (%s, echo=%.0f)", l.martwy ? "mikrofon milczy" : l.slabeAec ? "tlumik echa za slaby" : l.wylaczona ? "falszywe alarmy" : "blad", l.echoSzczyt));
+            Log.i("ORB", String.format(java.util.Locale.ROOT, "przerwij: wracam do starego ucha (%s, echo=%.0f)", powodStare, l.echoSzczyt));
             H.post(() -> Rozmowa.stareUcho(a, cb, g));
         }
     }

@@ -51,10 +51,13 @@ try {
   if ($Co -eq "ptest") {
     L (& $adb connect $s 2>&1)
     L (& $adb -s $s shell "dumpsys window | grep -E 'mCurrentFocus|isKeyguardShowing|mDreamingLockscreen' | head -4; dumpsys audio | grep -A2 -E '^- STREAM_MUSIC' | head -4" 2>&1)
-    & $adb -s $s logcat -c 2>&1 | Out-Null
-    L (& $adb -s $s shell "am start -n com.hexa.orb/.MainActivity --es przerwij_test $Tryb" 2>&1)
-    Start-Sleep 14
-    L (& $adb -s $s logcat -d -s ORB:V AndroidRuntime:E 2>&1 | Select-String "przerwij|rozmowa|ucho|FATAL|Exception" | Select-Object -Last 80)
+    foreach ($t in ($Tryb -split ",")) {
+      L "--- proba: $t"
+      & $adb -s $s logcat -c 2>&1 | Out-Null
+      L (& $adb -s $s shell "am start -n com.hexa.orb/.MainActivity --es przerwij_test $($t.Trim())" 2>&1 | Out-String)
+      Start-Sleep 13
+      L (& $adb -s $s logcat -d -s ORB:V AndroidRuntime:E 2>&1 | Select-String "przerwij|pm:|rozmowa|ucho|FATAL|Exception" | Select-Object -Last 170 | ForEach-Object { $_.Line -replace "^\d\d-\d\d \d\d:(\d\d:\d\d\.\d+)\s+\d+\s+\d+ I ORB\s+: ", '$1 ' })
+    }
   }
   if ($Co -eq "on" -or $Co -eq "off") {
     L (& $adb connect $s 2>&1)

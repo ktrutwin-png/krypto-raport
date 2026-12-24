@@ -69,7 +69,7 @@ NOWE = '''    // ===== 24.12.2026: przerywanie glosem (Przerwij.java) =====
             public void blad() { }
         };
         Log.i("ORB", "przerwij test: start (" + tryb + ")");
-        Przerwij.start(a, cb, g, "rozpoznanie".equals(tryb));
+        Przerwij.start(a, cb, g, "pomiar".equals(tryb) ? 1 : "pomiar_bezns".equals(tryb) ? 2 : "pomiar_surowy".equals(tryb) ? 3 : 0);
         final long t0 = android.os.SystemClock.uptimeMillis();
         H.postDelayed(() -> { if (g == gen) new Thread(() -> graj(c, a, cb, g, t0), "hexa-glos").start(); }, 1200);
     }
