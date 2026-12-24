@@ -234,3 +234,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-23 16:25 | linie_mt5_telefon: VAH/VAL/POC na telefonie co 15 min
 - 2026-12-24 04:50 | straż lokalna pilnuje sl_reczny i linii telefonu
 - 2026-12-24 10:35 (szef: „codziennie inny obraz w tle, kolorystyka roygbiv”): karuzela 10:00 - NOWE tools/raport/tlo_dnia.py (inny obraz z banku kazdego dnia, 60 dni bez powtorki, swiatlo sceny w kolorze dnia, kontrola --sprawdz), rejestr reports/tla_karuzeli.json, zasada w tools/reel/README.md; wzor build.py = 2026-12-24-karuzela. Test 7 dni/7 kolorow OK.
+- 2026-12-24 11:40 (szef 11:31): 18:00 dzis JEDNORAZOWO film 20 s "24 viral vs 10 real" o The Economist World Ahead 2027 (reports/2026-12-24-18/ZLECENIE_SZEFA.md); w tools/reel/README.md dopisane, ze format 20 s obowiazuje do 6.01.2027 (README konczyl test 23.12 - grozil powrot dlugiego filmu).
