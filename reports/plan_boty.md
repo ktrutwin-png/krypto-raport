@@ -208,3 +208,4 @@ Wykonawca: 🧪 Laboratorium. M8 ma pierwszeństwo, ale KROK 0 z M9 uruchom od r
 - 2026-12-10 04:45 | Mechanik | Z075 potwierdzone i odtworzone testem (charmap przy emoji w stdout cp1252); poprawka reconfigure utf-8 w launch_demo_boty.py l.7 + restart Hexa/Turbo – czeka na wdróż
 - 2026-12-14 04:45 Mechanik: Z081 sprawdzone – prompty 6 zadań harmonogramu po staremu (potwierdzone na moim); poprawka w zgloszenia.md, czeka na wdróż (Mózg).
 - 2026-12-19 04:50 Mechanik (sob, przegląd): Hexa 7 d 8 tr PF 1,70 +49 $ (od 16.11 42 tr PF 1,24 +154 $), Turbo 7 d 16 tr PF 0,68 −81 $ (57 tr PF 1,05 +51 $); hipoteza „pauza po 2 stratach” ponowiona – Hexa n=32, połowa 2 −2,39R (była −8,07R) → odrzucona (warunek obu połów); szef vs boty 12–18.12: szef 0 tr vs boty −4,40 € / 29 tr; zdrowie OK, kopia 19.12 wysłana.
+- 2026-12-24 04:50 Mechanik: Z092 – straz_lokalny.py pilnuje sl_reczny i linie_mt5_telefon (test OK); auto-podnoszenie w straz_hexa_turbo.ps1 czeka na wdróż (Mózg).
