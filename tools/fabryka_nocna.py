@@ -21,7 +21,7 @@ TLA_10 = [("skarbiec", "long private vault corridor with neatly stacked gold bul
           ("sejf", "massive round steel vault door standing half open"), ("sztabka", "one gold bar lying on dark wet stone"),
           ("wiezowce", "looking straight up between glass skyscrapers at night"), ("monety", "pile of plain gold coins on dark velvet"),
           ("most", "long suspension bridge leading into a city at night"), ("gory", "mountain ridge above a sea of clouds before dawn")]
-# lekcje 18:00 - obrazowe przenosnie do nauki tradingu
+# lekcje 18:00 - obrazowe przenosnie do nauki tradingu. NIE pisz w opisach "neon" ani "cyberpunk": model dorysowuje wtedy szyldy z pseudo-literami (proba 25.12.2026)
 LEKCJE_18 = [("stop_loss", "climber's safety rope and carabiner holding firm on a steep rock wall"), ("ryzyko", "tightrope stretched between two skyscrapers above a glowing city"),
              ("cierpliwosc", "hourglass with golden sand on a trader's desk beside dark monitors"), ("sesja_azja", "Tokyo skyline at night after rain, empty street with reflections"),
              ("sesja_londyn", "London financial district at dawn, fog over the river"), ("sesja_nowy_jork", "narrow Manhattan street canyon at sunrise with a stone exchange building"),
@@ -34,7 +34,7 @@ LEKCJE_18 = [("stop_loss", "climber's safety rope and carabiner holding firm on 
              ("emocje", "red and blue smoke colliding in a dark room"), ("wiadomosci", "empty press conference podium with microphones under spotlights"),
              ("bank_centralny", "grand marble hall of a central bank at night"), ("zloto", "molten gold pouring into a mould in a dark foundry"),
              ("wielkosc_pozycji", "row of gold weights from tiny to large on a precision scale"), ("wykres", "three curved monitors with glowing candlestick charts in a dark office"),
-             ("bitcoin", "golden bitcoin coin in the rain on a neon city street"), ("spread", "narrow gap between two huge steel gears, light passing through"),
+             ("bitcoin", "golden bitcoin coin on wet asphalt in the rain at night, blurred city lights behind"), ("spread", "narrow gap between two huge steel gears, light passing through"),
              ("poziomy", "stacked glowing glass platforms rising in a dark hall"), ("cierpliwy_lowca", "owl on a branch above a sleeping city at night")]
 KADR = ["close-up macro shot", "wide establishing shot", "low angle hero shot", "aerial drone view", "three-quarter view"]
 KADR_18 = ["wide establishing shot", "low angle hero shot", "three-quarter view"]
@@ -66,10 +66,10 @@ def plan(pon):
     def poz(godz, nr, d):
         if godz == "10":
             klucz, scena = t10[(nr * 7 + nr // 2 + d) % len(t10)]
-            opis = f"{scena}, bathed in bright {KOLOR[d]} light, rich saturated color, well exposed subject in the lower half with glowing highlights, upper third of the frame dark and empty, no signs"
+            opis = f"{scena}, bathed in bright {KOLOR[d]} light, rich saturated color, well exposed subject in the lower half with glowing highlights, upper third of the frame dark and empty, plain unmarked surfaces"
         else:
             klucz, scena = t18[(nr * 7 + nr // 4 + d) % len(t18)]
-            opis = f"{scena}, {KOLOR[d]} neon glow, cyberpunk atmosphere with depth, {KADR_18[(nr + d) % len(KADR_18)]}"
+            opis = f"{scena}, glowing {KOLOR[d]} volumetric light, futuristic cinematic atmosphere with depth, rich saturated color, plain unmarked surfaces, {KADR_18[(nr + d) % len(KADR_18)]}"
         return f"{pon + datetime.timedelta(days=d):%Y%m%d}_{DNI[d]}_{godz}_{nr + 1:02d}_pion_{klucz}.jpg", opis
     kolej = [("10", 0)] + [("18", n) for n in range(4)] + [("10", 1)] + [("18", n) for n in range(4, 8)] + [("10", 2)]
     return [poz(g, n, d) for g, n in kolej for d in range(7)]
