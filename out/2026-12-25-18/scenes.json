@@ -1,0 +1,33 @@
+{
+ "date": "25.12.2026",
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md, szef 18.12 i 24.12) - piatek: dane z USA dnia -> brak (Boze Narodzenie, rynki USA i Londyn zamkniete) -> lekcja: plynnosc w swieto; tytul serii w opisie 'The Trader's Diary · Day 30'",
+ "day": 30,
+ "style": "news",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "palette": "pt niebieski #1FA8FF (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz (szef 19.12), serwer tools/reel/lektor.py", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py T+1 calm, miks wg README 5b (vol 0.28, ratio 3, weights 1 2.2)",
+ "renderer": "out/2026-12-25-18/r30.py (PIL + ffmpeg, bez przyspieszania), Enso tools/znak/enso_znak.py",
+ "ticker": "XAU ~$3,640 (+0.1%) · BTC ~$49,430 (+0.1%) · ETH ~$1,573 (-0.4%) · XRP ~$0.810 (-1.5%) · F&G 12",
+ "lines": [
+  {"kto": "lektor", "tekst": "Christmas Day. Gold moved six dollars. Thursday, it swung fifty-eight."},
+  {"kto": "hexa", "tekst": "Gold sits near thirty-six forty. U.S. and London markets are closed."},
+  {"kto": "lektor", "tekst": "Holiday candles are thin. Spreads widen, so a quiet chart proves nothing. Your step: mark Thursday's high and low, and wait for Monday's volume. Tomorrow: the trap of the week."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d7_notebook_amber.jpg", "opis": "szef przy biurku ze swiecami, patrzy w kamere; CHRISTMAS GOLD / MOVED $6"},
+  {"t": "wykres", "bg": "tools/avatar/bank/d7_morning_city.jpg (rozmyte)", "opis": "wykres XAU/USD 1h 24-25.12 rysuje sie; ~$6 RANGE w swieto vs $58 w czwartek"},
+  {"t": "hexa", "img": "tools/avatar/bank/d21_line_touch.jpg", "opis": "Hexa: GOLD ~$3,640, US + LONDON CLOSED"},
+  {"t": "lekcja", "bg": "d7_morning_city (wykres)", "opis": "HOLIDAY CANDLES ARE THIN, linie THU HIGH $3,663 / THU LOW $3,605"},
+  {"t": "spready", "img": "tools/avatar/bank/d20_faceless_f2.jpg", "opis": "lupa nad zlota moneta; WIDER SPREADS / A QUIET CHART PROVES NOTHING"},
+  {"t": "krok", "bg": "tools/avatar/bank/d19_rooftop_wind.jpg (rozmyte) + d15_desk_lean.jpg", "opis": "YOUR STEP: MARK THURSDAY $3,663 / $3,605, WAIT FOR MONDAY VOLUME"},
+  {"t": "jutro", "opis": "TOMORROW THE TRAP OF THE WEEK, DAY 30"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank, nieuzyte w ostatnich 3 odcinkach), kazdy uzyty raz; wykres rysowany z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data XAU/USD 1h 24.12 07:00 - 26.12 02:00 (czas feedu) i 1day: 24.12 H 3663.22 L 3605.07; 25.12 H 3640.95 L 3634.87 C 3639.94 (+0.08%); 18.12 C 3655.01", "CoinGecko XAUT 3622 (+0.14% 24h) - token, potwierdza plaski dzien", "Twelve Data BTC/USD 49459 (+0.18% 1d, +9.0% 7d); CMC BTC 49427 (+0.05%, +9.3% 7d); CoinGecko 49411", "ETH: TD 1574 (-0.27%, +5.1% 7d), CMC 1573 (-0.39%, +5.2%), CG 1572", "XRP: TD 0.810 (-1.2%, +5.6% 7d), CMC 0.8095 (-1.6%, +6.2%), CG 0.8097", "CMC F&G 12 (Extreme fear), BTC liq 24h $153M", "WebSearch: usagold.com 21.12 'Gold Slips to $3,638 as Worst Year Since 2013 Looms'; mql5 'Gold Trading Hours at Christmas 2026'; volity.io 'Christmas and New Year 2026 Trading Hours'"],
+  "xau": {"usd": 3640, "24h": 0.08, "7d": -0.4}, "btc": {"usd": 49430, "24h": 0.1, "7d": 9.2}, "eth": {"usd": 1573, "24h": -0.4, "7d": 5.2}, "xrp": {"usd": 0.810, "24h": -1.5, "7d": 6.0}, "fear_greed_cmc": 12
+ },
+ "end": {"a": "Day 30.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
