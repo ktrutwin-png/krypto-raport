@@ -87,8 +87,8 @@
   },
   {
    "n": "Hexa 💧",
-   "s": "praca",
-   "ostatnio": "13.12 03:3x – proces działa na serwerze",
+   "s": "blad",
+   "ostatnio": "25.12 22:32 – PROCES NIE DZIAŁA na serwerze",
    "typ": "bot",
    "en": "Calm gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -99,8 +99,8 @@
   },
   {
    "n": "Turbo 🔥",
-   "s": "praca",
-   "ostatnio": "13.12 03:3x – proces działa na serwerze",
+   "s": "blad",
+   "ostatnio": "25.12 22:32 – PROCES NIE DZIAŁA na serwerze",
    "typ": "bot",
    "en": "Aggressive gold bot (XAU/USD)",
    "gdzie": "MetaTrader 5 demo",
@@ -213,9 +213,9 @@
   },
   {
    "n": "Laboratorium",
-   "s": "blad",
+   "s": "praca",
    "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
-   "ostatnio": "25.12 22:27 – PROCES NIE DZIAŁA na serwerze",
+   "ostatnio": "25.12 22:32 – proces działa na serwerze",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
@@ -228,7 +228,7 @@
   },
   {
    "n": "Silver King",
-   "s": "blad",
+   "s": "praca",
    "typ": "bot",
    "en": "Silver bot (XAG/USD): trades breakouts of recent highs and lows. Best of the lab so far – candidate for a real account.",
    "pl": "Bot na srebro (XAG/USD): gra wybicia ostatnich szczytów i dołków. Najlepszy z laboratorium – kandydat na prawdziwe konto.",
@@ -238,7 +238,7 @@
    "nazwa_en": "Silver King 🥈",
    "teraz_en": "Trading silver on its own demo account – waiting for the market to open.",
    "teraz_pl": "Gra srebrem na własnym koncie demo – czeka na otwarcie rynku.",
-   "ostatnio": "25.12 22:27 – PROCES NIE DZIAŁA na serwerze"
+   "ostatnio": "25.12 22:32 – proces działa na serwerze"
   },
   {
    "n": "Księgowy",
