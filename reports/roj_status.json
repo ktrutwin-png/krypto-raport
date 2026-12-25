@@ -213,9 +213,9 @@
   },
   {
    "n": "Laboratorium",
-   "s": "praca",
+   "s": "blad",
    "opis": "Laboratorium: boty testowe na demo MT5 (tylko MT5 do stycznia).",
-   "ostatnio": "13.12 03:3x – proces działa na serwerze",
+   "ostatnio": "25.12 22:27 – PROCES NIE DZIAŁA na serwerze",
    "typ": "agent",
    "gdzie": "Server",
    "ikona": "🧪",
@@ -228,7 +228,7 @@
   },
   {
    "n": "Silver King",
-   "s": "praca",
+   "s": "blad",
    "typ": "bot",
    "en": "Silver bot (XAG/USD): trades breakouts of recent highs and lows. Best of the lab so far – candidate for a real account.",
    "pl": "Bot na srebro (XAG/USD): gra wybicia ostatnich szczytów i dołków. Najlepszy z laboratorium – kandydat na prawdziwe konto.",
@@ -238,7 +238,7 @@
    "nazwa_en": "Silver King 🥈",
    "teraz_en": "Trading silver on its own demo account – waiting for the market to open.",
    "teraz_pl": "Gra srebrem na własnym koncie demo – czeka na otwarcie rynku.",
-   "ostatnio": "13.12 03:3x – proces działa na serwerze"
+   "ostatnio": "25.12 22:27 – PROCES NIE DZIAŁA na serwerze"
   },
   {
    "n": "Księgowy",
