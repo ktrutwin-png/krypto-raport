@@ -852,3 +852,4 @@ INSPEKCJA UPDATE: 2026-12-24 04:47 straz_lokalny.py (Z092, Mechanik 04:50) – p
 BŁĄD: raport 22:00 – krok 1/3: dzis.json ma 9 wierszy zamiast 6 (dodatkowo Panel Fox -119.5, Panel szef, Zegar Claude +19.98); raport22.py (ORD) też zawiera Fox i Zegar Claude – grafika pokazałaby wyłączone boty wbrew poleceniu szefa z 12.12, więc 24.12 NIE wysłano na Telegram. Tarcza: zielona.
 2026-12-25 03:40 | Social Media (Opiekun IG) | roj: tylko odswiezony wpis Opiekuna (harmonogram: nowe tylko jednorazowe 25–26.12, serwer i Lab bez zmian; strona bez zmian) | IG 112 obs. (=), 7 dni zasieg 153, 0 komentarzy obcych | plan scen spelniony w Day 29 | ok
 2026-12-25 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z092 czeka na sprawdzenie Inspektora; Z087–Z090 czekają na wdróż) | piątek – bez przeglądu | ok
+2026-12-25 05:50 | Kalendarz | dziś brak ważnych danych | ok
