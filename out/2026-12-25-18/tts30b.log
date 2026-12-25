@@ -1,0 +1,5 @@
+g1 rc=0 
+h1 rc=0 
+g2 rc=0 
+git add out/2026-12-25-18 rc=0  warning: in the working copy of 'out/2026-12-25-18/tts30b.py', LF will be replaced by CRLF the next time Git touches it
+
