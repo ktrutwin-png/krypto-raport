@@ -66,7 +66,7 @@ def plan(pon):
     def poz(godz, nr, d):
         if godz == "10":
             klucz, scena = t10[(nr * 7 + nr // 2 + d) % len(t10)]
-            opis = f"{scena}, bathed in {KOLOR[d]} light, dark moody background, upper third of the frame dark and empty, subject in the lower half"
+            opis = f"{scena}, bathed in bright {KOLOR[d]} light, rich saturated color, well exposed subject in the lower half with glowing highlights, upper third of the frame dark and empty, no signs"
         else:
             klucz, scena = t18[(nr * 7 + nr // 4 + d) % len(t18)]
             opis = f"{scena}, {KOLOR[d]} neon glow, cyberpunk atmosphere with depth, {KADR_18[(nr + d) % len(KADR_18)]}"
