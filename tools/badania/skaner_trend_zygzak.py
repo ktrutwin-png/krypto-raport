@@ -254,6 +254,57 @@ for rodz in ("filtr", "przelacznik"):
         P(f"  >> {nazwa}: {fmt(s_)}\n     roznica do 'oba razem' {s_['usd'] - bw['usd']:+d} $ | kwartaly lepsze {lep}, gorsze {gor}, bez roznicy {len(kw) - lep - gor}")
         if rodz_ is CECHY:
             for z in kw: P(f"       {z[0].date()}: oba {z[1]:+7.0f} | skaner {z[2]:+7.0f} | wybrano {z[3][1]}" + ("" if z[3][3] is None else f" > {z[3][3]:.2f}") + f" NIE->{tryb(z[3][4], 0)} TAK->{tryb(z[3][4], 1)}")
+# ---------------------------------------------------------------- dokladka: SPIDI rozbity na odbicia i przebicia
+P("\n=== 5. DOKLADKA: SPIDI rozbity na ODBICIA od sciany i PRZEBICIA (+ odwrocenia SAR); skaner filtruje kazda czesc osobno ===")
+TR["cz"] = np.where(TR.bot == "F", "F", np.where(TR.typ == "odbicie", "O", "P")); TRN = okres(TR, D0, D60); TST = okres(TR, D60, KON)
+NAZ = {"O": "SPIDI odbicia", "P": "SPIDI przebicia+SAR", "F": "FOX"}
+for z in "OPF": P(f"{NAZ[z]:20} nauka: {fmt(licz(TRN[TRN.cz == z]))}\n{'':20} test : {fmt(licz(TST[TST.cz == z]))}")
+def tab3(tr, f, tau, thr):
+    s = stan(tr, f, thr); p = po(tr, tau); b = tr.cz.values; u = tr.usd.values
+    return {(bb, z): float(u[(b == bb) & (s == z) & p].sum()) for bb in "OPF" for z in (0, 1)}
+def mas3(tr, f, tau, thr, mp):
+    s = stan(tr, f, thr); p = po(tr, tau); b = tr.cz.values; okm = np.zeros(len(tr), bool)
+    for (bb, z), on in mp.items():
+        if on: okm |= (b == bb) & (s == z)
+    return okm | ~p
+def op3(mp): return "; ".join(f"{NAZ[bb]} stoi gdy {'TAK' if z else 'NIE'}" for (bb, z), on in mp.items() if not on) or "nic nie stoi (= oba zawsze)"
+def nreg(f, tau, thr): return f + ("" if thr is None else f" > {thr:.2f}") + (f" @{tau}" if tau else "")
+P("odbicia SPIDI w stanie NIE / TAK (nauka | test):")
+for f, tau, isb in CECHY:
+    pr = progi(f, isb, D0, D60); thr = None if isb else pr[1]; A = tab3(TRN, f, tau, thr); B = tab3(TST, f, tau, thr)
+    P(f"  {nreg(f, tau, thr):24} NIE: {A[('O', 0)]:+6.0f} | {B[('O', 0)]:+6.0f}   TAK: {A[('O', 1)]:+6.0f} | {B[('O', 1)]:+6.0f}      przebicia+SAR NIE: {A[('P', 0)]:+6.0f} | {B[('P', 0)]:+6.0f}   TAK: {A[('P', 1)]:+6.0f} | {B[('P', 1)]:+6.0f}")
+k3 = []
+for f, tau, isb in CECHY:
+    for thr in progi(f, isb, D0, D60):
+        tb = tab3(TRN, f, tau, thr); mp = {k_: vv > 0 for k_, vv in tb.items()}
+        if all(mp.values()): continue
+        k3.append((f, tau, thr, mp, licz(TRN[mas3(TRN, f, tau, thr, mp)]), licz(TST[mas3(TST, f, tau, thr, mp)])))
+k3.sort(key=lambda z: -z[4]["usd"]); lep3 = [z for z in k3 if z[5]["usd"] > bT["usd"]]
+P(f"regul {len(k3)} | lepszy wynik na tescie niz 'oba razem': {len(lep3)} | z tego bez wiekszego obsuniecia: {sum(1 for z in lep3 if z[5]['dd'] <= bT['dd'])} | mediana roznicy na tescie {np.median([z[5]['usd'] - bT['usd'] for z in k3]):+.0f} $")
+P("najlepsze wg okresu NAUKI:")
+for f, tau, thr, mp, a_, b_ in k3[:10]:
+    P(f"  {nreg(f, tau, thr)}: {op3(mp)}\n      nauka {a_['usd'] - bN['usd']:+d} do 'oba' (obs. {a_['dd']}) | TEST {b_['usd']:+d} $ ({b_['usd'] - bT['usd']:+d} do 'oba', {b_['R']:+.1f} R, obs. {b_['dd']} $)")
+P("reguly, ktore na tescie wyszly lepiej niz 'oba razem' (uwaga: to wybor po fakcie):")
+for f, tau, thr, mp, a_, b_ in sorted(lep3, key=lambda z: -z[5]["usd"])[:10]:
+    P(f"  {nreg(f, tau, thr)}: {op3(mp)} | nauka {a_['usd'] - bN['usd']:+d} | test {b_['usd'] - bT['usd']:+d} do 'oba', obs. {b_['dd']} $")
+def wf3(rodziny):
+    kw = []; wzi = []
+    for (n0, n1, t1) in okna:
+        trn, tst = okres(TR, n0, n1), okres(TR, n1, t1); naj = None
+        for f, tau, isb in rodziny:
+            for thr in progi(f, isb, n0, n1):
+                tb = tab3(trn, f, tau, thr); zn = -sum(vv for vv in tb.values() if vv <= 0)
+                if naj is None or zn > naj[0]: naj = (zn, f, tau, thr, {k_: vv > 0 for k_, vv in tb.items()})
+        m = mas3(tst, naj[1], naj[2], naj[3], naj[4]); kw.append((n1, float(tst.usd.sum()), float(tst.usd.values[m].sum()), naj)); wzi.append(tst[m])
+    return kw, licz(pd.concat(wzi))
+P("walk-forward (3 czesci), kazda cecha osobno:")
+wf3_lepsze = 0
+for cc in CECHY:
+    kw, s_ = wf3([cc]); lep = sum(1 for z in kw if z[2] > z[1] + 1); gor = sum(1 for z in kw if z[2] < z[1] - 1); wf3_lepsze += s_["usd"] > bw["usd"]
+    P(f"  {cc[0]:15} {s_['usd']:+7d} $ ({s_['usd'] - bw['usd']:+6d} do 'oba') | obs. {s_['dd']:5d} $ | kwartaly lepsze {lep}, gorsze {gor}, bez roznicy {len(kw) - lep - gor}")
+kw, s_ = wf3(CECHY); lep = sum(1 for z in kw if z[2] > z[1] + 1); gor = sum(1 for z in kw if z[2] < z[1] - 1)
+P(f"  cech lepszych od 'oba razem' w walk-forward: {wf3_lepsze} z {len(CECHY)}")
+P(f"  >> AUTO (najlepsza cecha w kazdym oknie): {fmt(s_)}\n     roznica do 'oba razem' {s_['usd'] - bw['usd']:+d} $ | kwartaly lepsze {lep}, gorsze {gor}, bez roznicy {len(kw) - lep - gor}")
 json.dump({"okres": [str(D0.date()), str(DK.date())], "podzial": str(D60.date()), "oba_nauka": bN, "oba_test": bT, "oba_wf": bw,
            "kandydaci": [dict(rodzaj=k_["rodzaj"], regula=opis_reg(k_), nauka=k_["n"], test=k_["t"], przelaczen=k_["prz"]) for k_ in kand],
            "wf": {f"{a_}|{b_}": vv for (a_, b_), vv in wyn_wf.items()}}, open(OUT + r"\skaner_wynik.json", "w"), indent=1, default=str)
