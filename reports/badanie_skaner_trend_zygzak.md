@@ -29,7 +29,7 @@ Złoto M15, 16.09.2022 → 27.11.2026 (4,2 roku, 1 084 dni sesyjne), 0,05 lota n
 - Dni na minusie: SPIDI 59%, FOX 50%, razem 50%.
 - W teście z 11.12 było +25,7 tys. $ – tam FOX nie miał policzonego spreadu. Tu jest doliczony: 908 $ na 1 892 transakcjach.
 - Dla skali: „jasnowidz”, który co rano zna wynik dnia, miałby +94 tys. $. Zapas istnieje, ale żadna cecha znana z góry go nie łapie.
-- 60% zysku przypada na 2025–2026 (rajd złota). Pierwsze 60% dni dało +5 385 $, ostatnie 40% +19 609 $.
+- Ok. 80% zysku przypada na 2025–2026 (rajd złota). Pierwsze 60% dni dało +5 385 $, ostatnie 40% +19 609 $.
 
 ## 2. Co sprawdzałem (wszystko liczone tylko z danych znanych przed decyzją)
 
@@ -89,7 +89,7 @@ Najbliżej zera były: efektywność ruchu do 10:00 (−130 $) i „dwie świece
 
 ## 5. Obserwacje szefa a liczby
 
-- **„FOX zarabia w trendzie” – potwierdzone.** Gdy o 10:00 dwie świece M15 są już poza wczorajszym VAH/VAL, FOX zarabia prawie wszystko: nauka +1 751 $, test +5 070 $; gdy cena jest w środku: +781 $ i +154 $. Ale w środku nadal jest na plusie, więc wyłączanie go nic nie daje.
+- **„FOX zarabia w trendzie” – potwierdzone.** Gdy o 10:00 dwie świece M15 są już poza wczorajszym VAH/VAL, FOX zarabia prawie wszystko (wejścia po 10:00): nauka +1 751 $, test +5 070 $; gdy cena jest w środku: +781 $ i +154 $. Ale w środku nadal jest na plusie, więc wyłączanie go nic nie daje.
 - **„SPIDI stoi w dni szarpnięcia” – w teście się nie potwierdza.** Po szarpnięciu na danych USA (od 17:30) SPIDI zarabia więcej (nauka +494 $, test +2 470 $) niż bez niego (−146 $, +324 $). Powód: SPIDI 2.0 to nie tylko odbicia od ścian – ma też wejścia za przebiciem i odwrócenie po wybitym odbiciu, i to one zarabiają w dni ruchu. SPIDI sam się „przełącza”.
 - **SPIDI rozbity na części** (nauka / test): odbicia +450 $ / +5 867 $, przebicia z odwróceniami +1 306 $ / +3 951 $. Skaner filtrujący osobno odbicia, przebicia i FOXa: z 42 reguł 3 były lepsze na teście (najwyżej +660 $), w walk-forward 0 z 27 cech na plus, wersja automatyczna −7 627 $.
 - **Jeden słaby trop: odbicia SPIDI w dzień po ważnych danych USA** – na minusie w obu okresach (nauka −505 $, test −660 $, razem 245 transakcji SPIDI w takie dni). To zgodne z zasadą szefa z 11.12 („po ważnej wiadomości wczorajsze ściany nie mają sensu”). Ale: kalendarz w badaniu jest przybliżony, kwota mała (ok. 3% wyniku), walk-forward tego nie potwierdził (−2 242 $). Za mało, żeby wdrażać.
