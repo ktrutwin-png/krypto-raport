@@ -129,7 +129,8 @@ def main():
                     if _dt.datetime.now().weekday() not in (5, 6):  # szef 20.12.2026: grafika nie kosztem botow - lokalny (9 GB RAM) tylko sob/nd
                         print(f"POMINIETE ujecie {i}: pule puste, a lokalny generator w dni robocze wylaczony (RAM dla botow)"); continue
                     import lokalny
-                    lokalny.generuj(prompt[:900], raw, "pion" if pion else "poziom"); zrodlo = "LOKALNY"
+                    try: lokalny.generuj(prompt[:900], raw, "pion" if pion else "poziom"); zrodlo = "LOKALNY"
+                    except MemoryError as e3: print(f"POMINIETE ujecie {i}: {e3}"); continue  # weekend: fabryka liczy, jeden obraz naraz
         realizm(raw, out)
         print(f"OK {out} ({zrodlo})"); gotowe.append(out)
     tw, th = (w // 2, h // 2)

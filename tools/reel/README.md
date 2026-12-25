@@ -10,6 +10,11 @@
 - Szef 1.12 18:35: bez testu i porownywania statystyk - uklad zostaje, nie wracamy do tematu.
 - Publikujemy TYLKO na Instagramie (Windsor, konto erl.grey83). Brak YouTube/X/Facebook to nie blad.
 
+## BANK TYGODNIA (szef 25.12.2026: "w sobote i niedziele obrazy na caly tydzien na Instagrama - nauki o 18:00 - i tla kolorystycznie do raportu o 10")
+- Fabryka na serwerze rysuje w weekend sceny na kazdy dzien pon-nd w KOLORZE DNIA: 3 tla na 10:00 i 8 scen do lekcji 18:00. Pliki: C:\Hexa\generatory\bank_nocny\RRRRMMDD_dzien_10|18_nr_pion_temat.jpg (+ .txt z opisem).
+- Przed 10:00 i 18:00 NAJPIERW sprawdz tam pliki z dzisiejsza data. OBEJRZYJ kazdy przed uzyciem; odrzuc obraz z pseudo-literami, znakami firm albo znieksztalceniem. Brak pasujacego = wizualizator jak dotad.
+- 10:00: skopiuj wybrany do tools/kino/bank i podaj wybierz(data, plik="nazwa.jpg"). 18:00: tlo za wykresem/lekcja, kazdy obraz raz w filmie. Uzyte przenies na serwerze do bank_nocny\uzyte (razem z .txt).
+
 ## 18:00 - CO OBOWIAZUJE TERAZ (szef 18.12.2026 i 24.12.2026 11:31)
 - **FORMAT 20 s ZOSTAJE** - szef 18.12: test przedluzony do 21 filmow, ostatni 6.01.2027, potem porownanie z poprzednim formatem; szef 24.12: "normalnie maja byc te 20-sekundowe, w ktorych uczymy nasza publicznosc o gieldzie i o rynku zlota". Data "do 23.12" nizej jest NIEAKTUALNA - NIE wracac do dlugiego filmu. Po kazdym odcinku dopisz wiersz do reports/test_18_krotkie.md.
 - **CZW 24.12.2026 - JEDNORAZOWY TEMAT, WYJATKOWO ok. 60 s (szef 11:35), z gotowymi planszami porownan w reports/2026-12-24-18/grafiki/:** viralowa lista 24 "przepowiedni" kontra 10 tematow, ktore naprawde podal The Economist. Fakty, szkic lektora, zakazy i opis: reports/2026-12-24-18/ZLECENIE_SZEFA.md - PRZECZYTAJ PRZED PRACA. Od 25.12 zwykla rotacja lekcji.

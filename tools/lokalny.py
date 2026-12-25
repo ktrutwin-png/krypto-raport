@@ -32,7 +32,12 @@ def pipe():
     return None
 def _wolne():
     return psutil.virtual_memory().available / 1e9 if psutil else 99.0
+def _zajety():
+    """Drugi sd-cli naraz = 8 GB, wiec zawsze tylko jeden obraz w tym samym czasie (fabryka i wizualizator)."""
+    return bool(psutil) and any((p.info["name"] or "").lower() == "sd-cli.exe" for p in psutil.process_iter(["name"]))
 def generuj(prompt, out, uklad="pion", kroki=4, seed=None):
+    if _zajety():
+        raise MemoryError("generator zajety - inny obraz wlasnie sie liczy")
     if _wolne() < START_WOLNE_GB:
         raise MemoryError(f"STRAZNIK PAMIECI: wolne {_wolne():.1f} GB < {START_WOLNE_GB} GB - nie zaczynam obrazu (boty maja pierwszenstwo)")
     kr = ROBOCZA * 9 // 16 // 16 * 16
