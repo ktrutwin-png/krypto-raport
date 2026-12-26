@@ -252,3 +252,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-25 19:35 (szef: „uspij Skanery”, „zostaw Straznika raz na dobe przez Skrzynke”): HARMONOGRAM - Agent Skanery USPIONY (nie usuniety); Straznik serwera raz na dobe 13:17 przez Skrzynke zamiast co 6 h przez Desktop Commander (skrypt w prywatnej Skrzynce: pliki/straz_dobowa.ps1); audyt bezpieczenstwa 26.12 10:10 tez przez Skrzynke. Wyniki bezpieczenstwa TYLKO w prywatnej Skrzynce, nie w tym repo (jest publiczne).
 - 2026-12-26 03:27 | Roj: dopisany Bezpiecznik konta (obserwacja)
 - 2026-12-26 04:45 | Repo serwera: przerwany rebase zakończony (--quit)
+- 2026-12-26 21:01 | Hexa #6 na Instagramie
