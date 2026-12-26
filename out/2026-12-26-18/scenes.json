@@ -1,0 +1,30 @@
+{
+ "date": "26.12.2026",
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md, szef 18.12 i 24.12) - sobota: pulapka tygodnia -> wybicie BTC nad 50 tys. w swieto na cienkim wolumenie i powrot pod linie; tytul serii w opisie 'The Trader's Diary · Day 31'",
+ "day": 31, "style": "news", "mood": "calm", "handle": "@erl.grey83",
+ "palette": "sob indygo #5B5BFF (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz (szef 19.12), serwer tools/reel/lektor.py (tts31.py)", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py T+1 calm, miks wg README 5b",
+ "renderer": "out/2026-12-26-18/r31.py (PIL + ffmpeg, bez przyspieszania), Enso tools/znak/enso_znak.py",
+ "ticker": "BTC ~$49,340 (-0.2%) · ETH ~$1,574 (+0.1%) · XAU ~$3,640 (+0.0%) · XRP ~$0.805 (-0.5%) · F&G 12",
+ "lines": [
+  {"kto": "lektor", "tekst": "Bitcoin broke fifty thousand on Christmas Day. Then it slipped right back under."},
+  {"kto": "hexa", "tekst": "The high was about fifty thousand seven hundred. Now it's near forty-nine three hundred."},
+  {"kto": "lektor", "tekst": "That's the trap of the week. A holiday breakout on thin volume, around a big options expiry. Your step: mark fifty thousand, and wait for a daily close above it, with volume. Tomorrow: gold's map for the new week."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d19_desk_lowangle.jpg", "opis": "szef przy biurku, patrzy w kamere; BTC BROKE $50K / THEN SLIPPED BACK"},
+  {"t": "wykres", "bg": "tools/avatar/bank/d14_faceless_f5.jpg (rozmyte)", "opis": "BTC/USD 1h 24-26.12 rysuje sie, linia $50,000, szczyt $50,704"},
+  {"t": "hexa", "img": "tools/avatar/bank/d7_snow_window.jpg", "opis": "Hexa: HIGH ~$50,700 / NOW ~$49,300"},
+  {"t": "pulapka", "img": "tools/avatar/bank/d13_whiteboard.jpg", "opis": "THE TRAP OF THE WEEK"},
+  {"t": "wybicie", "bg": "tools/avatar/bank/d13_train_window.jpg (rozmyte)", "opis": "wykres, strefa nieudanego wybicia nad 50K; HOLIDAY BREAKOUT ON THIN VOLUME"},
+  {"t": "krok", "img": "tools/avatar/bank/d5_dawn.jpg", "opis": "YOUR STEP: MARK $50,000 / WAIT FOR A DAILY CLOSE ABOVE $50K WITH VOLUME"},
+  {"t": "jutro", "opis": "TOMORROW GOLD'S MAP FOR THE NEW WEEK, DAY 31"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank, nieuzyte w ostatnich 3 odcinkach), kazdy uzyty raz; wykres rysowany z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data BTC/USD 1h 24.12 00:00-26.12 15:00 i 1day: 25.12 H 50704.68 (10:00), 26.12 L 48688, C 49385.7", "CoinGecko BTC 49342 (-0.16%), sparkline 7d max ~50347", "CMC BTC 49336 (-0.18% 24h, +4.4% 7d)", "ETH CG 1574.4 / CMC 1574.1", "XRP CG 0.8053 / CMC 0.8053", "XAU Twelve Data 3639.7, XAUT CG 3623", "CMC global: F&G 12, spot volume 24h -43.17%", "WebSearch: crypto.news 'bitcoin price 50000 christmas options expiry'; cointelegraph 'bitcoin nears 50k ... christmas rally faces risks'"],
+  "btc": {"usd": 49340, "24h": -0.2, "7d": 4.4, "high_25_12": 50704.68}, "eth": {"usd": 1574, "24h": 0.1, "7d": 0.8}, "xrp": {"usd": 0.805, "24h": -0.5, "7d": 1.0}, "xau": {"usd": 3640, "24h": 0.0}, "fear_greed_cmc": 12
+ },
+ "end": {"a": "Day 31.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
