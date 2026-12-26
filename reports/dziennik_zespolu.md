@@ -881,3 +881,4 @@ INSPEKCJA UPDATE: 2026-12-26 03:40 ponowne wywołanie dla UPDATE Opiekuna 03:27 
 2026-12-26 19:20 | Inspektor | DO RAPORTU: Z094 – boty znów chodzą, ale tylko dlatego, że aktualizacja MT5 się dokończyła; straż (straz_hexa_turbo.ps1 l.23) dalej startuje terminale hexa/turbo/lis bez /skipupdate → przy następnej wersji MT5 pętla wróci; do tego MT5_spidiB stoi, a kontrola 28.12 01:15 jest przypięta do laptopa – Mózg: dopisać /skipupdate i przepiąć kontrolę na chmurę przed otwarciem rynku
 2026-12-26 21:01 | Przygody Hexy | #6 opublikowany na IG (media 18669577306061253) | ok
 BŁĄD: raport 22:00 – krok 1 (zbierz_dzis.py): dzis.json ma 9 wierszy zamiast 6 (dodatkowe: Panel SPIDI, Panel Fox, Panel szef, Zegar Claude; brak jednoznacznego „Panel”) – grafika NIE wysłana, żeby nie pokazać szefowi wyłączonych rzeczy (Fox)
+2026-12-26 22:07 | Mózg | Z090 wdrożone: prompt Raportu 22:00 = 9 wierszy (19.12) | ok

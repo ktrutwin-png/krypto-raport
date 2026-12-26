@@ -253,3 +253,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-26 03:27 | Roj: dopisany Bezpiecznik konta (obserwacja)
 - 2026-12-26 04:45 | Repo serwera: przerwany rebase zakończony (--quit)
 - 2026-12-26 21:01 | Hexa #6 na Instagramie
+- 2026-12-26 22:07 | Raport 22:00: instrukcja zadania zgodna z 9 wierszami z 19.12 (Panel SPIDI/Fox/szef, Zegar Claude); koniec fałszywych błędów (Z090)
