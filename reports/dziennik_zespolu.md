@@ -863,3 +863,5 @@ BŁĄD: raport 22:00 – krok 1/3: dzis.json ma 9 wierszy zamiast 6 (dodatkowo P
 2026-12-25 20:32 | Audyt bezpieczeństwa | wykonany z czatu (tylko odczyt), raport w prywatnej Skrzynce; zadanie audytu 26.12 uśpione | ok
 BŁĄD: raport 22:00 – krok 1 (zbierz_dzis.py): dzis.json ma 9 wierszy zamiast 6 (dodatkowo: Panel SPIDI/Panel Fox/Panel szef zamiast Panel, Zegar Claude); raport wysłany bez zmian, telegram True, tarcza zielona (25.12.2026)
 2026-12-25 22:56 | Serwer | kontrola po restarcie 22:25: serwer wrocil, uslugi dzialaja; terminale kilku botow nie wstaly po restarcie – w naprawie | uwaga
+UPDATE: 2026-12-26 03:27 roj/strona – reports/roj_status.json: dopisany bot „Bezpiecznik konta” (bezpiecznik.py, tryb obserwacji od 24.12; publicznie „Account safety”), odswiezony wpis Opiekuna; test /brain/ 390 px OK (wpis widoczny, bez poziomego przewijania); harmonogram bez nowych stalych zadan od 19.12; Lab lista.json bez zmian; strona bez wzmianek o YouTube
+2026-12-26 03:27 | Social Media (Opiekun IG) | roj: +Bezpiecznik konta | IG 111 obs. (−1), 7 dni zasieg 111, 0 komentarzy obcych | najlepszy Day 30 (zasieg 44) | plan scen spelniony w Day 30 | ok

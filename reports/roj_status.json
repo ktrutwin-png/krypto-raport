@@ -32,16 +32,16 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "25.12 03:2x – rój zgodny ze stanem: harmonogram bez nowych stałych zadań (tylko jednorazowe 25–26.12); serwer: boty Pythona i 9× MT5 żyją; Lab lista.json bez zmian od 19.12; IG 112 obs.",
+   "ostatnio": "26.12 03:3x – rój zgodny ze stanem: harmonogram bez nowych stałych zadań od 19.12; serwer: dopisany Bezpiecznik konta (obserwacja); Lab lista.json bez zmian",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
    "ikona": "🛠",
    "tag": "Quality",
    "nazwa_en": "Caretaker",
-   "teraz_en": "Checked that the swarm matches reality and logged the weekly Instagram growth.",
+   "teraz_en": "Checked that the swarm matches reality and logged Instagram growth.",
    "pl": "Dba o kanał: zasięgi, obserwujących i jedno małe ulepszenie filmów każdego dnia.",
-   "teraz_pl": "Sprawdził zgodność roju z rzeczywistością i zapisał tygodniowy wzrost Instagrama."
+   "teraz_pl": "Sprawdził zgodność roju z rzeczywistością i zapisał wzrost Instagrama."
   },
   {
    "n": "Inspektor",
@@ -436,6 +436,20 @@
    "nazwa_en": "Night factory",
    "teraz_en": "Resting until tonight's drawing shift.",
    "teraz_pl": "Odpoczywa do nocnej zmiany rysowania."
+  },
+  {
+   "n": "Bezpiecznik konta",
+   "s": "praca",
+   "typ": "bot",
+   "en": "Account safety watcher in observation mode: checks the trading accounts every 30 s and logs what it would do (daily loss limit, position without stop-loss, oversized lot). It does not act yet.",
+   "pl": "Bezpiecznik kont w trybie obserwacji: co 30 s sprawdza konta i zapisuje, co by zrobił (limit straty dnia, pozycja bez SL, za duży lot). Na razie nic nie zamyka.",
+   "gdzie": "MetaTrader 5 demo",
+   "ikona": "🧯",
+   "tag": "Control",
+   "nazwa_en": "Account safety",
+   "teraz_en": "Watching the accounts and logging what it would do – observation week.",
+   "teraz_pl": "Obserwuje konta i zapisuje, co by zrobił – tydzień obserwacji.",
+   "ostatnio": "26.12 03:3x – dopisany (proces bezpiecznik.py działa od 24.12, tryb obserwacji)"
   }
  ],
  "usuniete_na_stale": [
