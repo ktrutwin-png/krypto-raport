@@ -874,3 +874,4 @@ INSPEKCJA UPDATE: 2026-12-26 03:40 ponowne wywołanie dla UPDATE Opiekuna 03:27 
 2026-12-26 04:50 | Mechanik | DO RAPORTU: poprawka dla repo serwera C:\Hexa\krypto-raport (Z093): jako administrator icacls /grant administrator:(OI)(CI)F /T, potem git pull --rebase i push; przyczyna/test: 294 pliki repo tylko-do-odczytu dla procesów bez podniesienia (tts30.py blokuje pull), rebase już wyczyszczony
 2026-12-26 05:50 | Kalendarz | dziś brak ważnych danych | ok
 2026-12-26 09:47 | Reżyser (Reel) | MYTH vs FACT: “BTC NEVER HAS 2 RED YEARS” · 2026 −44.7% (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 17921076921506290) | ok
+2026-12-26 10:16 | Serwer | terminale botow po restarcie naprawione, wszystkie w aktualnej wersji | ok
