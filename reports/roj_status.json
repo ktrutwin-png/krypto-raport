@@ -18,16 +18,16 @@
   {
    "n": "Reżyser",
    "s": "praca",
-   "ostatnio": "26.11 10:0x – Reel Karuzela gra (zielony dzień) na IG, media 18116353117870958",
+   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)",
    "typ": "agent",
    "en": "Picks the day's crypto, gold and bank news, writes a 20–30 s script and builds the video: AI visuals, 3D scenes, captions, voice. Publishes to Instagram.",
    "gdzie": "Instagram",
    "ikona": "🎬",
    "tag": "Content",
    "nazwa_en": "Director",
-   "teraz_en": "Planning this week's Reels – more crypto, less gold.",
+   "teraz_en": "Preparing tomorrow's 10:00 Crypto & Gold post.",
    "pl": "Wybiera newsy dnia o krypto, złocie i bankach, pisze scenariusz na 20–30 s i buduje film: grafiki AI, sceny 3D, napisy, głos. Publikuje na Instagramie.",
-   "teraz_pl": "Planuje Reelsy na ten tydzień – więcej krypto, mniej złota."
+   "teraz_pl": "Przygotowuje jutrzejszy post Crypto & Gold na 10:00."
   },
   {
    "n": "Opiekun",
@@ -74,16 +74,16 @@
   {
    "n": "Strażnik",
    "s": "praca",
-   "ostatnio": "18:44 – serwer ok, zapora Contabo działa",
+   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)",
    "typ": "agent",
-   "en": "Hourly health and security check of the server. Speaks up only when something is actually wrong.",
+   "en": "Automatic health and security checks of the server. Speaks up only when something is actually wrong.",
    "gdzie": "Server",
    "ikona": "🛡",
    "tag": "Control",
    "nazwa_en": "Server guard",
-   "teraz_en": "Checking the server every hour.",
-   "pl": "Co godzinę sprawdza zdrowie i bezpieczeństwo serwera. Odzywa się tylko, gdy naprawdę coś jest nie tak.",
-   "teraz_pl": "Sprawdza serwer co godzinę."
+   "teraz_en": "Watching the server around the clock.",
+   "pl": "Automatyczna kontrola zdrowia i bezpieczeństwa serwera. Odzywa się tylko, gdy naprawdę coś jest nie tak.",
+   "teraz_pl": "Pilnuje serwera przez całą dobę."
   },
   {
    "n": "Hexa 💧",
@@ -112,14 +112,14 @@
   {
    "n": "Panel",
    "s": "czeka",
-   "ostatnio": "22.12 15:14 – proces działa na serwerze",
+   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)",
    "typ": "bot",
-   "en": "Private Telegram panel for the owner's own manual trades",
+   "en": "Private Telegram panel: the owner's own manual trades, plus an AUTO switch for two gold bots that trade on it together",
    "gdzie": "Telegram",
    "nazwa_en": "Panel",
-   "teraz_en": "Ready for the owner's manual trades.",
-   "pl": "Prywatny panel na Telegramie do własnych, ręcznych transakcji właściciela",
-   "teraz_pl": "Gotowy na ręczne transakcje właściciela."
+   "teraz_en": "Waiting for the gold market to open.",
+   "pl": "Prywatny panel na Telegramie: ręczne transakcje właściciela i przełącznik AUTO dla dwóch botów na złoto, które grają na nim razem",
+   "teraz_pl": "Czeka na otwarcie rynku złota."
   },
   {
    "n": "Mechanik",
@@ -200,16 +200,16 @@
    "n": "Kalendarz",
    "s": "praca",
    "opis": "kalendarz ekonomiczny: ważne dane (High impact) na tydzień, przerwa botów ±30 min, sekcja na stronie.",
-   "ostatnio": "15.11 – start, 7 ważnych wydarzeń w tym tygodniu",
+   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)",
    "typ": "agent",
    "ikona": "📅",
    "tag": "Markets",
    "nazwa_en": "Calendar",
    "en": "Tracks this week's big economic releases. Our demo bots pause new trades 30 minutes around each one.",
    "gdzie": "Server",
-   "teraz_en": "Watching 7 high-impact releases this week.",
+   "teraz_en": "Watching this week's high-impact releases.",
    "pl": "Śledzi ważne dane ekonomiczne w tym tygodniu. Nasze boty demo wstrzymują nowe pozycje 30 minut wokół każdej publikacji.",
-   "teraz_pl": "Pilnuje 7 ważnych publikacji w tym tygodniu."
+   "teraz_pl": "Pilnuje ważnych publikacji tego tygodnia."
   },
   {
    "n": "Laboratorium",
@@ -278,9 +278,9 @@
    "ikona": "🧹",
    "tag": "Ops",
    "nazwa_en": "Clean-up crew",
-   "teraz_en": "Next clean-up: 2 December.",
-   "teraz_pl": "Kolejne sprzątanie: 2 grudnia.",
-   "ostatnio": "28.11 03:4x – dopisany (zadanie harmonogramu aktywne)"
+   "teraz_en": "Next clean-up: the 2nd of next month.",
+   "teraz_pl": "Kolejne sprzątanie: 2. dnia następnego miesiąca.",
+   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)"
   },
   {
    "n": "TRADE odpowiedzi",
@@ -391,9 +391,9 @@
    "ikona": "🌪️",
    "tag": "Markets",
    "nazwa_en": "Gold scalper (panel)",
-   "teraz_en": "Waiting for the owner's switch in the panel; manages its own open trades.",
-   "teraz_pl": "Czeka na włączenie w panelu; swoje otwarte pozycje prowadzi sam.",
-   "ostatnio": "13.12 03:3x – proces działa na serwerze"
+   "teraz_en": "Waiting for the gold market to open; trades only when AUTO is on.",
+   "teraz_pl": "Czeka na otwarcie rynku złota; gra tylko przy włączonym AUTO.",
+   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)"
   },
   {
    "n": "Zegar Claude ⏰",
@@ -426,16 +426,16 @@
   {
    "n": "Nocna Fabryka",
    "s": "czeka",
-   "ostatnio": "21.12 03:3x – dopisany (zadanie Windows od 21.12, co noc 01:30–07:00; 1. noc wynik 0)",
+   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)",
    "typ": "agent",
-   "en": "Every night a local image generator on our server draws a stock of scenes for the reports. Low priority – the bots always come first.",
-   "pl": "Co noc lokalny generator na naszym serwerze rysuje zapas scen do raportów. Niski priorytet – boty zawsze mają pierwszeństwo.",
+   "en": "Every weekend a local image generator on our server draws the scenes for the coming week's posts. Low priority – the bots always come first.",
+   "pl": "W każdy weekend lokalny generator na naszym serwerze rysuje sceny do postów na cały tydzień. Niski priorytet – boty zawsze mają pierwszeństwo.",
    "gdzie": "Server",
    "ikona": "🏭",
    "tag": "Content",
    "nazwa_en": "Night factory",
-   "teraz_en": "Resting until tonight's drawing shift.",
-   "teraz_pl": "Odpoczywa do nocnej zmiany rysowania."
+   "teraz_en": "Works on Saturdays and Sundays.",
+   "teraz_pl": "Pracuje w soboty i niedziele."
   },
   {
    "n": "Bezpiecznik konta",
