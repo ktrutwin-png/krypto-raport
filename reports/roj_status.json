@@ -32,7 +32,7 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "26.12 03:3x – rój zgodny ze stanem: harmonogram bez nowych stałych zadań od 19.12; serwer: dopisany Bezpiecznik konta (obserwacja); Lab lista.json bez zmian",
+   "ostatnio": "27.12 03:2x – rój zgodny ze stanem: harmonogram bez nowych stałych zadań (26.12 tylko jednorazowa kontrola botów 28.12); serwer: procesy jak 26.12, Bezpiecznik zapisuje stan co 30 s",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
@@ -449,7 +449,7 @@
    "nazwa_en": "Account safety",
    "teraz_en": "Watching the accounts and logging what it would do – observation week.",
    "teraz_pl": "Obserwuje konta i zapisuje, co by zrobił – tydzień obserwacji.",
-   "ostatnio": "26.12 03:3x – dopisany (proces bezpiecznik.py działa od 24.12, tryb obserwacji)"
+   "ostatnio": "27.12 03:2x – stan.json aktualny (zapis 03:25), tryb obserwacji"
   }
  ],
  "usuniete_na_stale": [
