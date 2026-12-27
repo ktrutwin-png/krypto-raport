@@ -885,3 +885,4 @@ BŁĄD: raport 22:00 – krok 1 (zbierz_dzis.py): dzis.json ma 9 wierszy zamiast
 UPDATE: 2026-12-27 03:3x roj/strona – reports/roj_status.json: odswiezone 'ostatnio' Opiekuna i Bezpiecznika konta (stan.json pisany na biezaco); harmonogram: nowe tylko jednorazowe zadanie kontroli botow 28.12 (nie agent); procesy serwera jak 26.12; strona bez zmian (brak sekcji do poprawy)
 2026-12-27 03:3x | Social Media (Opiekun IG) | IG 112 obs. (+1), 7 dni zasieg 142, ok. 75% spoza obserwujacych, 0 komentarzy | najlepszy Day 30 (zasieg 77), najslabsze karuzele 25-26.12 (zasieg 3) | ok
 2026-12-27 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z093, Z094 i reszta czekają na wdróż Mózgu); niedziela – bez przeglądu botów | ok
+2026-12-27 05:50 | Kalendarz | dziś brak ważnych danych | ok
