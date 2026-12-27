@@ -888,3 +888,5 @@ UPDATE: 2026-12-27 03:3x roj/strona – reports/roj_status.json: odswiezone 'ost
 2026-12-27 05:50 | Kalendarz | dziś brak ważnych danych | ok
 2026-12-27 09:47 | Reżyser (Reel) | WEEK IN REVIEW: BTC +6.9% IN 7 DAYS · FEAR STILL 13 (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 17923018935490056, Ensō ✔) | ok
 2026-12-27 15:31 | Pisarz | kronika tygodnia + praca nad książką | – | ok
+2026-12-27 16:4x | Nauczyciel | lekcje: +3 (Reżyser L19 karuzela = format, Mechanik L20 limit konektora, Pisarz L4), zaktualizowane 12, skreślone: 0 (Mechanik L7+L10 połączone), nowe narzędzia: 0 (1 metoda: zbiorcze odczyty serwera) | Najważniejsza: hak z liczbą ruchu wygrywa 4/4 (skip 49% vs ~68%, Day 30 zasięg 77) – od 28.12 Test 5 A/B obowiązkowy; Analityk 3. tydzień „ok” bez karty jakości (ostatnia 12.12), Sekretarz 5 tyg. bez linii | ok
+2026-12-27 16:4x | Nauczyciel | DO RAPORTU: Inspektor – brak niedzielnej pełnej kontroli 27.12 (ostatni wpis 26.12 19:20); Analityk – karta jakości, nagrody i analiza szefa bez tygodni 13–19.12 i 20–26.12 mimo „ok”
