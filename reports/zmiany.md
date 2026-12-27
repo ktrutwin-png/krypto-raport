@@ -256,3 +256,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-26 22:07 | Raport 22:00: instrukcja zadania zgodna z 9 wierszami z 19.12 (Panel SPIDI/Fox/szef, Zegar Claude); koniec fałszywych błędów (Z090)
 - 2026-12-26 22:2x | Strona /brain/ i telefon (roj_status.json): 7 nieaktualnych opisów poprawionych (Panel, SPIDI Panel, Strażnik, Kalendarz, Sprzątacz, Reżyser, Nocna Fabryka)
 - 2026-12-26 22:3x | Strona /brain/: linki do odcinków #4, #5, #6 + aktualna lista narzędzi (głos, grafiki)
+- 2026-12-27 18:2x | Film 18:00: od Day 33 (28.12) obraz w HyperFrames zamiast PIL (decyzja szefa 27.12 18:17 po teście Day 32 w dwóch wersjach); wzór i zasady w tools/hf18/, reguła w tools/reel/README.md; głosy, muzyka, treść bez zmian; awaryjnie stary renderer
