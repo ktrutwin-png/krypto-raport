@@ -1,0 +1,30 @@
+{
+ "date": "27.12.2026",
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md, szef 18.12 i 24.12) - niedziela: mapa zlota na nowy tydzien (poziomy z ubieglego tygodnia); tytul serii w opisie 'The Trader's Diary · Day 32'",
+ "day": 32, "style": "news", "mood": "calm", "handle": "@erl.grey83",
+ "palette": "nd fiolet #B44BFF (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz (szef 19.12), serwer tools/reel/lektor.py (C:\\Hexa\\glosy32\\tts32.py)", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py T+1 calm, miks wg README 5b",
+ "renderer": "out/2026-12-27-18/r32.py (PIL + ffmpeg, bez przyspieszania), Enso tools/znak/enso_znak.py",
+ "ticker": "XAU ~$3,635 (-0.1%) · BTC ~$49,900 (+1.1%) · ETH ~$1,598 (+1.5%) · XRP ~$0.804 (-0.2%) · F&G 13",
+ "lines": [
+  {"kto": "lektor", "tekst": "Gold's map for the new week. Three lines, all from last week."},
+  {"kto": "hexa", "tekst": "Last week's high was about thirty-six eighty-eight. The low, about thirty-five sixty-eight. Gold now sits near thirty-six thirty-five."},
+  {"kto": "lektor", "tekst": "That's the middle of the range, and the middle gives you no edge. Your step: draw both lines before Monday's open, and wait for price to test one of them. It's a short week. New Year's Day is closed. Tomorrow: gold's value area."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d13_elevator.jpg", "opis": "szef w windzie z tabletem, patrzy w kamere; GOLD'S MAP / FOR THE NEW WEEK"},
+  {"t": "wykres", "bg": "tools/avatar/bank/d21_empty_floor.jpg (rozmyte)", "opis": "XAU/USD 2h 21-26.12 rysuje sie; THREE LINES"},
+  {"t": "hexa", "img": "tools/avatar/bank/d5_notebook.jpg", "opis": "Hexa: HIGH ~$3,688, potem wykres z linia LOW ~$3,568 i kropka NOW ~$3,635"},
+  {"t": "srodek", "bg": "tools/avatar/bank/d20_faceless_f3.jpg (rozmyte)", "opis": "strefa srodka zakresu MIDDLE = NO EDGE"},
+  {"t": "brak przewagi", "img": "tools/avatar/bank/d11_rooftop.jpg", "opis": "NO EDGE IN THE MIDDLE"},
+  {"t": "krok", "img": "tools/avatar/bank/d9_kitchen_dawn.jpg", "opis": "DRAW BOTH LINES / BEFORE MONDAY / WAIT FOR A TEST / SHORT WEEK JAN 1"},
+  {"t": "jutro", "opis": "TOMORROW GOLD'S VALUE AREA, DAY 32"}
+ ],
+ "licencje": "obrazy wlasne (FLUX.2 z banku tools/avatar/bank, nieuzyte w ostatnich 3 odcinkach), kazdy uzyty raz; wykres rysowany z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data XAU/USD 2h 21.12-26.12: H 3687.86 (21.12 11:00), L 3567.61 (22.12 23:00), close 3639.8; quote 27.12 3634.65 (-0.14%)", "CoinGecko XAUT 3627.3", "CoinGecko BTC 49909 (+1.1%), ETH 1598 (+1.5%), XRP 0.8040 (-0.2%)", "CMC BTC 49897 (+1.14% 24h, +7.7% 7d), ETH 1597.7 (+1.5%, +4.3% 7d), XRP 0.8038 (-0.2%, +2.9% 7d)", "CMC global: F&G 13", "WebSearch: Kitco 24.12 'gold looks to Fed minutes, jobless claims for direction in holiday-shortened week'"],
+  "xau": {"usd": 3635, "24h": -0.1, "week_high": 3687.86, "week_low": 3567.61}, "btc": {"usd": 49900, "24h": 1.1, "7d": 7.7}, "eth": {"usd": 1598, "24h": 1.5, "7d": 4.3}, "xrp": {"usd": 0.804, "24h": -0.2, "7d": 2.9}, "fear_greed_cmc": 13
+ },
+ "end": {"a": "Day 32.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
