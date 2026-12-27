@@ -886,3 +886,4 @@ UPDATE: 2026-12-27 03:3x roj/strona – reports/roj_status.json: odswiezone 'ost
 2026-12-27 03:3x | Social Media (Opiekun IG) | IG 112 obs. (+1), 7 dni zasieg 142, ok. 75% spoza obserwujacych, 0 komentarzy | najlepszy Day 30 (zasieg 77), najslabsze karuzele 25-26.12 (zasieg 3) | ok
 2026-12-27 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z093, Z094 i reszta czekają na wdróż Mózgu); niedziela – bez przeglądu botów | ok
 2026-12-27 05:50 | Kalendarz | dziś brak ważnych danych | ok
+2026-12-27 09:47 | Reżyser (Reel) | WEEK IN REVIEW: BTC +6.9% IN 7 DAYS · FEAR STILL 13 (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 17923018935490056, Ensō ✔) | ok
