@@ -887,3 +887,4 @@ UPDATE: 2026-12-27 03:3x roj/strona – reports/roj_status.json: odswiezone 'ost
 2026-12-27 04:42 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z093, Z094 i reszta czekają na wdróż Mózgu); niedziela – bez przeglądu botów | ok
 2026-12-27 05:50 | Kalendarz | dziś brak ważnych danych | ok
 2026-12-27 09:47 | Reżyser (Reel) | WEEK IN REVIEW: BTC +6.9% IN 7 DAYS · FEAR STILL 13 (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 17923018935490056, Ensō ✔) | ok
+2026-12-27 15:31 | Pisarz | kronika tygodnia + praca nad książką | – | ok
