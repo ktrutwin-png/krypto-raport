@@ -36,7 +36,6 @@
       .cg { position: absolute; left: 0; top: 0; width: 1080px; text-align: center; font-size: 70px; line-height: 110px; text-transform: uppercase; white-space: nowrap; opacity: 0;
         color: #fff; -webkit-text-stroke: 10px #0a061e; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,.85); }
       .cg span { display: inline-block; margin: 0 9px; }
-      #enso { position: absolute; left: 948px; top: 52px; width: 96px; height: 96px; opacity: .92; filter: drop-shadow(0 0 10px rgba(255,255,255,.35)); }
       #disc { position: absolute; left: 40px; top: 1846px; font-family: "InterB", sans-serif; font-size: 28px; color: rgba(225,225,250,.8); letter-spacing: .01em; }
       #wave { position: absolute; left: 0; top: 168px; width: 960px; height: 60px; }
       #wave i { position: absolute; top: 4px; width: 8px; height: 52px; border-radius: 4px; background: var(--hx); box-shadow: 0 0 12px rgba(255,110,200,.9); transform-origin: 50% 50%; }
@@ -107,7 +106,6 @@
         <div id="dim" class="full" style="background:rgba(6,4,20,.88);opacity:0"></div>
         <div id="tom" class="blk" style="top:470px"><div id="tm1" class="t1 purp" style="top:0;font-size:196px">TOMORROW</div><div id="tm2" class="t1 wht" style="top:240px;font-size:116px">GOLD'S VALUE AREA</div><div id="tm3" class="t1 wht" style="top:450px;font-size:54px;font-family:InterB,sans-serif;-webkit-text-stroke:2px #2a0a3c;letter-spacing:.04em">DAY 32 &nbsp;·&nbsp; @ERL.GREY83</div></div>
 
-        <img id="enso" src="assets/enso.png" alt="" />
         <div id="cap"></div>
         <div id="disc">Educational only. Not financial advice.</div>
         <div id="flash" class="full"></div>
@@ -186,7 +184,6 @@
       tl.fromTo("#bg1 img", { scale: 1.0 }, { scale: 1.16, duration: T, ease: "none" }, 0);
       tl.fromTo("#bg2 img", { scale: 1.0 }, { scale: 1.16, duration: T, ease: "none" }, 0);
       dotEls.forEach(([d, dist]) => tl.fromTo(d, { y: 0 }, { y: -dist, duration: T, ease: "none" }, 0));
-      tl.fromTo("#enso", { rotation: -8 }, { rotation: 8, duration: T, ease: "sine.inOut" }, 0);
 
       // S1 0-2.0: hook, already moving on frame 0
       kb("#pA", 0, K.av1 + 0.2, 1.0, 1.1);

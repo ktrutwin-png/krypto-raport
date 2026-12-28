@@ -1,6 +1,6 @@
 # WZOR: film 18:00 w HyperFrames (Day 32, 27.12.2026 - mapa zlota na nowy tydzien).
 # uzycie: python tools/hf18/build_day32.py out/2026-12-27-18
-# Folder musi miec to samo co dla r*.py: g1/h1/g2 .wav.words.json, bars.txt, audio_mix.wav, zdjecia, + marka/Enso_znak_wodny.png w repo.
+# Folder musi miec to samo co dla r*.py: g1/h1/g2 .wav.words.json, bars.txt, audio_mix.wav, zdjecia.
 # Wynik: <folder>/hf/ (projekt HyperFrames). Render: patrz tools/hf18/README.md.
 import json, os, shutil, subprocess, sys
 D = os.path.abspath(sys.argv[1]); HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
@@ -19,7 +19,7 @@ K = dict(T=round(T, 3), t_h=round(t_h, 3), t_2=round(t_2, 3), av1=2.0, k_low=rou
          k_hol=round(at(t_2, w2, "middle"), 3), k_mark=round(at(t_2, w2, "step"), 3), k_short=round(at(t_2, w2, "short"), 3), k_tom=round(at(t_2, w2, "Tomorrow"), 3))
 for f in ("gsap.min.js", "Anton-Regular.ttf", "Inter-Bold.otf"): shutil.copy(os.path.join(HERE, "assets", f), A)
 for f in ("audio_mix.wav", "d13_elevator.jpg", "d5_notebook.jpg", "d11_rooftop.jpg", "d9_kitchen_dawn.jpg"): shutil.copy(os.path.join(D, f), A)
-shutil.copy(os.path.join(REPO, "marka", "Enso_znak_wodny.png"), os.path.join(A, "enso.png"))
+# Enso NIE jest w HTML: znak doklada po renderze tools/znak/enso_znak.py (inaczej bylby podwojny - uwaga Rezysera, Day 33)
 # tla pod wykres: rozmycie i przyciemnienie robimy RAZ w ffmpeg (nie filtrem CSS na kazdej klatce)
 for src, dst in (("d21_empty_floor.jpg", "bg1.jpg"), ("d20_faceless_f3.jpg", "bg2.jpg")):
     subprocess.run([FFMPEG, "-v", "error", "-y", "-i", os.path.join(D, src), "-vf",

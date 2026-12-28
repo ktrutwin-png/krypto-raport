@@ -28,6 +28,7 @@ Treść, głosy, muzyka, miks, dane, zakazy, opis i pomiar - BEZ ZMIAN (tools/re
 - Wszystko lokalnie w `assets/` (gsap, fonty, obrazy, audio). Rozmycie teł robimy raz w ffmpeg, nie filtrem CSS.
 - Dźwięk: jeden `<audio src="assets/audio_mix.wav" data-start="0" data-duration="T">` - gotowy miks, nic nie miksujemy w HyperFrames.
 - Podpisy na wykresie min. 28 px (czytelne na telefonie).
+- Ensō: wzór NIE ma znaku w HTML. Znak dokłada po renderze tools/znak/enso_znak.py, tak jak dotąd - jeden znak, nigdy dwa (poprawka po Day 33).
 - Bez konta HeyGen, bez planu Pro, bez `publish`/`share` - tylko lokalny render (Apache 2.0, 0 kosztów).
 
 ## Awaryjnie
