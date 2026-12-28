@@ -19,6 +19,8 @@ Treść, głosy, muzyka, miks, dane, zakazy, opis i pomiar - BEZ ZMIAN (tools/re
 5. Render: `HYPERFRAMES_NO_TELEMETRY=1 npx --yes hyperframes@0.10.79 render -o ../reel_hf.mp4 -w 2 --quiet` (ok. 2,5 min na 33 s filmu).
 6. Zmniejsz do publikacji: `ffmpeg -i reel_hf.mp4 -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart reel.mp4`.
    ZERO przyspieszania. Okładka: klatka 0,4 s -> cover.jpg.
+7. Kontrola (od 28.12, tylko pomiar): `bash tools/hf18/kontrola/kontrola.sh out/<data>-18/reel.mp4`.
+   Cel: ZAMROZONE <= ok. 1 s, GLOSNOSC ok. -14 LUFS, SZCZYT <= -1 dBFS. Poza celem -> popraw przed publikacją albo zgłoszenie w reports/zgloszenia.md.
 
 ## Zasady techniczne (inaczej film się psuje)
 - Każdy `fromTo` z `immediateRender: false` (we wzorze robi to nakładka na `tl.fromTo`) - bez tego elementy pokazują się za wcześnie.
