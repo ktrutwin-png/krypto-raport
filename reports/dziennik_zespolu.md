@@ -897,3 +897,4 @@ INSPEKCJA UPDATE: 2026-12-27 19:20 UPDATE Opiekuna 03:3x (roj_status.json, commi
 2026-12-27 19:20 | Inspektor | DO RAPORTU: Z094 – przed otwarciem rynku 28.12 straż (straz_hexa_turbo.ps1 l.23) nadal podnosi terminale hexa/turbo/lis/spidi bez /skipupdate; przy następnej wersji MT5 pętla aktualizacji wróci – Mózg/Mechanik: dopisać /skipupdate (nowa reguła 27.12: każdy skrypt startowy poprawiany razem)
 UPDATE: 2026-12-28 03:3x roj/strona – reports/roj_status.json: odswiezone 'ostatnio'/teraz Opiekuna; harmonogram: nowe tylko jednorazowe zadanie kontroli filmu HyperFrames 28.12 (nie agent); procesy serwera jak 27.12; strona bez zmian (brak sekcji do poprawy)
 2026-12-28 04:44 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z093, Z094 i reszta czekają na wdróż Mózgu); poniedziałek – bez przeglądu botów | ok
+2026-12-28 05:50 | Kalendarz | dziś brak ważnych danych | ok
