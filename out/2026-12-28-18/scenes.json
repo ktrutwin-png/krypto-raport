@@ -1,0 +1,31 @@
+{
+ "date": "28.12.2026",
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md) - pn: lekcja zlota VAH/VAL poprzedniej sesji; obraz HyperFrames (tools/hf18, od Day 33); Test 5 wariant A (hook slowny bez liczby ruchu); tytul serii w opisie 'The Trader's Diary · Day 33'",
+ "day": 33, "style": "news", "mood": "calm", "handle": "@erl.grey83",
+ "palette": "pn czerwony #FF3B3B / #FF8A5C (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz, serwer tools/reel/lektor.py (C:\\Hexa\\glosy33\\tts33.py)", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py T+1 calm, miks wg README 5b",
+ "renderer": "HyperFrames 0.10.79 (out/2026-12-28-18/hf_wzor.html + hf_build.py), Enso tools/znak/enso_znak.py; kontrola: zamrozone 0.0 s, -14.0 LUFS, szczyt -1.5 dBFS",
+ "ticker": "XAU ~$3,596 (-1.0%) · BTC ~$48,500 (-2.9%) · ETH ~$1,539 (-3.7%) · XRP ~$0.760 (-5.4%)",
+ "lines": [
+  {"kto": "lektor", "tekst": "Gold opened inside Thursday's box. Then the floor gave way."},
+  {"kto": "hexa", "tekst": "Thursday's value low was about thirty-six twenty. Gold broke under it overnight, came back up to thirty-six seventeen, and turned lower again."},
+  {"kto": "lektor", "tekst": "The old floor became the ceiling. Your step: tonight, mark today's value high and low, then watch which side price accepts. Tomorrow: what moved the dollar."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d19_hologram_point.jpg", "opis": "szef wskazuje na kamere; GOLD OPENED INSIDE / THURSDAY'S BOX"},
+  {"t": "wykres", "bg": "bank_nocny 20261228_pon_18_08_pion_konsolidacja (rozmyte)", "opis": "XAU/USD 30 min czw 24.12 + pn 28.12 rysuje sie, pudelko wartosci czwartku; THE FLOOR GAVE WAY"},
+  {"t": "hexa", "img": "tools/avatar/bank/d17_floor_tablet.jpg", "opis": "karta Hexy VALUE LOW ~$3,620 (licznik)"},
+  {"t": "hexa2", "img": "bank_nocny 20261228_pon_18_06_pion_zloto (odlewnia)", "opis": "ta sama karta, zmiana tla"},
+  {"t": "przebicie", "opis": "linie VAH/VAL, RETEST ~$3,617, LOW ~$3,582"},
+  {"t": "lekcja", "bg": "bank_nocny 20261228_pon_18_01_pion_opor (rozmyte)", "opis": "OLD FLOOR = NEW CEILING, NOW: CEILING"},
+  {"t": "krok", "img": "tools/avatar/bank/d15_desk_lean.jpg", "opis": "YOUR STEP / MARK VALUE HIGH + LOW / WHICH SIDE DOES PRICE ACCEPT?"},
+  {"t": "jutro", "opis": "TOMORROW WHAT MOVED THE DOLLAR, DAY 33"}
+ ],
+ "licencje": "obrazy wlasne: FLUX.2 z banku tools/avatar/bank (nieuzyte w ostatnich 3 odcinkach) + Nocna Fabryka bank_nocny 28.12 (wlasne generacje); kazdy raz; wykres rysowany z danych MT5",
+ "data": {
+  "zrodla": ["MT5 XAUUSD M1 profil wolumenu 24.12: POC 3632, VAH 3649.5, VAL 3620, H 3662.62, L 3606.57", "MT5 XAUUSD 28.12: O 3634.77, H 3643.21, L 3581.70, retest 05:30 H 3617.28, ok. 17:00 3597.3", "Twelve Data XAU/USD 28.12: close 3595.63, -1.03%, low 3582.43", "CoinGecko XAUT 3579.45 (-1.3%)", "CoinGecko BTC 48515 (-2.8%), ETH 1539.8 (-3.6%), XRP 0.760 (-5.4%)", "CMC BTC 48457 (-2.9% 24h, +7.4% 7d), ETH 1538 (-3.8%, +4.1% 7d), XRP 0.7598 (-5.5%, +1.5% 7d)"],
+  "xau": {"usd": 3596, "24h": -1.0}
+ },
+ "end": {"a": "Day 33.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}

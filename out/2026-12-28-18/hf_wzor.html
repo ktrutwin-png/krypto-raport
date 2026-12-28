@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/Anton-Regular.ttf"); }
+      @font-face { font-family: "InterB"; src: url("assets/Inter-Bold.otf"); }
+      :root { --a: #ff3b3b; --b: #ff8a5c; --gold: #ffc846; --red: #ff465a; --green: #3ce68c; --hx: #ff6ec8; --ink: #f8f5f5; --ground: #120607; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; color: var(--ink); }
+      #stage { position: absolute; inset: 0; overflow: hidden; }
+      .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .photo { opacity: 0; overflow: hidden; }
+      .photo img, .bgi img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; transform-origin: 50% 45%; }
+      .bgi { overflow: hidden; }
+      #vig { background: radial-gradient(120% 90% at 50% 45%, rgba(18,6,7,0) 45%, rgba(18,6,7,.8) 100%); }
+      .dot { position: absolute; border-radius: 50%; background: var(--b); box-shadow: 0 0 10px 2px rgba(255,138,92,.8); }
+      .t1 { position: absolute; left: 0; width: 1080px; text-align: center; text-transform: uppercase; line-height: 1; letter-spacing: .01em; paint-order: stroke fill; }
+      .gold { color: #fff6dc; -webkit-text-stroke: 5px var(--gold); text-shadow: 0 0 26px rgba(255,200,70,.95), 0 0 70px rgba(255,170,0,.65); }
+      .redt { color: #fff0ee; -webkit-text-stroke: 5px var(--a); text-shadow: 0 0 26px rgba(255,59,59,.95), 0 0 70px rgba(255,59,59,.7); }
+      .wht { color: #fff; -webkit-text-stroke: 4px #3c0a0a; text-shadow: 0 0 22px rgba(255,255,255,.55), 0 6px 18px rgba(0,0,0,.8); }
+      .pink { color: #fff0f9; -webkit-text-stroke: 5px var(--hx); text-shadow: 0 0 26px rgba(255,110,200,.95), 0 0 70px rgba(255,110,200,.6); }
+      .org { color: #fff1e8; -webkit-text-stroke: 5px var(--b); text-shadow: 0 0 26px rgba(255,138,92,.9), 0 0 70px rgba(255,90,40,.6); }
+      .blk { position: absolute; left: 0; width: 1080px; opacity: 0; }
+      .card { position: absolute; left: 60px; width: 960px; border-radius: 40px; background: linear-gradient(165deg, rgba(60,14,16,.90), rgba(26,6,8,.93));
+        border: 4px solid var(--a); box-shadow: 0 0 44px rgba(255,59,59,.55), 0 30px 90px rgba(0,0,0,.7), inset 0 0 60px rgba(255,59,59,.16); opacity: 0; overflow: hidden; }
+      .card .t1 { width: 960px; }
+      .sheen { position: absolute; top: -20%; left: 0; width: 180px; height: 140%; background: linear-gradient(100deg, rgba(255,255,255,0), rgba(255,255,255,.20), rgba(255,255,255,0)); transform: skewX(-18deg); opacity: 0; }
+      #band { position: absolute; left: 0; top: 1050px; width: 1080px; height: 470px; background: linear-gradient(180deg, rgba(30,8,8,0), rgba(30,8,8,.86) 14%, rgba(30,8,8,.86) 86%, rgba(30,8,8,0)); }
+      #chartWrap { opacity: 0; transform-origin: 50% 52%; }
+      #chart text { font-family: "InterB", sans-serif; }
+      #cap { position: absolute; left: 0; top: 1560px; width: 1080px; height: 110px; }
+      .cg { position: absolute; left: 0; top: 0; width: 1080px; text-align: center; font-size: 70px; line-height: 110px; text-transform: uppercase; white-space: nowrap; opacity: 0;
+        color: #fff; -webkit-text-stroke: 10px #1e0606; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,.85); }
+      .cg span { display: inline-block; margin: 0 9px; }
+      #enso { position: absolute; left: 948px; top: 52px; width: 96px; height: 96px; opacity: .92; filter: drop-shadow(0 0 10px rgba(255,255,255,.35)); }
+      #disc { position: absolute; left: 40px; top: 1846px; font-family: "InterB", sans-serif; font-size: 28px; color: rgba(250,225,225,.8); letter-spacing: .01em; }
+      #wave { position: absolute; left: 0; top: 168px; width: 960px; height: 60px; }
+      #wave i { position: absolute; top: 4px; width: 8px; height: 52px; border-radius: 4px; background: var(--hx); box-shadow: 0 0 12px rgba(255,110,200,.9); transform-origin: 50% 50%; }
+      #flash { background: #fff; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__T__" data-width="1080" data-height="1920">
+      <audio id="mix" src="assets/audio_mix.wav" data-start="0" data-duration="__TA__" data-volume="1"></audio>
+      <div id="stage" class="clip" data-start="0" data-duration="__T__" data-track-index="0">
+        <div id="bg1" class="full bgi"><img src="assets/bg1.jpg" alt="" /></div>
+        <div id="bg2" class="full bgi" style="opacity:0"><img src="assets/bg2.jpg" alt="" /></div>
+        <div id="dots" class="full"></div>
+
+        <div id="chartWrap" class="full">
+          <svg id="chart" class="full" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+              <linearGradient id="cardg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#4a1014" stop-opacity=".88" /><stop offset="1" stop-color="#1c0608" stop-opacity=".92" /></linearGradient>
+              <linearGradient id="boxg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a5c" stop-opacity=".40" /><stop offset="1" stop-color="#ff8a5c" stop-opacity=".12" /></linearGradient>
+              <clipPath id="clipVah"><rect id="clipVahR" x="90" y="0" width="0" height="1920" /></clipPath>
+              <clipPath id="clipVal"><rect id="clipValR" x="90" y="0" width="0" height="1920" /></clipPath>
+            </defs>
+            <rect x="50" y="520" width="980" height="990" rx="34" fill="url(#cardg)" stroke="#ff3b3b" stroke-width="4" />
+            <rect x="50" y="520" width="980" height="990" rx="34" fill="none" stroke="#ff3b3b" stroke-width="10" opacity=".35" filter="url(#gl)" />
+            <text x="90" y="578" font-size="30" fill="#ffecea">GOLD  XAU/USD  ·  30 MIN  ·  THU 24.12 → MON 28.12</text>
+            <g id="grid"></g>
+            <rect id="box" x="90" y="0" width="0" height="10" fill="url(#boxg)" stroke="#ff8a5c" stroke-opacity=".6" stroke-width="2" opacity="0" />
+            <g id="boxT" opacity="0"><text id="boxTt" x="104" y="0" font-size="34" fill="#fff1e8" stroke="#3c0a0a" stroke-width="6" paint-order="stroke">THURSDAY'S VALUE</text></g>
+            <g id="candles" filter="url(#gl)"></g>
+            <g clip-path="url(#clipVah)" filter="url(#gl)"><line id="vahL" x1="90" x2="1010" y1="0" y2="0" stroke="#ffc846" stroke-width="5" stroke-dasharray="16 10" /></g>
+            <g clip-path="url(#clipVal)" filter="url(#gl)"><line id="valL" x1="90" x2="1010" y1="0" y2="0" stroke="#ffc846" stroke-width="7" stroke-dasharray="16 10" /></g>
+            <g id="vahT" opacity="0"><text id="vahTt" x="560" y="0" font-size="38" fill="#fff6dc" stroke="#5a3b00" stroke-width="2" paint-order="stroke">VALUE HIGH $3,650</text></g>
+            <g id="valT" opacity="0"><text id="valTt" x="560" y="0" font-size="40" fill="#fff6dc" stroke="#5a3b00" stroke-width="2" paint-order="stroke">VALUE LOW $3,620</text></g>
+            <g id="ceilT" opacity="0"><rect id="ceilR" x="0" y="0" width="300" height="58" rx="12" fill="#ff3b3b" /><text id="ceilTt" x="0" y="0" font-size="40" fill="#ffffff" text-anchor="middle">NOW: CEILING</text></g>
+            <g id="rt" opacity="0">
+              <circle id="rtRing" cx="0" cy="0" r="14" fill="none" stroke="#ffffff" stroke-width="4" />
+              <circle id="rtDot" cx="0" cy="0" r="9" fill="#ffffff" filter="url(#gl)" />
+              <text id="rtT" x="0" y="0" font-size="38" fill="#ffffff" stroke="#3c0a0a" stroke-width="6" paint-order="stroke">RETEST ~$3,617</text>
+            </g>
+            <g id="lo" opacity="0">
+              <circle id="loDot" cx="0" cy="0" r="9" fill="#ff465a" filter="url(#gl)" />
+              <text id="loT" x="0" y="0" font-size="38" fill="#ffffff" stroke="#3c0a0a" stroke-width="6" paint-order="stroke">LOW ~$3,582</text>
+            </g>
+            <rect id="scan" x="88" y="620" width="5" height="820" fill="#ffffff" opacity="0" filter="url(#gl)" />
+          </svg>
+        </div>
+
+        <div id="tt1" class="blk" style="top:185px"><div class="t1 redt" style="top:0;font-size:136px">THE FLOOR</div><div class="t1 wht" style="top:160px;font-size:104px">GAVE WAY</div></div>
+        <div id="tt2" class="blk" style="top:185px"><div class="t1 pink" style="top:0;font-size:104px">HEXA</div><div class="t1 wht" style="top:140px;font-size:112px">BROKE UNDER IT</div></div>
+        <div id="tt3" class="blk" style="top:185px"><div class="t1 pink" style="top:0;font-size:104px">HEXA</div><div class="t1 wht" style="top:140px;font-size:112px">BACK UP... AND LOWER</div></div>
+        <div id="tt4" class="blk" style="top:175px"><div class="t1 org" style="top:0;font-size:122px">OLD FLOOR</div><div class="t1 redt" style="top:150px;font-size:132px">= NEW CEILING</div></div>
+
+        <div id="pC" class="full photo"><img src="assets/d15_desk_lean.jpg" alt="" /></div>
+        <div id="pF" class="full photo"><img src="assets/foundry.jpg" alt="" /></div>
+        <div id="pB" class="full photo"><img src="assets/d17_floor_tablet.jpg" alt="" /></div>
+        <div id="pA" class="full photo" style="opacity:1"><img src="assets/d19_hologram_point.jpg" alt="" /><div id="band"></div></div>
+        <div id="vig" class="full"></div>
+
+        <div id="hook" class="blk" style="top:1085px;opacity:1"><div id="hk1" class="t1 gold" style="top:0;font-size:118px">GOLD OPENED INSIDE</div><div id="hk2" class="t1 redt" style="top:150px;font-size:166px">THURSDAY'S BOX</div></div>
+        
+        <div id="cHexa" class="card" style="top:1010px;height:480px;border-color:var(--hx);box-shadow:0 0 44px rgba(255,110,200,.5),0 30px 90px rgba(0,0,0,.7),inset 0 0 60px rgba(255,110,200,.14)">
+          <div class="t1 pink" style="top:38px;font-size:112px">HEXA</div><div id="wave"></div>
+          <div class="t1 gold" style="top:262px;font-size:116px">VALUE LOW ~$<span id="valNum">3,620</span></div><div class="sheen" id="sh1"></div>
+        </div>
+        <div id="cStep" class="card" style="top:960px;height:560px"><div class="t1 redt" style="top:36px;font-size:136px">YOUR STEP</div><div id="st2" class="t1 gold" style="opacity:0;top:196px;font-size:92px">MARK VALUE HIGH + LOW</div><div id="st3" class="t1 wht" style="opacity:0;top:322px;font-size:88px">WHICH SIDE</div><div id="st4" class="t1 wht" style="opacity:0;top:428px;font-size:88px">DOES PRICE ACCEPT?</div><div class="sheen" id="sh3"></div></div>
+
+        <div id="dim" class="full" style="background:rgba(14,4,4,.88);opacity:0"></div>
+        <div id="tom" class="blk" style="top:470px"><div id="tm1" class="t1 redt" style="top:0;font-size:196px">TOMORROW</div><div id="tm2" class="t1 wht" style="top:240px;font-size:94px">WHAT MOVED THE DOLLAR</div><div id="tm3" class="t1 wht" style="top:450px;font-size:54px;font-family:InterB,sans-serif;-webkit-text-stroke:2px #3c0a0a;letter-spacing:.04em">DAY 33 &nbsp;·&nbsp; @ERL.GREY83</div></div>
+
+                <div id="cap"></div>
+        <div id="disc">Educational only. Not financial advice.</div>
+        <div id="flash" class="full"></div>
+      </div>
+    </div>
+    <script>
+      const BARS = __BARS__, WORDS = __WORDS__, K = __K__;
+      const T = K.T, NS = "http://www.w3.org/2000/svg";
+      const $ = (s) => document.querySelector(s);
+      const el = (n, a, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+      // real XAU/USD 30-min bars (MT5), Thu 24.12 + Mon 28.12; Thursday value area from volume profile: VAH 3649.5, VAL 3620, POC 3632
+      const VAH = 3649.5, VAL = 3620, RT = 3617.28;
+      const CX0 = 90, CX1 = 900, CY0 = 660, CY1 = 1410, PMIN = 3570, PMAX = 3672;
+      const py = (p) => CY1 - (p - PMIN) / (PMAX - PMIN) * (CY1 - CY0);
+      const bx = (i) => CX0 + (i + 0.5) * (CX1 - CX0) / BARS.length;
+      const grid = $("#grid");
+      for (let p = 3580; p <= 3660; p += 20) {
+        el("line", { x1: CX0, x2: CX1, y1: py(p), y2: py(p), stroke: "#f0b0a8", "stroke-opacity": 0.22, "stroke-width": 1.5 }, grid);
+        el("text", { x: CX1 + 12, y: py(p) + 10, "font-size": 28, fill: "#fae0dc", "fill-opacity": 0.9 }, grid).textContent = p.toLocaleString("en-US");
+      }
+      const DN = { "24": "THU 24.12", "28": "MON 28.12" };
+      let last = "", iMon = 0;
+      BARS.forEach((b, i) => {
+        if (b[0] !== last) {
+          last = b[0]; const x = CX0 + i * (CX1 - CX0) / BARS.length;
+          if (i) { iMon = i; el("line", { x1: x, x2: x, y1: CY0 - 10, y2: CY1, stroke: "#f0b0a8", "stroke-opacity": 0.45, "stroke-width": 2, "stroke-dasharray": "8 8" }, grid); }
+          el("text", { x: x + 8, y: CY1 + 46, "font-size": 30, fill: "#ffecea" }, grid).textContent = DN[b[0]] || "";
+        }
+      });
+      const cw = (CX1 - CX0) / BARS.length * 0.62, cg = $("#candles"), thu = [], mon = [];
+      let iRt = 0, iLo = 0, lo = 1e9, rtBest = -1;
+      BARS.forEach((b, i) => {
+        const o = b[2], h = b[3], l = b[4], c = b[5], col = c >= o ? "#3ce68c" : "#ff465a", x = bx(i);
+        const g = el("g", { opacity: 0 }, cg);
+        el("line", { x1: x, x2: x, y1: py(h), y2: py(l), stroke: col, "stroke-width": 3 }, g);
+        el("rect", { x: x - cw / 2, y: py(Math.max(o, c)), width: cw, height: Math.max(3, py(Math.min(o, c)) - py(Math.max(o, c))), fill: col }, g);
+        (i < iMon || !iMon ? thu : mon).push(g);
+        if (b[0] === "28") { if (l < lo) { lo = l; iLo = i; } if (Math.abs(h - RT) < 0.05) iRt = i; }
+      });
+      const xEnd = bx(iMon ? iMon - 1 : BARS.length - 1) + cw;
+      $("#box").setAttribute("y", py(VAH)); $("#box").setAttribute("height", py(VAL) - py(VAH));
+      $("#boxTt").setAttribute("y", py(VAH) + 44);
+      ["#vahL"].forEach((s) => { $(s).setAttribute("y1", py(VAH)); $(s).setAttribute("y2", py(VAH)); });
+      ["#valL"].forEach((s) => { $(s).setAttribute("y1", py(VAL)); $(s).setAttribute("y2", py(VAL)); });
+      $("#vahTt").setAttribute("y", py(VAH) - 16); $("#valTt").setAttribute("x", 104); $("#valTt").setAttribute("y", py(VAL) - 16);
+      const rx = bx(iRt), ry = py(RT);
+      ["#rtRing", "#rtDot"].forEach((s) => { $(s).setAttribute("cx", rx); $(s).setAttribute("cy", ry); });
+      $("#rtT").setAttribute("x", rx + 24); $("#rtT").setAttribute("y", ry + 62);
+      const lx = bx(iLo), ly = py(lo);
+      $("#loDot").setAttribute("cx", lx); $("#loDot").setAttribute("cy", ly); $("#loT").setAttribute("x", lx - 120); $("#loT").setAttribute("y", ly + 56);
+      $("#ceilR").setAttribute("x", 600); $("#ceilR").setAttribute("y", py(VAL) - 74); $("#ceilTt").setAttribute("x", 750); $("#ceilTt").setAttribute("y", py(VAL) - 31);
+      // deterministic particles
+      let seed = 33; const rnd = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296;
+      const dots = $("#dots"), dotEls = [];
+      for (let i = 0; i < 46; i++) {
+        const d = document.createElement("div"), r = 2 + rnd() * 4; d.className = "dot";
+        d.style.cssText = `left:${(rnd() * 1080).toFixed(0)}px;top:${(200 + rnd() * 1900).toFixed(0)}px;width:${r.toFixed(1)}px;height:${r.toFixed(1)}px;opacity:${(0.35 + rnd() * 0.55).toFixed(2)}`;
+        dots.appendChild(d); dotEls.push([d, 500 + rnd() * 900]);
+      }
+      const wave = $("#wave"), wv = [];
+      for (let i = 0; i < 13; i++) { const b = document.createElement("i"); b.style.left = 330 + i * 24 + "px"; wave.appendChild(b); wv.push(b); }
+      const cap = $("#cap"), groups = [];
+      for (let g0 = 0; g0 < WORDS.length; g0 += 3) {
+        const grp = WORDS.slice(g0, g0 + 3), d = document.createElement("div"); d.className = "cg";
+        const spans = grp.map((w) => { const s = document.createElement("span"); s.textContent = w[2]; d.appendChild(s); return s; });
+        cap.appendChild(d); groups.push([d, grp, spans]);
+      }
+
+      // =================== TIMELINE ===================
+      const tl = gsap.timeline({ paused: true });
+      const _ft = tl.fromTo.bind(tl); tl.fromTo = (t, f, v, p) => _ft(t, f, Object.assign({ immediateRender: false }, v), p);
+      const show = (s, t, d = 0.22) => tl.to(s, { opacity: 1, duration: d, ease: "power2.out" }, t);
+      const hide = (s, t, d = 0.18) => tl.to(s, { opacity: 0, duration: d, ease: "power2.in" }, t);
+      const pop = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 46, scale: o.s ?? 0.86 }, { opacity: 1, y: 0, scale: 1, duration: o.d ?? 0.42, ease: "back.out(1.9)" }, t);
+      const kb = (s, t0, t1, z0, z1, dx = 0) => tl.fromTo(s + " img", { scale: z0, x: 0 }, { scale: z1, x: dx, duration: t1 - t0, ease: "none" }, t0);
+      const sheen = (s, t) => tl.fromTo(s, { x: -260, opacity: 1 }, { x: 1100, opacity: 1, duration: 0.7, ease: "power1.inOut" }, t).set(s, { opacity: 0 }, t + 0.72);
+      const cut = (t) => tl.fromTo("#flash", { opacity: 0.32 }, { opacity: 0, duration: 0.22, ease: "power2.out" }, t);
+      const line = (id, t, w, d = 0.6) => tl.fromTo(id, { attr: { width: 0 } }, { attr: { width: w } , duration: d, ease: "power2.out" }, t);
+
+      tl.fromTo("#bg1 img", { scale: 1.0 }, { scale: 1.16, duration: T, ease: "none" }, 0);
+      tl.fromTo("#bg2 img", { scale: 1.0 }, { scale: 1.16, duration: T, ease: "none" }, 0);
+      dotEls.forEach(([d, dist]) => tl.fromTo(d, { y: 0 }, { y: -dist, duration: T, ease: "none" }, 0));
+      
+
+      // S1 hook: boss pointing at camera, text already moving at frame 0
+      const A = K.av1;
+      kb("#pA", 0, A + 0.25, 1.0, 1.1);
+      tl.fromTo("#hk1", { scale: 1.14 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+      tl.fromTo("#hk2", { y: 36, scale: 0.94 }, { y: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 0);
+      tl.fromTo("#hook", { scale: 1 }, { scale: 1.04, duration: A, ease: "none" }, 0.5);
+
+      // S2 A - t_h: chart; Thursday draws, box appears, Monday falls out of it
+      hide("#hook", A - 0.14, 0.14); hide("#pA", A - 0.02, 0.2); cut(A);
+      tl.fromTo("#chartWrap", { opacity: 0, scale: 0.9, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "power3.out" }, A - 0.02);
+      const nT = thu.length, nM = mon.length, span = Math.max(1.6, K.t_h - A - 0.5);
+      thu.forEach((g, i) => tl.fromTo(g, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, A + 0.1 + i * (span * 0.4 / nT)));
+      const tBox = A + 0.1 + span * 0.4;
+      tl.fromTo("#box", { opacity: 0, attr: { width: 0 } }, { opacity: 1, attr: { width: 810 }, duration: 0.45, ease: "power2.out" }, tBox);
+      pop("#boxT", tBox + 0.2, { y: 14, d: 0.3 });
+      mon.forEach((g, i) => tl.fromTo(g, { opacity: 0, y: -26 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, tBox + 0.35 + i * (span * 0.5 / nM)));
+      tl.fromTo("#scan", { opacity: 0.85, x: 0 }, { opacity: 0.85, x: 810, duration: span, ease: "none" }, A + 0.1).set("#scan", { opacity: 0 }, A + 0.1 + span);
+      pop("#tt1", K.k_floor - 0.35); tl.fromTo("#tt1", { scale: 1 }, { scale: 1.035, duration: K.t_h - K.k_floor, ease: "none" }, K.k_floor + 0.1);
+      tl.fromTo("#chartWrap", { scale: 1 }, { scale: 1.03, duration: K.t_h - A - 0.5, ease: "none" }, A + 0.45);
+
+      // S3 t_h - k_broke: Hexa names Thursday's value low (rain photo)
+      const H1 = K.t_h, H2 = K.k_broke - 0.15;
+      hide("#tt1", H1 - 0.14, 0.14); cut(H1); show("#pB", H1 - 0.04, 0.2); kb("#pB", H1 - 0.04, H2 + 0.2, 1.03, 1.12, -24);
+      pop("#cHexa", H1 + 0.05, { y: 90 });
+      wv.forEach((b, i) => tl.fromTo(b, { scaleY: 0.25 + ((i * 7) % 5) * 0.1 }, { scaleY: 1 - ((i * 3) % 4) * 0.15, duration: 0.16 + (i % 3) * 0.05, repeat: Math.max(1, Math.ceil((H2 - H1) / 0.2)), yoyo: true, ease: "sine.inOut" }, H1 + 0.1));
+      const vn = { v: 3660 }, valNum = $("#valNum");
+      tl.fromTo(vn, { v: 3660 }, { v: 3620, duration: 1.0, ease: "power2.out", onUpdate: () => { valNum.textContent = Math.round(vn.v).toLocaleString("en-US"); } }, H1 + 0.6);
+      sheen("#sh1", H1 + 1.7);
+      const HF = H1 + 2.3; cut(HF); show("#pF", HF - 0.04, 0.2); kb("#pF", HF - 0.04, H2 + 0.2, 1.02, 1.12, 20); tl.set("#pB", { opacity: 0 }, HF + 0.2);
+
+      // S4 k_broke - t_2: chart, value low line, retest, lower
+      hide("#cHexa", H2 - 0.14, 0.14); hide("#pF", H2 - 0.02, 0.2); cut(H2);
+      tl.set([...thu, ...mon], { opacity: 1, y: 0 }, H2 - 0.05);
+      tl.fromTo("#chartWrap", { scale: 1.06 }, { scale: 1, duration: 0.45, ease: "power3.out" }, H2 - 0.02);
+      tl.set("#clipVahR", { attr: { width: 930 } }, H2 - 0.03); tl.set("#vahT", { opacity: 1 }, H2 - 0.03);
+      line("#clipValR", H2 + 0.05, 930); pop("#valT", H2 + 0.4, { y: 20, d: 0.3 });
+      pop("#tt2", H2 + 0.02);
+      const R1 = K.k_came - 0.1;
+      hide("#tt2", R1 - 0.12, 0.12); pop("#tt3", R1);
+      tl.fromTo("#rt", { opacity: 0 }, { opacity: 1, duration: 0.2 }, R1);
+      tl.fromTo("#rtRing", { attr: { r: 12 }, opacity: 1 }, { attr: { r: 46 }, opacity: 0, duration: 0.8, repeat: 4, ease: "power1.out" }, R1);
+      pop("#lo", K.k_lower - 0.1, { y: -20, d: 0.3 });
+      tl.fromTo("#chartWrap", { scale: 1 }, { scale: 1.04, duration: K.t_2 - H2 - 0.5, ease: "none" }, H2 + 0.45);
+
+      // S5 t_2 - k_step: old floor = new ceiling
+      const M1 = K.t_2;
+      hide("#tt3", M1 - 0.12, 0.12); pop("#tt4", M1 + 0.02); tl.to("#bg2", { opacity: 1, duration: 0.5 }, M1);
+      hide("#valT", M1, 0.12); pop("#ceilT", M1 + 0.25, { y: 14, d: 0.3 });
+      tl.fromTo("#valL", { attr: { "stroke-width": 7 } }, { attr: { "stroke-width": 12 }, duration: 0.3, repeat: 5, yoyo: true, ease: "sine.inOut" }, M1 + 0.2);
+      tl.to("#valL", { attr: { stroke: "#ff3b3b" }, duration: 0.3 }, M1 + 0.2);
+      tl.fromTo("#chartWrap", { scale: 1.0 }, { scale: 1.07, y: -20, duration: K.k_step - M1, ease: "none" }, M1);
+      tl.fromTo("#tt4", { scale: 1 }, { scale: 1.06, duration: K.k_step - M1 - 0.4, ease: "none" }, M1 + 0.45);
+
+      // S6 k_step - k_tom: your step
+      const Y1 = K.k_step;
+      hide("#tt4", Y1 - 0.14, 0.14); hide("#chartWrap", Y1 - 0.02, 0.2); cut(Y1);
+      show("#pC", Y1 - 0.04, 0.2); kb("#pC", Y1 - 0.04, K.k_tom + 0.2, 1.04, 1.15);
+      pop("#cStep", Y1 + 0.04, { y: 90 });
+      tl.fromTo("#st2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, Y1 + 0.6);
+      tl.fromTo("#st3", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, K.k_side - 0.4);
+      tl.fromTo("#st4", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, K.k_side - 0.1);
+      sheen("#sh3", K.k_side + 0.4);
+
+      // S7 tomorrow
+      const E1 = K.k_tom;
+      hide("#cStep", E1 - 0.14, 0.14); hide("#pC", E1 - 0.02, 0.22); cut(E1);
+      tl.to("#dim", { opacity: 1, duration: 0.3 }, E1);
+      tl.fromTo("#tom", { opacity: 0 }, { opacity: 1, duration: 0.15 }, E1);
+      tl.fromTo("#tm1", { scale: 1.4, y: -40 }, { scale: 1, y: 0, duration: 0.5, ease: "expo.out" }, E1);
+      tl.fromTo("#tm2", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.8)" }, E1 + 0.3);
+      tl.fromTo("#tm3", { opacity: 0 }, { opacity: 1, duration: 0.4 }, E1 + 0.7);
+      tl.fromTo("#tom", { scale: 1 }, { scale: 1.04, duration: Math.max(0.5, T - E1 - 0.5), ease: "none" }, E1 + 0.5);
+
+      // captions
+      groups.forEach(([d, grp, spans], gi) => {
+        const t0 = grp[0][0], next = groups[gi + 1] ? groups[gi + 1][1][0][0] : T, t1 = Math.min(grp[grp.length - 1][1] + 0.6, next);
+        tl.set(d, { opacity: 1 }, Math.max(0, t0 - 0.02)); tl.set(d, { opacity: 0 }, t1 - 0.02);
+        grp.forEach((w, j) => {
+          const col = w[3] ? "#ff6ec8" : "#ffc846";
+          tl.set(spans[j], { color: col }, w[0]);
+          tl.fromTo(spans[j], { scale: 1.22 }, { scale: 1, duration: 0.16, ease: "power2.out" }, w[0]);
+          if (j < grp.length - 1) tl.set(spans[j], { color: "#ffffff" }, grp[j + 1][0]);
+        });
+      });
+      tl.set({}, {}, T);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
