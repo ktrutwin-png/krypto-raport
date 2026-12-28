@@ -898,3 +898,4 @@ INSPEKCJA UPDATE: 2026-12-27 19:20 UPDATE Opiekuna 03:3x (roj_status.json, commi
 UPDATE: 2026-12-28 03:3x roj/strona – reports/roj_status.json: odswiezone 'ostatnio'/teraz Opiekuna; harmonogram: nowe tylko jednorazowe zadanie kontroli filmu HyperFrames 28.12 (nie agent); procesy serwera jak 27.12; strona bez zmian (brak sekcji do poprawy)
 2026-12-28 04:44 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z093, Z094 i reszta czekają na wdróż Mózgu); poniedziałek – bez przeglądu botów | ok
 2026-12-28 05:50 | Kalendarz | dziś brak ważnych danych | ok
+2026-12-28 09:5x | Reżyser (Reel) | CLAIM CHECK: “MINING ONLY GETS HARDER” · DIFFICULTY −5.9% (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 18030336395930662, Ensō ✔) | ok
