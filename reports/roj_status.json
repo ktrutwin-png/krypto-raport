@@ -1,5 +1,5 @@
 {
- "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl.  | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale). | 11.12.2026 szef: uśpione Fox, Fox Klasyk, Londyn_XAU, Dyw_XAU, skaner dzienny, Doradca TA, alarmy panelu – nie dopisywać z powrotem bez decyzji szefa. | 11.12 23:2x: uśpieni też Badacz i Aktualizator; zostaje 5 testujących botów: Hexa, Turbo, SPIDI A/B, Silver King (+ Panel). | Skanery (skaner_dzienny) uśpione 11.12 – nie dopisywać z powrotem. | 12.12.2026 szef: wstrzymani (nie dopisywać bez decyzji szefa): Zwiadowca okazji, Handlowiec, Zwiadowca skilli, Weekly Market Brief. Zasada na zawsze: każda zmiana w systemie = od razu zmiana tutaj (światełka Hexy na telefonie + strona /brain/).",
+ "opis_pliku": "Stan roju dla aplikacji ORB (Hexa) – aplikacja czyta ten plik co 10 min. KAŻDY wpis = jedno światełko wokół Hexy. s: praca (złote) | czeka (niebieskie) | blad (czerwone). Nowy agent/bot = dopisz wpis {n, s, opis, ostatnio} (rój ma odpowiadać rzeczywistości – szef 26.11; wstrzymane zadania usuwamy). Agent po każdym przebiegu aktualizuje swoje 's' i 'ostatnio'. Pola dla strony /brain/ (publiczne, EN): typ = agent | bot, en = opis po angielsku, gdzie = platforma. Strona /brain/ czyta ten plik na żywo – nowy wpis od razu pokazuje się na stronie. Pole ostatnio NIE jest pokazywane publicznie. Publiczne: nazwa_en, ikona, tag, en, gdzie, s oraz teraz_en = co agent/bot robi TERAZ, jedno krótkie zdanie po angielsku (bez liczb kont, ID, haseł, szczegółów serwera) – aktualizuj przy każdym przebiegu razem z ostatnio. OD 16.11 strona ma przełącznik EN/PL: każdy wpis ma też 'pl' (opis po polsku) i 'teraz_pl' (to samo co teraz_en, po polsku) – aktualizuj teraz_pl RAZEM z teraz_en przy każdym przebiegu; nowy wpis = także pl.  | 9.12.2026 szef: TYLKO MT5 do stycznia - nie dopisywac z powrotem agentow Kraken/IBKR/IB/eToro/Indeksy/memy (lista usuniete_na_stale). | 11.12.2026 szef: uśpione Fox, Fox Klasyk, Londyn_XAU, Dyw_XAU, skaner dzienny, Doradca TA, alarmy panelu – nie dopisywać z powrotem bez decyzji szefa. | 11.12 23:2x: uśpieni też Badacz i Aktualizator; zostaje 5 testujących botów: Hexa, Turbo, SPIDI A/B, Silver King (+ Panel). | Skanery (skaner_dzienny) uśpione 11.12 – nie dopisywać z powrotem. | 12.12.2026 szef: wstrzymani (nie dopisywać bez decyzji szefa): Zwiadowca okazji, Handlowiec, Zwiadowca skilli, Weekly Market Brief. Zasada na zawsze: każda zmiana w systemie = od razu zmiana tutaj (światełka Hexy na telefonie + strona /brain/). | 28.12.2026 szef: USUNIĘTE NA STAŁE (nie dopisywać): Fox, Fox Klasyk, Londyn_XAU, Dyw_XAU, skaner dzienny, Doradca TA, alarmy panelu (8:45, dane USA 14:30/16:00, Fed 20:00), Alarm złota, Dziennik złota 22:00, Niedziela kwanty, Badacz, Aktualizator, Laboratorium tradingu (Claude), eToro przegląd tygodnia.",
  "agenci": [
   {
    "n": "Raport 18",
@@ -470,6 +470,15 @@
   "Kraken Pro krótki",
   "Kraken Pro średni",
   "Lab memy i Indie",
-  "eToro dziennik"
+  "eToro dziennik",
+  "Fox",
+  "Fox Klasyk",
+  "Londyn_XAU",
+  "Dyw_XAU",
+  "Skaner dzienny",
+  "Doradca TA",
+  "Badacz",
+  "Aktualizator",
+  "eToro przegląd tygodnia"
  ]
 }
