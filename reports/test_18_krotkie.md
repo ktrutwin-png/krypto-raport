@@ -19,5 +19,6 @@ Uwagi: Day 21 (16.12) mial dopiero ~1,5 doby – liczby moga jeszcze urosnac. 12
 | Dzien | temat | media id | dl. | views | reach | sr. czas | % obejrzenia | zapisy | udost. | odczyt |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Day 22 (17.12, czw) | lekcja: zakres Azji, zloto wybija i wraca | 18118667402627337 | 21.3 s | 9 | 8 | 10.5 s | 49% | 0 | 0 | 18.12 04:55 (po ~12 h – rosnie) |
+| Day 34 (29.12, wt) HF, Test 5 B | wydarzenie: doniesienia o uderzeniu USA na Kube, zloto -$60 od porannego szczytu, dolar w gore | 17960256222036724 | 31.9 s | – | – | – | – | – | – | do odczytu (opublikowane 29.12 ok. 17:25) |
 
 ## Werdykt: czw 24.12 rano (tydzien do tygodnia), linia DO RAPORTU w dzienniku zespolu.
