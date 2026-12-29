@@ -1,0 +1,30 @@
+{
+ "date": "29.12.2026",
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md) - wt: gorace wydarzenie i co zrobilo ze zlotem i dolarem; obraz HyperFrames (tools/hf18); Test 5 wariant B (hook z liczba ruchu); tytul serii w opisie 'The Trader's Diary · Day 34'",
+ "day": 34, "style": "news", "mood": "gold", "handle": "@erl.grey83",
+ "palette": "wt pomaranczowy #FF8A1F / #FFC15C (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz, serwer tools/reel/lektor.py (C:\\Hexa\\glosy34\\tts34.py)", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py 40 gold, miks wg README 5b",
+ "renderer": "HyperFrames 0.10.79 (hf_wzor.html + hf_build.py), Enso tools/znak/enso_znak.py --rog pd; kontrola: zamrozone 0.0 s, -14.3 LUFS, szczyt -1.5 dBFS",
+ "ticker": "XAU ~$3,563 (-0.8%) · BTC ~$48,250 (-0.5%) · ETH ~$1,544 (+0.3%) · XRP ~$0.749 (-1.3%)",
+ "lines": [
+  {"kto": "lektor", "tekst": "Gold dropped sixty dollars from this morning's high. Even after reports of a US strike on Cuba."},
+  {"kto": "hexa", "tekst": "Gold topped near thirty-six twenty-three this morning, then slid to about thirty-five sixty. The euro sits near a one-year low."},
+  {"kto": "lektor", "tekst": "The dollar caught the fear, not gold. A headline isn't a direction. The reaction is. Your step: at the next big headline, note the price, then check it one hour later. Tomorrow: crypto."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/day2_n1.jpg", "opis": "szef patrzy w kamere przy czerwonych ekranach, burza za oknem; GOLD -$60 / FROM THIS MORNING'S HIGH"},
+  {"t": "wykres", "bg": "bank_nocny 20261229_wt_18_06_pion_zmiennosc (burza nad miastem, rozmyte)", "opis": "XAU/USD 1h pn+wt rysuje sie; REPORTS: US STRIKE ON CUBA / GOLD STILL FELL"},
+  {"t": "hexa", "img": "tools/avatar/bank/d21_bridge_rain.jpg", "opis": "karta Hexy HIGH ~$3,623 (licznik) -> NOW ~$3,560"},
+  {"t": "hexa2", "img": "bank_nocny 20261229_wt_18_07_pion_wielkosc_pozycji (waga z odwazniikami)", "opis": "EURO: NEAR 1-YEAR LOW"},
+  {"t": "lekcja", "bg": "bank_nocny 20261229_wt_18_01_pion_wybicie (fala, rozmyte)", "opis": "wykres z HIGH/LOW i -$60; FEAR -> DOLLAR NOT GOLD; NOT THE HEADLINE / THE REACTION"},
+  {"t": "krok", "img": "tools/avatar/bank/d21_line_touch.jpg", "opis": "YOUR STEP / BIG HEADLINE? / 1. NOTE THE PRICE / 2. CHECK 1 HOUR LATER"},
+  {"t": "jutro", "opis": "TOMORROW CRYPTO, DAY 34"}
+ ],
+ "licencje": "obrazy wlasne: bank tools/avatar/bank (nieuzyte w Day 31-33) + Nocna Fabryka bank_nocny 29.12; kazdy raz; wykres z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data XAU/USD 29.12: O 3590.77, H 3623.32 (ok. 09:00 CET), L 3560.37, ok. 17:00 CET 3562.8, -0.78%", "CoinGecko XAUT 3552.33 (-0.8%)", "Twelve Data EUR/USD 1.0662 (52-tyg. dolek 1.0647), USD/JPY 162.66", "CoinGecko BTC 48248 (-0.5%), ETH 1543.8 (+0.3%), XRP 0.7493 (-1.3%); Twelve Data BTC/USD 48256 (+6.0% 7d)", "News: thenationalnews.com 28.12 'Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment'; Korea Times/GMA/Yahoo 'World stocks under pressure, dollar gains after US strike on Cuba'; financefeeds.com 'Gold Price Drops 1.4% Below $3,600 After US Strike on Cuba'; latintimes.com 'Gold slipped despite a U.S. strike near Cuba as a stronger dollar and expectations for higher interest rates overwhelmed safe-haven demand'"],
+  "xau": {"usd": 3563, "24h": -0.8}
+ },
+ "end": {"a": "Day 34.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
