@@ -1,0 +1,30 @@
+{
+ "date": "30.12.2026",
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md) - sr: temat krypto dnia; obraz HyperFrames (tools/hf18); tytul serii w opisie 'The Trader's Diary · Day 35'",
+ "day": 35, "style": "news", "mood": "calm", "handle": "@erl.grey83",
+ "palette": "sr zolty #FFD21F / #FFF07A (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz, serwer tools/reel/lektor.py (C:\\Hexa\\glosy35\\tts35.py)", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py 37 calm, miks wg README 5b",
+ "renderer": "HyperFrames 0.10.79 (hf_wzor.html + hf_build.py), Enso tools/znak/enso_znak.py --rog pd; kontrola: zamrozone 0.0 s, -14.2 LUFS, szczyt -1.5 dBFS",
+ "ticker": "BTC ~$48,850 (+1.3%, 7d +4.7%) · ETH ~$1,576 (+2.1%) · XRP ~$0.749 (0.0%) · XAU ~$3,537 (-0.1%) · F&G 13",
+ "lines": [
+  {"kto": "lektor", "tekst": "Bitcoin is up almost five percent this week. The fear index still reads thirteen."},
+  {"kto": "hexa", "tekst": "Bitcoin sits near forty-eight eight hundred, up about one percent today. Fear and Greed is thirteen. Extreme fear, for a month now."},
+  {"kto": "lektor", "tekst": "Sentiment lags price. Fear can stay loud while the chart quietly turns. Your step: put the fear index next to your weekly chart, and judge the candles, not the mood. Tonight: the Fed minutes. Tomorrow: a trading lesson."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d7_notebook_amber.jpg", "opis": "szef patrzy w kamere przy notesie, bursztynowe swiatlo; BTC +4.7% / THIS WEEK"},
+  {"t": "wykres", "bg": "bank_nocny 20261230_sr_18_02_pion_zmiennosc (burza nad miastem, rozmyte)", "opis": "BTC/USD 4h 7 dni rysuje sie; FEAR INDEX 13 / EXTREME FEAR"},
+  {"t": "hexa", "img": "tools/avatar/bank/d7_morning_city.jpg", "opis": "karta Hexy BTC ~$48,800 (licznik) -> FEAR & GREED: 13"},
+  {"t": "hexa2", "img": "bank_nocny 20261230_sr_18_08_pion_cierpliwy_lowca (sowa nad miastem)", "opis": "EXTREME FEAR / FOR A MONTH"},
+  {"t": "lekcja", "bg": "bank_nocny 20261230_sr_18_06_pion_emocje (dym, rozmyte)", "opis": "wykres A WEEK AGO ~$47,100 -> NOW ~$48,900, UP; SENTIMENT LAGS PRICE; LOUD FEAR / QUIET CHART"},
+  {"t": "krok", "img": "tools/avatar/bank/day2_n3.jpg", "opis": "YOUR STEP / FEAR INDEX / + WEEKLY CHART / CANDLES, NOT MOOD"},
+  {"t": "jutro", "opis": "TONIGHT: FED MINUTES / TOMORROW TRADING LESSON, DAY 35"}
+ ],
+ "licencje": "obrazy wlasne: bank tools/avatar/bank (nieuzyte w Day 32-34) + Nocna Fabryka bank_nocny 30.12; kazdy raz; wykres z danych Twelve Data",
+ "data": {
+  "zrodla": ["CoinGecko BTC 48842 (+1.28% 24h), ETH 1576.41 (+2.13%), XRP 0.7494 (+0.05%), XAUT 3528.91 (-0.64%)", "CoinMarketCap BTC 48820.7 (+1.26% 24h, +4.71% 7d, -45.1% 1y), ETH 1575.5 (+2.11%, +5.07% 7d), XRP 0.7492 (+0.02%, -1.57% 7d); Fear&Greed 13 extreme fear (wczoraj 12, tydzien temu 9, miesiac temu 10); BTC ETF AUM 66.59 mld (miesiac temu 78.51)", "Twelve Data BTC/USD 48891.74 (rolling 7d +4.67%), XAU/USD 3537.47 (-0.14%); 4h bars 23.12 20:00 - 30.12 16:00 (open 47087 -> 48866)", "Kalendarz zespolu: 20:00 CET FOMC Meeting Minutes"],
+  "btc": {"usd": 48840, "24h": 1.3, "7d": 4.7}
+ },
+ "end": {"a": "Day 35.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
