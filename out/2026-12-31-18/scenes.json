@@ -1,0 +1,29 @@
+{
+ "date": "31.12.2026",
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md) - czw: lekcja tradingu (sesje Azja/Londyn/USA); obraz HyperFrames (tools/hf18); tytul serii w opisie 'The Trader's Diary · Day 36'",
+ "day": 36, "style": "news", "mood": "calm", "handle": "@erl.grey83",
+ "palette": "czw zielony #2EE66B / #9CFF5C (tools/raport/paleta_dnia.py)",
+ "voice": {"lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz, tools/reel/lektor.py (w chmurze, certifi -> CA proxy)", "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"},
+ "music": "tools/reel/music.py 37 calm, miks wg README 5b",
+ "renderer": "HyperFrames 0.10.79 (hf_wzor.html + hf_build.py), Enso tools/znak/enso_znak.py",
+ "ticker": "XAU ~$3,571 (+1.4%) · BTC ~$49,600 (+1.5-1.8%) · ETH ~$1,605 (+1.8-2.2%) · XRP ~$0.744 (-0.7%) · F&G 15",
+ "lines": [
+  {"kto": "lektor", "tekst": "Gold spent all of Asia inside one box. New York broke it."},
+  {"kto": "hexa", "tekst": "Asia ranged from about thirty-five ten to thirty-five seventy-eight. London stayed inside. Once New York came in, gold pushed to thirty-five ninety-three."},
+  {"kto": "lektor", "tekst": "That box is your map for the day. Breaks often wait for real volume, and New Year's Eve is thin. Your step: tomorrow, mark the Asian high and low before London opens, then wait for a close outside it. Tomorrow: the first chart of twenty twenty-seven."}
+ ],
+ "scenes": [
+  {"t": "hook", "img": "tools/avatar/bank/d19_desk_lowangle.jpg", "opis": "szef patrzy w kamere miedzy zielonym i czerwonym monitorem; THE ASIA BOX / GOLD 31.12"},
+  {"t": "wykres", "bg": "bank_nocny 20261231_czw_18_06_pion_sesja_azja (Tokio noca po deszczu, rozmyte)", "opis": "XAU/USD 1h 00-15 UTC rysuje sie, pudelko Azji; ASIA BOX / NEW YORK BROKE IT"},
+  {"t": "hexa", "img": "tools/avatar/bank/d13_train_window.jpg", "opis": "karta Hexy ASIA 3,509-3,578 -> LONDON: INSIDE"},
+  {"t": "hexa2", "img": "bank_nocny 20261231_czw_18_07_pion_falszywe_wybicie (lustrzany korytarz)", "opis": "NEW YORK $3,578 -> $3,593 (licznik)"},
+  {"t": "lekcja", "bg": "bank_nocny 20261231_czw_18_08_pion_dyscyplina (szachy, rozmyte)", "opis": "linie high/low Azji przedluzone, wybicie ~3,593; THE BOX IS YOUR MAP; BREAKS WAIT FOR VOLUME / NEW YEAR'S EVE = THIN"},
+  {"t": "krok", "img": "tools/avatar/bank/d13_whiteboard.jpg", "opis": "YOUR STEP / MARK ASIA HIGH + LOW / BEFORE LONDON / WAIT FOR A CLOSE OUTSIDE"},
+  {"t": "jutro", "opis": "TOMORROW / FIRST CHART OF 2027, DAY 36"}
+ ],
+ "licencje": "obrazy wlasne: bank tools/avatar/bank (nieuzyte w Day 33-35) + Nocna Fabryka bank_nocny 31.12; kazdy raz; wykres z danych Twelve Data",
+ "data": {
+  "zrodla": ["Twelve Data XAU/USD 3571.55 (+1.43%, open 3521.30, high 3593.63, low 3509.26); 1h bars 31.12 00:00-15:00 UTC: Azja (00-07) 3509.26-3578.33, Londyn (07-13) 3548.71-3574.48, NY 14:00-15:00 UTC high 3593.63", "CoinGecko XAUT 3556.91 (+0.81%), BTC 49667 (+1.79%), ETH 1610 (+2.19%), XRP 0.7437 (-0.71%)", "CoinMarketCap BTC 49564.5 (+1.50% 24h, +0.36% 7d), ETH 1604.5 (+1.83%), XRP 0.7438 (-0.72%, -9.3% 7d); Fear&Greed 15 extreme fear; BTC dominance 55.55%", "Uwaga: strefa czasowa szeregu Twelve Data przeliczona na UTC (+11 h) wg datetime/timestamp z quote"]
+ },
+ "end": {"a": "Day 36.<br>Freedom is built daily.", "b": "ERL.GREY83", "c": "Follow the journey"}
+}
