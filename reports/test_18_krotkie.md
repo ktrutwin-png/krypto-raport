@@ -21,5 +21,6 @@ Uwagi: Day 21 (16.12) mial dopiero ~1,5 doby – liczby moga jeszcze urosnac. 12
 | Day 22 (17.12, czw) | lekcja: zakres Azji, zloto wybija i wraca | 18118667402627337 | 21.3 s | 9 | 8 | 10.5 s | 49% | 0 | 0 | 18.12 04:55 (po ~12 h – rosnie) |
 | Day 34 (29.12, wt) HF, Test 5 B | wydarzenie: doniesienia o uderzeniu USA na Kube, zloto -$60 od porannego szczytu, dolar w gore | 17960256222036724 | 31.9 s | – | – | – | – | – | – | do odczytu (opublikowane 29.12 ok. 17:25) |
 | Day 35 (30.12, sr) HF, Test 5 B | krypto: BTC +4,7% w tydzien, Fear&Greed nadal 13 (sentyment opoznia cene) | 17950933365385715 | 35.3 s | – | – | – | – | – | – | do odczytu (opublikowane 30.12 ok. 17:20) |
+| Day 36 (31.12, czw) HF, Test 5 B | lekcja: pudelko Azji 3,509-3,578, Londyn w srodku, NY wybil do ~3,593 | 18004177359067283 | 35.9 s | – | – | – | – | – | – | do odczytu (opublikowane 31.12 ok. 17:15) |
 
 ## Werdykt: czw 24.12 rano (tydzien do tygodnia), linia DO RAPORTU w dzienniku zespolu.
