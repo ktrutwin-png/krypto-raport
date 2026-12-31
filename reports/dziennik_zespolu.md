@@ -921,3 +921,4 @@ INSPEKCJA UPDATE: 2026-12-30 03:3x UPDATE Opiekuna 03:4x (roj_status.json, commi
 UPDATE: 2026-12-31 03:4x roj/strona – reports/roj_status.json: tylko wpis Opiekuna (ostatnio/teraz); harmonogram 28 włączonych zadań bez nowych agentów i bez wyłączeń; Lab lista.json: 5 aktywnych MT5 bez zmian (Silver King, SPIDI A/B, SPIDI Panel, Zegar); strona bez zmian (kod site/ nietknięty od 26.12)
 2026-12-31 04:43 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z087, Z088, Z089, Z092, Z093, Z094, Z096 czekają na wdróż Mózgu); czwartek – bez przeglądu botów | ok
 2026-12-31 05:50 | Kalendarz | dziś brak ważnych danych | ok
+2026-12-31 09:49 | Reżyser (Reel) | GOLD vs DOLLAR · 2026: DOLLAR +11% · GOLD −17% (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 18167575792499462, Ensō ✔) | ok
