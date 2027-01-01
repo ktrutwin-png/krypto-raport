@@ -12,12 +12,12 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 
 ## Wygląd (stały, codziennie ten sam)
 - Tło `#0A0E17`, marka złoto `#F2C14E`, wzrost `#3DDC97`, spadek `#FF6B6B` (zawsze ze strzałką ▲/▼), tekst biały. Neon tylko jako akcent: poświata linii wykresu, miękka plama koloru za liczbą. **Bez kolorów dnia.**
-- Czcionki: Inter 700–900 (liczby `tabular-nums`), Space Grotesk 700 w nagłówkach zdaniowych.
+- Czcionki (szef 1.01.2027: „szóstka, ten górny”): **wszystkie złote nagłówki = DM Serif Display Italic** (pliki w tools/szablon2027/fonts/, @font-face już jest we wzorach; klasy `.hd.gold`, `.big.gold`, `.ttl.gold`), pisane normalnie, NIE wielkimi literami. Liczby w złotych ramkach, ceny, tabele, napisy i drobny tekst = Inter 700–900 (`tabular-nums`). Nowy nagłówek = skopiuj blok @font-face ze wzoru.
 - Stała ramka: cienki złoty pasek postępu u góry, **znak Ensō (marka/Enso_znak_wodny.png) w miejscu kółka „EG” z wzoru** + „MARKET BRIEF” + data, na dole źródło danych + „Not financial advice”.
 - **Bez postaci AI szefa i bez scen AI za danymi.** Tło = nasz prawdziwy wykres / liczba. Zdjęcia prawdziwych polityków: tylko oficjalne, wolne od praw (Biały Dom, UE, Wikimedia z licencją) i tylko gdy szef je dostarczy; nigdy generowane sceny z prawdziwymi osobami. Budynki instytucji (Fed, Biały Dom, mennica) w tle karty newsa – dozwolone.
 
 ## Budowa filmu 18:00 (20–28 s, 1080×1920, 30 fps)
-1. 0–4 s HOOK w stylu „premium złoto” (szef 1.01.2027: „takie grafiki chciałbym mieć też w filmach”): tło pasujące do tematu z generatora (jak w karuzeli 10:00; powolny najazd 6%), znacznik daty/tematu, nagłówek WIELKIMI złotym gradientem (max 2 linie, ~112 px), kluczowa liczba w złotej ramce. Ta klatka = okładka Reela. Lektor od 0,25 s. Wzór: reel_wzor_zloty_hook.html / reel_zloty_hook.mp4.
+1. 0–4 s HOOK w stylu „premium złoto” (szef 1.01.2027: „takie grafiki chciałbym mieć też w filmach”): tło pasujące do tematu z generatora (jak w karuzeli 10:00; powolny najazd 6%), znacznik daty/tematu, nagłówek złotym gradientem krojem DM Serif Display Italic (max 2 linie, ~112 px), kluczowa liczba w złotej ramce. Ta klatka = okładka Reela. Lektor od 0,25 s. Wzór: reel_wzor_zloty_hook.html / reel_zloty_hook.mp4.
 2. WYKRES: prawdziwe dane (CoinGecko / Twelve Data / MT5), linia rysuje się ~2,5 s, potem etykiety High / Low / Now.
 3. KONTEKST: jedna duża liczba (licznik) + 2 karty.
 4. WHY IT MATTERS / lekcja: nagłówek + złota ramka + 2 punkty (jedna lekcja, jeden krok dla widza).
@@ -29,7 +29,7 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 
 ## Karuzela 10:00 (szef 1.01.2027: „3–4 zdjęcia z różnymi informacjami, a na końcu tablica z naszymi kryptowalutami i cenami – nie ile posiadamy, tylko same ceny”; „każda informacja musi pasować do tła”)
 Wzór: tools/szablon2027/karuzela_wzor/ (k.html + shot.js, gotowe slajd1–5.jpg z 1.01.2027). 5 slajdów 1080×1350:
-- **Slajdy 1–4: jeden news na slajd**, styl „premium złoto” jak infografika Fed: sam znak Ensō (bez napisu „ENSŌ”) + @erl.grey83 u góry, numer slajdu, znacznik daty/tematu, wielki złoty nagłówek (max 2 linie), kluczowa liczba w złotej ramce, 1–2 linie faktów z liczbami, na dole źródło + „Image: AI illustration” + „Not investment advice”.
+- **Slajdy 1–4: jeden news na slajd**, styl „premium złoto” jak infografika Fed: sam znak Ensō (bez napisu „ENSŌ”) + @erl.grey83 u góry, numer slajdu, znacznik daty/tematu, wielki złoty nagłówek DM Serif Display Italic (max 2 linie), kluczowa liczba w złotej ramce, 1–2 linie faktów z liczbami, na dole źródło + „Image: AI illustration” + „Not investment advice”.
 - **Tło MUSI pasować do treści**: Fed → budynek Fedu; Kongres/Senat → Kapitol; UE → Parlament Europejski; złoto → skarbiec ze sztabkami; bitcoin → złota moneta BTC; altcoiny → spadające/rosnące monety bez znaków; bank → budynek banku. Generuj `hexa_gen.py obraz "<opis>, no people, no text, no letters" 9:16 <nazwa>` na serwerze. OBEJRZYJ tło: zły symbol (np. znak BTC przy slajdzie o XRP), pseudo-logo, zniekształcenia = generuj ponownie. Nie rysujemy logotypów marek (XRP, Binance itd.) – nazwa jest w nagłówku.
 - **Bez prawdziwych osób** (polityków, prezesów) – ani generowanych, ani ściągniętych z sieci. Osoba = nazwisko i cytat dużym napisem, w tle jej instytucja.
 - **Slajd 5: „OUR WATCHLIST”** – tablica WSZYSTKICH naszych coinów (BTC, ETH, XRP, SOL, XLM, HBAR, ALGO, ONDO, XDC + złoto XAUT): cena, 24h, 7d, ▲ zielone / ▼ czerwone. **Tylko ceny, nigdy ilości ani wartości portfela.** Dane z jednego źródła i jednej chwili (CoinGecko), godzina na slajdzie.
@@ -68,5 +68,5 @@ Wzór: `reel_wzor_polaczony.html` / `reel_polaczony.mp4`. Ma pierwszeństwo prze
 - **Każda scena** ma filmowe, dopracowane tło pasujące do treści, jak w grudniowych raportach (czerwone świece/miasto przy spadku, zegar strachu przy Fear & Greed, sztabka przy złocie, klepsydra przy lekcji cierpliwości). Źródła w kolejności: bank nocny `C:\Hexa\generatory\bank_nocny` (dzień tygodnia, kolor), prawdziwe zdjęcie z Openverse (miejsca), generator `hexa_gen.py`. Obejrzyj każde: pseudo-litery, cyfry, zły symbol, inny temat = odrzuć.
 - Na tle: przyciemnienie gradientem (góra i dół ciemniejsze), powolny najazd 5%. Wykres w **szklanym panelu** (półprzezroczysty, rozmycie), karty półprzezroczyste – tło ma prześwitywać.
 - **Pasek cen** (ticker) przewijany na dole, nad źródłem: nasze coiny + złoto + Fear & Greed – jak w grudniu.
-- Nagłówki scen złotym gradientem WIELKIMI (jak hook), liczby cyframi, napisy pełnymi zdaniami.
+- Nagłówki scen złotym gradientem, DM Serif Display Italic (jak hook), liczby cyframi, napisy pełnymi zdaniami.
 - Bez postaci AI szefa. Jedna liczba w całym filmie = jedna wartość (hook i scena kontekstu z tej samej chwili).

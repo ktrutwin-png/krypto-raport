@@ -1,6 +1,11 @@
 <!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap">
 <style>
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:block;src:url(fonts/dm-serif-display-latin-ext-400-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:block;src:url(fonts/dm-serif-display-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* KROJ NAGLOWKOW (szef 1.01.2027: "szostka, ten gorny") = DM Serif Display Italic; liczby w ramkach i drobny tekst zostaja w Inter */
+.hd.gold,.big.gold,.ttl.gold{font-family:"DM Serif Display",Georgia,serif!important;font-style:italic!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important}
+
 *{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E17;font-family:Inter,sans-serif;color:#F5F7FA}
 .sc{position:absolute;inset:0;opacity:0}
 .top{position:absolute;left:64px;right:64px;top:90px;display:flex;align-items:center;gap:24px;z-index:5}
@@ -61,7 +66,7 @@
 <div class="sc" id="s4">
  <div class="bgx" id="b4" style="background-image:url(r_lekcja.jpg)"></div><div class="shade"></div>
  <div style="position:absolute;left:64px;right:64px;top:290px;font-size:36px;font-weight:800;letter-spacing:.14em;color:#F2C14E">WHY IT MATTERS</div>
- <div style="position:absolute;left:64px;right:64px;top:360px" class="big"><div class="gold" style="font-size:92px;line-height:1.04">Holiday markets<br>are thin.</div><div class="box" style="font-size:84px;line-height:1.15;margin-top:22px">Moves get bigger.</div></div>
+ <div style="position:absolute;left:64px;right:64px;top:360px" class="big"><div class="big gold" style="font-size:104px;line-height:1.02">Holiday markets<br>are thin.</div><div class="box" style="font-size:84px;line-height:1.15;margin-top:22px">Moves get bigger.</div></div>
  <div id="p1" class="card" style="position:absolute;left:64px;right:64px;top:900px;display:flex;gap:34px;align-items:center"><div style="flex:none;width:84px;height:84px;border-radius:50%;background:#F2C14E;color:#0A0E17;font-weight:900;font-size:44px;display:flex;align-items:center;justify-content:center">1</div><div style="font-size:44px;line-height:1.35;font-weight:600">Fewer traders, so each big order moves price more.</div></div>
  <div id="p2" class="card" style="position:absolute;left:64px;right:64px;top:1140px;display:flex;gap:34px;align-items:center"><div style="flex:none;width:84px;height:84px;border-radius:50%;background:#F2C14E;color:#0A0E17;font-weight:900;font-size:44px;display:flex;align-items:center;justify-content:center">2</div><div style="font-size:44px;line-height:1.35;font-weight:600">A holiday candle says less than a normal one.</div></div>
 </div>
