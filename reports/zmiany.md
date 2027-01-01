@@ -263,3 +263,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2026-12-28 15:2x | Film 18:00: dodana kontrola przed publikacją (tylko pomiar: zamrożone klatki, głośność, szczyt) – tools/hf18/kontrola/kontrola.sh, na bazie motion-video-kit (MIT). Wygląd i treść filmu bez zmian. Test na Day 32 HF: 0,4 s / -14,0 LUFS / -1,5 dBFS = w normie.
 - 2026-12-30 03:40 | Rój: +Żółw XRP, +Panika krypto (boty papierowe)
 - 2027-01-01 11:53 – Szablon 2027 (tools/szablon2027): staly wyglad, 5 scen, 20–28 s; glos Andrew +4% wszedzie (szef 1.01.2027).
+- 2027-01-01 12:26 – Hexa 7.38p (C:\Hexa\orb\jezyk_auto2.py w build_rdzen.ps1): odpowiada w jezyku, w ktorym mowi szef (pl/en/de/fr/ru/nl/be, z tekstu wypowiedzi, lang_odp); nazwa apki nie otwiera sie z kawalka slowa w zdaniu bez 'otworz' (bylo: 'can you speak english' -> YouTube). Kopia poprzedniej: C:\Hexa\orb\ORB_v88_7.37p_przed_jezyk_auto2.apk.bak
