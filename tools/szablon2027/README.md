@@ -25,7 +25,7 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 - Pomiar: przez pierwszy tydzień (2–8.01.2027) w reports/test_18_krotkie.md skip rate (3 s), średni czas oglądania i wyświetlenia każdego filmu – porównanie z grudniem (skip 70–100%).
 - Napisy: całe zdania, najwyżej 2 linie, **liczby cyframi** ($49,534, nie „forty-nine…”), strefa y 1420–1600 px, prawy margines 190 px (ikony IG).
 - Rotacja tematów 18:00 z tools/reel/README.md zostaje; zmienia się wygląd, głos i budowa.
-- Muzyka: `python tools/reel/music.py <T+0.6> calm`, pod lektorem ok. −16 dB, fade out 1,8 s; całość loudnorm −14 LUFS.
+- Muzyka i GŁOŚNOŚĆ (szef 1.01.2027: „głos odrobinę głośniej”): `python tools/reel/music.py <T+0.6> calm`; lektor volume 2.3 + acompressor (threshold −18 dB, ratio 3, makeup 2), muzyka volume 0.10 (ok. −20 dB), fade out 1,8 s; całość loudnorm I=−12.5 TP=−1.2. Wzór filtra: tools/szablon2027/miks_glosu.txt.
 
 ## Karuzela 10:00 (szef 1.01.2027: „3–4 zdjęcia z różnymi informacjami, a na końcu tablica z naszymi kryptowalutami i cenami – nie ile posiadamy, tylko same ceny”; „każda informacja musi pasować do tła”)
 Wzór: tools/szablon2027/karuzela_wzor/ (k.html + shot.js, gotowe slajd1–5.jpg z 1.01.2027). 5 slajdów 1080×1350:
