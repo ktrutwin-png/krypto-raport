@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/Anton-Regular.ttf"); }
+      @font-face { font-family: "InterB"; src: url("assets/Inter-Bold.otf"); }
+      :root { --a: #1fa8ff; --b: #5ce1ff; --gold: #ffc846; --red: #ff465a; --green: #3ce68c; --hx: #ff6ec8; --ink: #f8f5f5; --ground: #040a12; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; color: var(--ink); }
+      #stage { position: absolute; inset: 0; overflow: hidden; }
+      .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .photo { opacity: 0; overflow: hidden; }
+      .photo img, .bgi img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; transform-origin: 50% 45%; }
+      .bgi { overflow: hidden; }
+      #vig { background: radial-gradient(120% 90% at 50% 45%, rgba(4,10,18,0) 45%, rgba(4,10,18,.8) 100%); }
+      .dot { position: absolute; border-radius: 50%; background: var(--b); box-shadow: 0 0 10px 2px rgba(92,225,255,.8); }
+      .t1 { position: absolute; left: 0; width: 1080px; text-align: center; text-transform: uppercase; line-height: 1; letter-spacing: .01em; paint-order: stroke fill; }
+      .gold { color: #fff6dc; -webkit-text-stroke: 5px var(--gold); text-shadow: 0 0 26px rgba(255,200,70,.95), 0 0 70px rgba(255,170,0,.65); }
+      .redt { color: #fff0ee; -webkit-text-stroke: 5px var(--a); text-shadow: 0 0 26px rgba(31,168,255,.95), 0 0 70px rgba(31,168,255,.7); }
+      .wht { color: #fff; -webkit-text-stroke: 4px #0a1a2a; text-shadow: 0 0 22px rgba(255,255,255,.55), 0 6px 18px rgba(0,0,0,.8); }
+      .pink { color: #fff0f9; -webkit-text-stroke: 5px var(--hx); text-shadow: 0 0 26px rgba(255,110,200,.95), 0 0 70px rgba(255,110,200,.6); }
+      .org { color: #fff1e8; -webkit-text-stroke: 5px var(--b); text-shadow: 0 0 26px rgba(92,225,255,.9), 0 0 70px rgba(255,90,40,.6); }
+      .blk { position: absolute; left: 0; width: 1080px; opacity: 0; }
+      .card { position: absolute; left: 60px; width: 960px; border-radius: 40px; background: linear-gradient(165deg, rgba(18,39,58,.90), rgba(9,19,28,.93));
+        border: 4px solid var(--a); box-shadow: 0 0 44px rgba(31,168,255,.55), 0 30px 90px rgba(0,0,0,.7), inset 0 0 60px rgba(31,168,255,.16); opacity: 0; overflow: hidden; }
+      .card .t1 { width: 960px; }
+      .sheen { position: absolute; top: -20%; left: 0; width: 180px; height: 140%; background: linear-gradient(100deg, rgba(255,255,255,0), rgba(255,255,255,.20), rgba(255,255,255,0)); transform: skewX(-18deg); opacity: 0; }
+      #band { position: absolute; left: 0; top: 110px; width: 1080px; height: 470px; background: linear-gradient(180deg, rgba(8,16,28,0), rgba(8,16,28,.86) 14%, rgba(8,16,28,.86) 86%, rgba(8,16,28,0)); }
+      #chartWrap { opacity: 0; transform-origin: 50% 52%; }
+      #chart text { font-family: "InterB", sans-serif; }
+      #cap { position: absolute; left: 0; top: 1560px; width: 1080px; height: 110px; }
+      .cg { position: absolute; left: 0; top: 0; width: 1080px; text-align: center; font-size: 70px; line-height: 110px; text-transform: uppercase; white-space: nowrap; opacity: 0;
+        color: #fff; -webkit-text-stroke: 10px #061018; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,.85); }
+      .cg span { display: inline-block; margin: 0 9px; }
+      #enso { position: absolute; left: 948px; top: 52px; width: 96px; height: 96px; opacity: .92; filter: drop-shadow(0 0 10px rgba(255,255,255,.35)); }
+      #disc { position: absolute; left: 40px; top: 1846px; font-family: "InterB", sans-serif; font-size: 28px; color: rgba(250,235,220,.8); letter-spacing: .01em; }
+      #wave { position: absolute; left: 0; top: 168px; width: 960px; height: 60px; }
+      #wave i { position: absolute; top: 4px; width: 8px; height: 52px; border-radius: 4px; background: var(--hx); box-shadow: 0 0 12px rgba(255,110,200,.9); transform-origin: 50% 50%; }
+      #flash { background: #fff; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__T__" data-width="1080" data-height="1920">
+      <audio id="mix" src="assets/audio_mix.wav" data-start="0" data-duration="__TA__" data-volume="1"></audio>
+      <div id="stage" class="clip" data-start="0" data-duration="__T__" data-track-index="0">
+        <div id="bg1" class="full bgi"><img src="assets/bg1.jpg" alt="" /></div>
+        <div id="bg2" class="full bgi" style="opacity:0"><img src="assets/bg2.jpg" alt="" /></div>
+        <div id="dots" class="full"></div>
+
+        <div id="chartWrap" class="full">
+          <svg id="chart" class="full" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+              <linearGradient id="cardg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#12273a" stop-opacity=".88" /><stop offset="1" stop-color="#09131c" stop-opacity=".92" /></linearGradient>
+              <clipPath id="clipHi"><rect id="clipHiR" x="90" y="0" width="0" height="1920" /></clipPath>
+            </defs>
+            <rect x="50" y="520" width="980" height="990" rx="34" fill="url(#cardg)" stroke="#1fa8ff" stroke-width="4" />
+            <rect x="50" y="520" width="980" height="990" rx="34" fill="none" stroke="#1fa8ff" stroke-width="10" opacity=".35" filter="url(#gl)" />
+            <text x="90" y="578" font-size="30" fill="#eff8ff">GOLD  XAU/USD  ·  1 HOUR  ·  31.12 → 01.01 (UTC)</text>
+            <g id="grid"></g>
+            <g id="box" opacity="0"><rect id="boxR" x="0" y="0" width="0" height="0" fill="#ffc846" fill-opacity=".10" stroke="#ffc846" stroke-width="4" filter="url(#gl)" /></g>
+            <g clip-path="url(#clipHi)"><line id="hiL" x1="0" x2="900" y1="0" y2="0" stroke="#ffc846" stroke-width="4" stroke-dasharray="16 10" /><line id="loL" x1="0" x2="900" y1="0" y2="0" stroke="#ffc846" stroke-width="4" stroke-dasharray="16 10" /></g>
+            <g id="candles" filter="url(#gl)"></g>
+            <g id="hi" opacity="0"><text id="hiT" x="0" y="0" font-size="34" fill="#fff6dc" stroke="#3a2a00" stroke-width="6" paint-order="stroke">2027 HIGH ~3,578</text></g>
+            <g id="lo" opacity="0"><text id="loT" x="0" y="0" font-size="34" fill="#fff6dc" stroke="#3a2a00" stroke-width="6" paint-order="stroke">2027 LOW ~3,575</text></g>
+            <g id="brk" opacity="0"><circle id="brkDot" cx="0" cy="0" r="11" fill="#ffffff" filter="url(#gl)" /><rect id="brkR" x="0" y="0" width="300" height="70" rx="14" fill="#1fa8ff" /><text id="brkT" x="0" y="0" font-size="44" fill="#06200f" text-anchor="middle">~3,576</text></g>
+            <rect id="scan" x="88" y="620" width="5" height="820" fill="#ffffff" opacity="0" filter="url(#gl)" />
+          </svg>
+        </div>
+
+        <div id="tt1" class="blk" style="top:150px"><div class="t1 gold" style="top:0;font-size:120px">2027 · DAY 1</div><div id="tt1b" class="t1 redt" style="top:150px;font-size:116px;opacity:0">A FLAT LINE</div></div>
+        <div id="tt4" class="blk" style="top:175px"><div class="t1 wht" style="top:0;font-size:118px">HOLIDAY LINE</div><div class="t1 redt" style="top:150px;font-size:140px">NO VOLUME</div></div>
+        <div id="tt5" class="blk" style="top:110px"><div class="t1 org" style="top:0;font-size:116px">IT SAYS</div><div class="t1 wht" style="top:140px;font-size:110px">VERY LITTLE</div><div id="tt5b" class="t1 gold" style="top:272px;font-size:78px;opacity:0">MARKETS SHUT 01.01</div></div>
+
+        <div id="pC" class="full photo"><img src="assets/bn_04_pion_dyscyplina.jpg" alt="" /></div>
+        <div id="pF" class="full photo"><img src="assets/bn_05_pion_bitcoin.jpg" alt="" /></div>
+        <div id="pB" class="full photo"><img src="assets/bn_01_pion_dziennik.jpg" alt="" /></div>
+        <div id="pA" class="full photo" style="opacity:1"><img src="assets/d17_bike_promenade.jpg" alt="" /><div id="band"></div></div>
+        <div id="vig" class="full"></div>
+
+        <div id="hook" class="blk" style="top:190px;opacity:1"><div id="hk1" class="t1 gold" style="top:0;font-size:150px">FIRST CHART</div><div id="hk2" class="t1 wht" style="top:230px;font-size:104px">OF 2027 · GOLD</div></div>
+
+        <div id="cHexa" class="card" style="top:1010px;height:480px;border-color:var(--hx);box-shadow:0 0 44px rgba(255,110,200,.5),0 30px 90px rgba(0,0,0,.7),inset 0 0 60px rgba(255,110,200,.14)">
+          <div class="t1 pink" style="top:38px;font-size:112px">HEXA</div><div id="wave"></div>
+          <div id="hx1" class="t1 gold" style="top:250px;font-size:92px">2026 CLOSE ~3,576</div>
+          <div id="hx2" class="t1 wht" style="top:250px;font-size:100px;opacity:0">TODAY: ~$4 RANGE</div>
+          <div id="hx3" class="t1 org" style="top:236px;font-size:80px;opacity:0">BITCOIN · 24/7</div><div id="hx4" class="t1 gold" style="top:330px;font-size:100px;opacity:0">$<span id="hiNum">49,600</span></div>
+          <div class="sheen" id="sh1"></div>
+        </div>
+        <div id="cStep" class="card" style="top:960px;height:560px"><div class="t1 org" style="top:36px;font-size:136px">YOUR STEP</div><div id="st2" class="t1 gold" style="opacity:0;top:196px;font-size:84px">NO LEVELS FROM TODAY</div><div id="st3" class="t1 wht" style="opacity:0;top:316px;font-size:84px">WAIT FOR MONDAY</div><div id="st4" class="t1 wht" style="opacity:0;top:424px;font-size:84px">MARK ITS HIGH + LOW</div><div class="sheen" id="sh3"></div></div>
+
+        <div id="dim" class="full" style="background:rgba(4,10,18,.72);opacity:0"></div>
+        <div id="tom" class="blk" style="top:470px"><div id="tm1" class="t1 org" style="top:0;font-size:196px">TOMORROW</div><div id="tm2" class="t1 wht" style="top:240px;font-size:104px">FIRST WEEKEND OF 2027</div><div id="tm3" class="t1 wht" style="top:450px;font-size:54px;font-family:InterB,sans-serif;-webkit-text-stroke:2px #0a1a2a;letter-spacing:.04em">DAY 37 &nbsp;·&nbsp; @ERL.GREY83</div></div>
+
+        <div id="cap"></div>
+        <div id="disc">Educational only. Not financial advice.</div>
+        <div id="flash" class="full"></div>
+      </div>
+    </div>
+    <script>
+      const BARS = __BARS__, WORDS = __WORDS__, K = __K__;
+      const T = K.T, NS = "http://www.w3.org/2000/svg";
+      const $ = (s) => document.querySelector(s);
+      const el = (n, a, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+      // real XAU/USD 1h bars (Twelve Data), 31.12.2026 16:00 - 01.01.2027 15:00 UTC
+      const CX0 = 90, CX1 = 900, CY0 = 690, CY1 = 1410, PMIN = 3540, PMAX = 3600;
+      const py = (p) => CY1 - (p - PMIN) / (PMAX - PMIN) * (CY1 - CY0);
+      const bx = (i) => CX0 + (i + 0.5) * (CX1 - CX0) / BARS.length;
+      const xl = (i) => CX0 + i * (CX1 - CX0) / BARS.length;
+      const grid = $("#grid");
+      for (let p = 3550; p <= 3590; p += 10) {
+        el("line", { x1: CX0, x2: CX1, y1: py(p), y2: py(p), stroke: "#bfd8ee", "stroke-opacity": 0.22, "stroke-width": 1.5 }, grid);
+        el("text", { x: CX1 + 12, y: py(p) + 10, "font-size": 28, fill: "#e6f3fb", "fill-opacity": 0.9 }, grid).textContent = p.toLocaleString("en-US");
+      }
+      [[0, "2026"], [8, "2027"]].forEach(([i, n]) => {
+        if (i) el("line", { x1: xl(i), x2: xl(i), y1: CY0 - 40, y2: CY1, stroke: "#bfd8ee", "stroke-opacity": 0.5, "stroke-width": 2, "stroke-dasharray": "8 8" }, grid);
+        el("text", { x: xl(i) + 8, y: CY0 - 50, "font-size": 30, fill: "#5ce1ff" }, grid).textContent = n;
+      });
+      BARS.forEach((b, i) => { if (i % 3 === 0) el("text", { x: bx(i) - 22, y: CY1 + 46, "font-size": 28, fill: "#eff8ff" }, grid).textContent = b[0] + ":00"; });
+      const cw = (CX1 - CX0) / BARS.length * 0.62, cg = $("#candles"), cs = [];
+      BARS.forEach((b, i) => {
+        const o = b[1], h = b[2], l = b[3], c = b[4], col = c >= o ? "#3ce68c" : "#ff465a", x = bx(i);
+        const g = el("g", { opacity: 0 }, cg);
+        el("line", { x1: x, x2: x, y1: py(h), y2: py(l), stroke: col, "stroke-width": 3 }, g);
+        el("rect", { x: x - cw / 2, y: py(Math.max(o, c)), width: cw, height: Math.max(3, py(Math.min(o, c)) - py(Math.max(o, c))), fill: col }, g);
+        cs.push(g);
+      });
+      let ah = -1, al = 1e9; for (let i = 8; i < BARS.length; i++) { ah = Math.max(ah, BARS[i][2]); al = Math.min(al, BARS[i][3]); }
+      const iB = BARS.length - 1, bh = BARS[iB][4];
+      const bR = $("#boxR"); bR.setAttribute("x", xl(8) + 2); bR.setAttribute("width", xl(BARS.length) - xl(8) - 4); bR.setAttribute("y", py(ah)); bR.setAttribute("height", py(al) - py(ah));
+      ["#hiL", "#loL"].forEach((s, k) => { const y = py(k ? al : ah); $(s).setAttribute("x1", xl(0)); $(s).setAttribute("y1", y); $(s).setAttribute("y2", y); });
+      $("#hiT").setAttribute("x", xl(8) + 8); $("#hiT").setAttribute("y", py(ah) - 16);
+      $("#loT").setAttribute("x", xl(8) + 8); $("#loT").setAttribute("y", py(al) + 46);
+      const kx = bx(iB), ky = py(bh);
+      $("#brkDot").setAttribute("cx", kx); $("#brkDot").setAttribute("cy", ky);
+      $("#brkR").setAttribute("x", kx - 330); $("#brkR").setAttribute("y", ky - 50); $("#brkT").setAttribute("x", kx - 180); $("#brkT").setAttribute("y", ky + 2);
+      let seed = 37; const rnd = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296;
+      const dots = $("#dots"), dotEls = [];
+      for (let i = 0; i < 46; i++) {
+        const d = document.createElement("div"), r = 2 + rnd() * 4; d.className = "dot";
+        d.style.cssText = `left:${(rnd() * 1080).toFixed(0)}px;top:${(200 + rnd() * 1900).toFixed(0)}px;width:${r.toFixed(1)}px;height:${r.toFixed(1)}px;opacity:${(0.35 + rnd() * 0.55).toFixed(2)}`;
+        dots.appendChild(d); dotEls.push([d, 500 + rnd() * 900]);
+      }
+      const wave = $("#wave"), wv = [];
+      for (let i = 0; i < 13; i++) { const b = document.createElement("i"); b.style.left = 330 + i * 24 + "px"; wave.appendChild(b); wv.push(b); }
+      const cap = $("#cap"), groups = [];
+      for (let g0 = 0; g0 < WORDS.length; g0 += 3) {
+        const grp = WORDS.slice(g0, g0 + 3), d = document.createElement("div"); d.className = "cg";
+        const spans = grp.map((w) => { const s = document.createElement("span"); s.textContent = w[2]; d.appendChild(s); return s; });
+        cap.appendChild(d); groups.push([d, grp, spans]);
+      }
+
+      const tl = gsap.timeline({ paused: true });
+      const _ft = tl.fromTo.bind(tl); tl.fromTo = (t, f, v, p) => _ft(t, f, Object.assign({ immediateRender: false }, v), p);
+      const show = (s, t, d = 0.22) => tl.to(s, { opacity: 1, duration: d, ease: "power2.out" }, t);
+      const hide = (s, t, d = 0.18) => tl.to(s, { opacity: 0, duration: d, ease: "power2.in" }, t);
+      const pop = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 46, scale: o.s ?? 0.86 }, { opacity: 1, y: 0, scale: 1, duration: o.d ?? 0.42, ease: "back.out(1.9)" }, t);
+      const kb = (s, t0, t1, z0, z1, dx = 0) => tl.fromTo(s + " img", { scale: z0, x: 0 }, { scale: z1, x: dx, duration: t1 - t0, ease: "none" }, t0);
+      const sheen = (s, t) => tl.fromTo(s, { x: -260, opacity: 1 }, { x: 1100, opacity: 1, duration: 0.7, ease: "power1.inOut" }, t).set(s, { opacity: 0 }, t + 0.72);
+      const cut = (t) => tl.fromTo("#flash", { opacity: 0.32 }, { opacity: 0, duration: 0.22, ease: "power2.out" }, t);
+
+      tl.fromTo("#bg1 img", { scale: 1.0 }, { scale: 1.16, duration: T, ease: "none" }, 0);
+      tl.fromTo("#bg2 img", { scale: 1.0 }, { scale: 1.16, duration: T, ease: "none" }, 0);
+      dotEls.forEach(([d, dist]) => tl.fromTo(d, { y: 0 }, { y: -dist, duration: T, ease: "none" }, 0));
+
+      // S1 hook: boss looks at camera, title on screen at frame 0
+      const A = K.av1;
+      kb("#pA", 0, A + 0.25, 1.0, 1.1);
+      tl.fromTo("#hk1", { scale: 1.14 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+      tl.fromTo("#hk2", { y: 36, scale: 0.94 }, { y: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 0);
+      tl.fromTo("#hook", { scale: 1 }, { scale: 1.05, duration: A, ease: "none" }, 0.5);
+
+      // S2 chart draws bar by bar, the Asia box appears
+      hide("#hook", A - 0.14, 0.14); hide("#pA", A - 0.02, 0.2); cut(A);
+      tl.fromTo("#chartWrap", { opacity: 0, scale: 0.9, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "power3.out" }, A - 0.02);
+      const span = Math.max(1.6, K.t_h - A - 0.3), n = cs.length;
+      cs.forEach((g, i) => tl.fromTo(g, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, A + 0.1 + i * (span * 0.85 / n)));
+      tl.fromTo("#scan", { opacity: 0.85, x: 0 }, { opacity: 0.85, x: 810, duration: span * 0.85, ease: "none" }, A + 0.1).set("#scan", { opacity: 0 }, A + 0.1 + span * 0.85);
+      tl.fromTo("#box", { opacity: 0 }, { opacity: 1, duration: 0.3 }, A + 0.5);
+      pop("#tt1", A + 0.05); tl.fromTo("#tt1b", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, K.k_ny);
+
+      // S3 Hexa
+      const H1 = K.t_h, H2 = K.t_2;
+      hide("#tt1", H1 - 0.14, 0.14); hide("#chartWrap", H1 - 0.02, 0.2); cut(H1); show("#pB", H1 - 0.04, 0.2); kb("#pB", H1 - 0.04, K.k_once + 0.2, 1.0, 1.22, -60);
+      pop("#cHexa", H1 + 0.05, { y: 90 });
+      wv.forEach((b, i) => tl.fromTo(b, { scaleY: 0.25 + ((i * 7) % 5) * 0.1 }, { scaleY: 1 - ((i * 3) % 4) * 0.15, duration: 0.16 + (i % 3) * 0.05, repeat: Math.max(1, Math.ceil((H2 - H1) / 0.2)), yoyo: true, ease: "sine.inOut" }, H1 + 0.1));
+      hide("#hx1", K.k_lon - 0.1, 0.12); pop("#hx2", K.k_lon, { y: -30, d: 0.32 }); sheen("#sh1", K.k_lon + 0.3);
+      const HF = K.k_once - 0.1; cut(HF); show("#pF", HF - 0.04, 0.2); kb("#pF", HF - 0.04, H2 + 0.2, 1.0, 1.2, 40); tl.set("#pB", { opacity: 0 }, HF + 0.2);
+      hide("#hx2", HF - 0.1, 0.12); pop("#hx3", HF + 0.02, { y: 20, d: 0.3 }); pop("#hx4", K.k_pushed - 0.2, { y: 20, d: 0.3 });
+      const vn = { v: 49600 }, hiNum = $("#hiNum");
+      tl.fromTo(vn, { v: 49600 }, { v: 49050, duration: 0.9, ease: "power2.out", onUpdate: () => { hiNum.textContent = Math.round(vn.v).toLocaleString("en-US"); } }, K.k_pushed);
+
+      // S4 chart again: box lines extend, break marked
+      hide("#cHexa", H2 - 0.14, 0.14); hide("#pF", H2 - 0.02, 0.2); cut(H2);
+      tl.set(cs, { opacity: 1, y: 0 }, H2 - 0.05); tl.set("#box", { opacity: 1 }, H2 - 0.05);
+      tl.fromTo("#chartWrap", { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }, H2 - 0.02);
+      tl.fromTo("#clipHiR", { attr: { width: 0 } }, { attr: { width: 830 }, duration: 0.6, ease: "power2.out" }, H2 + 0.1);
+      pop("#hi", H2 + 0.2, { y: 20, d: 0.3 }); pop("#lo", H2 + 0.45, { y: -20, d: 0.3 });
+      tl.fromTo("#brk", { opacity: 0, scale: 0.8, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, H2 + 0.85);
+      pop("#tt4", H2 + 0.02); tl.to("#bg2", { opacity: 1, duration: 0.5 }, H2);
+      const L1 = K.k_breaks;
+      hide("#tt4", L1 - 0.12, 0.12); pop("#tt5", L1); tl.fromTo("#tt5b", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, K.k_thin - 0.3);
+      tl.fromTo("#chartWrap", { scale: 1.0 }, { scale: 1.07, y: -20, duration: K.k_step - H2, ease: "none" }, H2 + 0.45);
+
+      // S5 your step
+      const Y1 = K.k_step;
+      hide("#tt5", Y1 - 0.14, 0.14); hide("#chartWrap", Y1 - 0.02, 0.2); cut(Y1);
+      show("#pC", Y1 - 0.04, 0.2); kb("#pC", Y1 - 0.04, K.k_tom + 0.2, 1.0, 1.34, -90); tl.fromTo("#cStep", { y: 0 }, { y: -70, duration: K.k_tom - Y1 - 0.5, ease: "none" }, Y1 + 0.5);
+      pop("#cStep", Y1 + 0.04, { y: 90 });
+      tl.fromTo("#st2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, K.k_mark - 0.05);
+      tl.fromTo("#st3", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, K.k_london - 0.2);
+      tl.fromTo("#st4", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, K.k_close - 0.3);
+      sheen("#sh3", K.k_close + 0.4);
+
+      // S6 tomorrow
+      const E1 = K.k_tom;
+      hide("#cStep", E1 - 0.14, 0.14); hide("#pC", E1 - 0.02, 0.22); cut(E1);
+      tl.to("#dim", { opacity: 1, duration: 0.3 }, E1);
+      tl.fromTo("#tom", { opacity: 0 }, { opacity: 1, duration: 0.15 }, E1);
+      tl.fromTo("#tm1", { scale: 1.4, y: -40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, E1);
+      tl.fromTo("#tm2", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.8)" }, E1 + 0.4);
+      tl.fromTo("#tm3", { opacity: 0 }, { opacity: 1, duration: 0.4 }, E1 + 0.8);
+      tl.fromTo("#tom", { scale: 1 }, { scale: 1.12, duration: Math.max(0.5, T - E1 - 0.1), ease: "none" }, E1 + 0.1);
+
+      groups.forEach(([d, grp, spans], gi) => {
+        const t0 = grp[0][0], next = groups[gi + 1] ? groups[gi + 1][1][0][0] : T, t1 = Math.min(grp[grp.length - 1][1] + 0.6, next);
+        tl.set(d, { opacity: 1 }, Math.max(0, t0 - 0.02)); tl.set(d, { opacity: 0 }, t1 - 0.02);
+        grp.forEach((w, j) => {
+          const col = w[3] ? "#ff6ec8" : "#5ce1ff";
+          tl.set(spans[j], { color: col }, w[0]);
+          tl.fromTo(spans[j], { scale: 1.22 }, { scale: 1, duration: 0.16, ease: "power2.out" }, w[0]);
+          if (j < grp.length - 1) tl.set(spans[j], { color: "#ffffff" }, grp[j + 1][0]);
+        });
+      });
+      tl.set({}, {}, T);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

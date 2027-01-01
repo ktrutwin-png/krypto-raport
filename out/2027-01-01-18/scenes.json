@@ -1,0 +1,85 @@
+{
+ "date": "01.01.2027",
+ "day": 37,
+ "format": "18:00 '20 s - jeden temat, uczymy' (tools/reel/README.md; szablon 2027 obowiazuje od 2.01) - pt: swieto, brak danych z USA -> pierwszy wykres 2027 (plaska linia); HyperFrames (tools/hf18); tytul serii w opisie 'The Trader's Diary · Day 37'",
+ "style": "news",
+ "mood": "calm",
+ "handle": "@erl.grey83",
+ "palette": "pt niebieski #1FA8FF / #5CE1FF (tools/raport/paleta_dnia.py)",
+ "voice": {
+  "lektor": "edge-tts en-US-ChristopherNeural +0% -14Hz (tools/reel/lektor.py, chmura)",
+  "hexa": "edge-tts en-GB-SoniaNeural -10% (1 kwestia)"
+ },
+ "music": "tools/reel/music.py 42.3 calm, miks wg README 5b",
+ "renderer": "HyperFrames 0.10.79 (hf_wzor.html + hf_build.py), Enso tools/znak/enso_znak.py",
+ "ticker": "XAU ~$3,576 (flat, ~$4 range 01.01 UTC) · BTC ~$49,050 (-1.1/-1.2%) · ETH ~$1,614 (+0.3/+0.4%) · XRP ~$0.747 (+0.3/+0.5%) · F&G 14",
+ "zrodla": [
+  "Twelve Data XAU/USD 1h (czas Twelve Data +11 h przesuniety na UTC)",
+  "CoinGecko (BTC/ETH/XRP, XAUT 3,561 / PAXG 3,552 ~+0.1%)",
+  "CoinMarketCap quotes + global metrics (F&G 14)",
+  "WebSearch: US markets closed 1 Jan (coinpedia.org, kalkine.com)"
+ ],
+ "lines": [
+  {
+   "kto": "lektor",
+   "tekst": "The first gold chart of twenty twenty-seven is almost a flat line. Here's why that matters."
+  },
+  {
+   "kto": "hexa",
+   "tekst": "Gold closed twenty twenty-six near thirty-five seventy-six. Today it moved about four dollars, because most markets are shut for New Year's Day. Bitcoin never closes. It's near forty-nine thousand, down about one percent."
+  },
+  {
+   "kto": "lektor",
+   "tekst": "A holiday line has almost no volume behind it, so it says very little. Your step: don't draw levels from today's candles. Wait for Monday's first full session, then mark its high and low. Tomorrow: the first weekend of twenty twenty-seven."
+  }
+ ],
+ "scenes": [
+  {
+   "t": "hook",
+   "img": "tools/avatar/bank/d17_bike_promenade.jpg",
+   "opis": "szef na rowerze nad woda o mglistym poranku, patrzy w kamere",
+   "licencja": "wlasne (FLUX.2, bank)"
+  },
+  {
+   "t": "wykres",
+   "img": "bank_nocny 20270101_pt_18_07_pion_wykres (tlo rozmyte)",
+   "opis": "XAU 1h 31.12 16:00 - 01.01 15:00 UTC, pudelko 2027 3,575-3,578",
+   "licencja": "wlasne (fabryka nocna)"
+  },
+  {
+   "t": "hexa",
+   "img": "bank_nocny 20270101_pt_18_01_pion_dziennik",
+   "opis": "lampka i notes na biurku",
+   "licencja": "wlasne"
+  },
+  {
+   "t": "hexa_btc",
+   "img": "bank_nocny 20270101_pt_18_05_pion_bitcoin",
+   "opis": "moneta BTC w deszczu",
+   "licencja": "wlasne"
+  },
+  {
+   "t": "lekcja",
+   "img": "bank_nocny 20270101_pt_18_06_pion_poziomy (tlo rozmyte)",
+   "opis": "wykres ponownie, linie high/low",
+   "licencja": "wlasne"
+  },
+  {
+   "t": "krok",
+   "img": "bank_nocny 20270101_pt_18_04_pion_dyscyplina",
+   "opis": "zloty krol szachowy",
+   "licencja": "wlasne"
+  },
+  {
+   "t": "jutro",
+   "img": "-",
+   "opis": "TOMORROW: FIRST WEEKEND OF 2027 · DAY 37"
+  }
+ ],
+ "end": {
+  "a": "Day 37.<br>Freedom is built daily.",
+  "b": "ERL.GREY83",
+  "c": "Follow the journey"
+ },
+ "duration_s": 41.26
+}
