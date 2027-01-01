@@ -78,3 +78,5 @@ Wszystkie klucze szefa: C:\Hexa\sejf\ na serwerze, spis w SPIS.md (bez wartości
 - Brak nowych darmowych umiejętności/konektorów z realnym zadaniem dla obecnego składu – lista sesji bez zmian względem 20.12 (nowe w niej konektory: płatne/konto albo dublują Windsor/Metricool/CoinGecko); nie przydzielone (zasada „mało, ale najlepsze”).
 - Metoda (bez instalacji): czytanie serwera zbiorczo (jedno wywołanie PowerShell `Get-Content -Tail` / read_multiple_files) – oszczędza limit Desktop Commandera (80% zużyte 24.12) | 🔧 Mechanik (L20), 🔍 Inspektor | 27.12.2026
 - WebSearch 27.12 (Instagram Reels, MT5 Live Update): wątek MQL5 457195 „Disabling MT5 liveupdates” potwierdza /skipupdate (już w L18 Mechanika, czeka na „wdróż” Z089/Z094); nowości IG bez darmowego narzędzia z realnym zyskiem – 0 propozycji DO RAPORTU.
+- Openverse (WordPress, MIT) | zdjęcia i dźwięki z otwartą licencją (CC0/PDM/CC BY) z podpisem autora; skrypt `C:\Hexa\narzedzia\openverse.py` (uruchamiać na serwerze) | Reżyser, karuzela 10:00, film 18:00 | ✅ DZIAŁA 1.01.2027
+- Earshot (MIT) | efekty dźwiękowe z opisu słowami, CPU; gotowe w tools/szablon2027/sfx | film 18:00 | ✅ DZIAŁA 1.01.2027

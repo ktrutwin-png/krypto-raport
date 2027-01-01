@@ -934,3 +934,4 @@ UPDATE: 2027-01-01 03:3x roj/strona – reports/roj_status.json: tylko wpis Opie
 2027-01-01 12:03 | Claude (z szefem) | UPDATE: karuzela 10:00 od 2.01.2027 = 4 newsy w stylu premium zloto z tlem pasujacym do tematu + slajd 5 OUR WATCHLIST (tylko ceny); wzor tools/szablon2027/karuzela_wzor | ok
 2027-01-01 12:13 | Claude (z szefem) | UPDATE: film 18:00 od 2.01.2027 – hook i zakonczenie w stylu premium zloto na tle tematu, srodek (wykres/kontekst/lekcja) czysty; wzor tools/szablon2027/reel_wzor_zloty_hook.html; pomiar skip rate 2–8.01 | ok
 2027-01-01 14:27 | Claude (z szefem) | UPDATE: film 18:00 – efekty dzwiekowe Earshot (tools/szablon2027/sfx, rozstaw w README); od pon 4.01 film 18:00 w 2 wersjach hooka jako Trial Reels (SS_PERFORMANCE), pomiar w test_18_krotkie.md | ok
+2027-01-01 14:30 | Claude (z szefem) | UPDATE: Openverse (zdjecia miejsc + prawdziwe dzwieki CC0/CC BY z podpisem) – C:\Hexa\narzedzia\openverse.py; Earshot w narzedzia.md | ok

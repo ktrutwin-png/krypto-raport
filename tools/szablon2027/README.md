@@ -55,3 +55,9 @@ Wzór: tools/szablon2027/infografika_fed_wzor.html (Fed 9.12.2026). 1080×1350. 
 - Następnego dnia ok. 17:00: z Windsor (media_views, media_reach, media_reel_skip_rate, media_reel_avg_watch_time) dopisz obie wersje do reports/test_18_krotkie.md (kolumna „hook A / hook B”). W niedzielę jedna linia DO RAPORTU: który typ hooka wygrywa (pytanie / liczba / kontrast / news).
 - Limit: Instagram ma osobny dzienny limit trial reels. Gdy publikacja jako trial odmówi – opublikuj wersję A normalnie i zapisz to w dzienniku.
 - Karuzela 10:00 idzie normalnie (nie jako trial), żeby profil był aktywny dla obserwujących.
+
+## Prawdziwe zdjęcia miejsc i nagrania dźwięków – Openverse (szef 1.01.2027)
+- Na SERWERZE (z chmury API daje 429): `python C:\Hexa\narzedzia\openverse.py obraz "federal reserve building" 5` albo `... dzwiek "whoosh" 5`. Pliki + `.txt` z podpisem w `C:\Hexa\generatory\openverse\`.
+- Licencje: obrazy CC0 / PDM / CC BY, dźwięki CC0 / PDM. **CC BY = podpis obowiązkowy** na grafice lub w opisie: „Photo: <autor>, CC BY 2.0 (Openverse)”.
+- Tylko budynki, miejsca, rzeczy i dźwięki. **Nigdy zdjęć prawdziwych osób.** Obejrzyj każdy plik przed użyciem (część wyników to ilustracje, nie zdjęcia).
+- Prawdziwe zdjęcie budynku (np. Fed, Kapitol) ma pierwszeństwo przed tłem z AI – wtedy na dole „Photo: …” zamiast „Image: AI illustration”. Prawdziwe nagrania whoosh/kasy (freesound CC0) można mieszać z Earshot.
