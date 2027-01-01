@@ -42,3 +42,16 @@ Wzór: tools/szablon2027/karuzela_wzor/ (k.html + shot.js, gotowe slajd1–5.jpg
 Wzór: tools/szablon2027/infografika_fed_wzor.html (Fed 9.12.2026). 1080×1350. Tło: ilustracja AI budynku/instytucji (Fed, Biały Dom, mennica) z generatora na serwerze (`hexa_gen.py obraz "..." 9:16`), bez ludzi i bez napisów. Na górze Ensō + @erl.grey83, wielki złoty tytuł, kluczowa liczba w złotej ramce, 3 fakty z liczbami, „What's next” bez prognoz ceny, źródło + „Image: AI illustration” + NOT INVESTMENT ADVICE. Tylko potwierdzone fakty z oficjalnego źródła.
 
 - Szef 1.01.2027: znak Ensō zawsze BEZ napisu „ENSŌ” obok – sam znaczek.
+
+## Efekty dźwiękowe (szef 1.01.2027: „tak, rób”) – Earshot (MIT, darmowy, CPU)
+- Instalacja (chmura lub serwer): `pip install --break-system-packages "earshot @ git+https://github.com/Leonxlnx/earshot"`; dźwięk: `earshot make "<opis>" -o plik.wav`. Gotowe pliki w `tools/szablon2027/sfx/` (whoosh, whoosh_deep, hit, tick, ding, coin) – można używać bez instalacji.
+- Rozstaw w filmie 18:00 (wzór: reel_zloty_hook.mp4): `hit` przy złotej ramce hooka (~0,33 s, g 0.55); `whoosh` 0,15 s PRZED każdą zmianą sceny (g 0.45); `whoosh_deep` pod rysowanie wykresu (g 0.22); `tick` co 0,16 s przy liczniku (g 0.25, max 7); `ding` gdy wskakują karty (g 0.18); `hit` cichszy (0.35) na scenę YOUR CALL.
+- Miks: ścieżka SFX jako 3. wejście amix obok lektora i muzyki (volume 0.9), dalej loudnorm I=−12.5 jak wyżej. Efekt nigdy nie zagłusza słowa: nie kładź hit/ding na pierwsze słowo zdania.
+
+## Trial Reels – test hooków na obcych (szef 1.01.2027: „tak, rób”), od pon 4.01.2027
+- Windsor `instagram_create_video_post` z `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}` – Reel widzą najpierw tylko nieobserwujący; Instagram sam udostępnia go obserwującym, jeśli się sprawdzi.
+- Film 18:00 = **2 wersje** różniące się TYLKO hookiem (0–4 s: inny nagłówek / inna liczba / inne pierwsze zdanie lektora), reszta identyczna. Obie jako Trial Reels o 18:00 i 18:05. Opis ten sam.
+- `is_ai_generated: true`, gdy w filmie jest tło z generatora AI (etykieta „AI info” – uczciwie wobec widza).
+- Następnego dnia ok. 17:00: z Windsor (media_views, media_reach, media_reel_skip_rate, media_reel_avg_watch_time) dopisz obie wersje do reports/test_18_krotkie.md (kolumna „hook A / hook B”). W niedzielę jedna linia DO RAPORTU: który typ hooka wygrywa (pytanie / liczba / kontrast / news).
+- Limit: Instagram ma osobny dzienny limit trial reels. Gdy publikacja jako trial odmówi – opublikuj wersję A normalnie i zapisz to w dzienniku.
+- Karuzela 10:00 idzie normalnie (nie jako trial), żeby profil był aktywny dla obserwujących.
