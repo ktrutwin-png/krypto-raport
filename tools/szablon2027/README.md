@@ -17,11 +17,12 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 - **Bez postaci AI szefa i bez scen AI za danymi.** Tło = nasz prawdziwy wykres / liczba. Zdjęcia prawdziwych polityków: tylko oficjalne, wolne od praw (Biały Dom, UE, Wikimedia z licencją) i tylko gdy szef je dostarczy; nigdy generowane sceny z prawdziwymi osobami. Budynki instytucji (Fed, Biały Dom, mennica) w tle karty newsa – dozwolone.
 
 ## Budowa filmu 18:00 (20–28 s, 1080×1920, 30 fps)
-1. 0–4 s HOOK „duży napis”: 2 linie WIELKIMI + kluczowa liczba/fraza w złotej ramce + zmiana % pod spodem; wykres dnia w tle (poświata). Lektor od 0,25 s.
+1. 0–4 s HOOK w stylu „premium złoto” (szef 1.01.2027: „takie grafiki chciałbym mieć też w filmach”): tło pasujące do tematu z generatora (jak w karuzeli 10:00; powolny najazd 6%), znacznik daty/tematu, nagłówek WIELKIMI złotym gradientem (max 2 linie, ~112 px), kluczowa liczba w złotej ramce. Ta klatka = okładka Reela. Lektor od 0,25 s. Wzór: reel_wzor_zloty_hook.html / reel_zloty_hook.mp4.
 2. WYKRES: prawdziwe dane (CoinGecko / Twelve Data / MT5), linia rysuje się ~2,5 s, potem etykiety High / Low / Now.
 3. KONTEKST: jedna duża liczba (licznik) + 2 karty.
 4. WHY IT MATTERS / lekcja: nagłówek + złota ramka + 2 punkty (jedna lekcja, jeden krok dla widza).
-5. YOUR CALL: pytanie bez odpowiedzi (R19) + ▲ Yes / ▼ No + @erl.grey83 „One market fact a day. No hype.”
+5. YOUR CALL – znowu „premium złoto”: rozmyte tło tematu, pytanie złotym gradientem (R19) + ▲ Yes / ▼ No + znak Ensō + @erl.grey83 „One market fact a day. No hype.” Sceny 2–4 (wykres, kontekst, lekcja) ZOSTAJĄ na czystym ciemnym tle – czytelność danych.
+- Pomiar: przez pierwszy tydzień (2–8.01.2027) w reports/test_18_krotkie.md skip rate (3 s), średni czas oglądania i wyświetlenia każdego filmu – porównanie z grudniem (skip 70–100%).
 - Napisy: całe zdania, najwyżej 2 linie, **liczby cyframi** ($49,534, nie „forty-nine…”), strefa y 1420–1600 px, prawy margines 190 px (ikony IG).
 - Rotacja tematów 18:00 z tools/reel/README.md zostaje; zmienia się wygląd, głos i budowa.
 - Muzyka: `python tools/reel/music.py <T+0.6> calm`, pod lektorem ok. −16 dB, fade out 1,8 s; całość loudnorm −14 LUFS.
