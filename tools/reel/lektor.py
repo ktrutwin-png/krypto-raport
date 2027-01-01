@@ -15,6 +15,10 @@ def main():
     a.add_argument("--pitch", default=os.environ.get("LEKTOR_PITCH", "+0Hz"))
     a.add_argument("-t", default=None)
     o, _ = a.parse_known_args()
+    # szef 1.01.2027: "w nowym filmie dalej jest stary glos" -> JEDEN glos WSZEDZIE, bez wyjatkow z env/argumentow
+    if o.glos != "en-US-AndrewNeural" or o.rate != "+4%" or o.pitch != "+0Hz":
+        print(f"lektor: zamiast {o.glos} {o.rate} {o.pitch} uzywam en-US-AndrewNeural +4% (szef 1.01.2027)", file=sys.stderr)
+    o.glos, o.rate, o.pitch = "en-US-AndrewNeural", "+4%", "+0Hz"
     txt = (o.t if o.t is not None else sys.stdin.buffer.read().decode("utf-8")).strip()
     try:
         # w chmurze (proxy z wlasnym CA): certifi musi widziec CA proxy, inaczej SSL CERTIFICATE_VERIFY_FAILED
