@@ -21,7 +21,7 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 2. WYKRES: prawdziwe dane (CoinGecko / Twelve Data / MT5), linia rysuje się ~2,5 s, potem etykiety High / Low / Now.
 3. KONTEKST: jedna duża liczba (licznik) + 2 karty.
 4. WHY IT MATTERS / lekcja: nagłówek + złota ramka + 2 punkty (jedna lekcja, jeden krok dla widza).
-5. YOUR CALL – znowu „premium złoto”: rozmyte tło tematu, pytanie złotym gradientem (R19) + ▲ Yes / ▼ No + znak Ensō + @erl.grey83 „One market fact a day. No hype.” Sceny 2–4 (wykres, kontekst, lekcja) ZOSTAJĄ na czystym ciemnym tle – czytelność danych.
+5. YOUR CALL – znowu „premium złoto”: rozmyte tło tematu, pytanie złotym gradientem (R19) + ▲ Yes / ▼ No + znak Ensō + @erl.grey83 „One market fact a day. No hype.” **Sceny 2–4 też mają bogate tło tematu** (szef 1.01.2027: „wcześniej było bardziej kolorowe… cofnęliśmy się” – patrz niżej).
 - Pomiar: przez pierwszy tydzień (2–8.01.2027) w reports/test_18_krotkie.md skip rate (3 s), średni czas oglądania i wyświetlenia każdego filmu – porównanie z grudniem (skip 70–100%).
 - Napisy: całe zdania, najwyżej 2 linie, **liczby cyframi** ($49,534, nie „forty-nine…”), strefa y 1420–1600 px, prawy margines 190 px (ikony IG).
 - Rotacja tematów 18:00 z tools/reel/README.md zostaje; zmienia się wygląd, głos i budowa.
@@ -61,3 +61,12 @@ Wzór: tools/szablon2027/infografika_fed_wzor.html (Fed 9.12.2026). 1080×1350. 
 - Licencje: obrazy CC0 / PDM / CC BY, dźwięki CC0 / PDM. **CC BY = podpis obowiązkowy** na grafice lub w opisie: „Photo: <autor>, CC BY 2.0 (Openverse)”.
 - Tylko budynki, miejsca, rzeczy i dźwięki. **Nigdy zdjęć prawdziwych osób.** Obejrzyj każdy plik przed użyciem (część wyników to ilustracje, nie zdjęcia).
 - Prawdziwe zdjęcie budynku (np. Fed, Kapitol) ma pierwszeństwo przed tłem z AI – wtedy na dole „Photo: …” zamiast „Image: AI illustration”. Prawdziwe nagrania whoosh/kasy (freesound CC0) można mieszać z Earshot.
+
+
+## >>> WYGLĄD FILMU 18:00 – WERSJA OSTATECZNA (szef 1.01.2027 po obejrzeniu raportów z 5, 12 i 15.12) <<<
+Wzór: `reel_wzor_polaczony.html` / `reel_polaczony.mp4`. Ma pierwszeństwo przed „czystym ciemnym tłem” wyżej.
+- **Każda scena** ma filmowe, dopracowane tło pasujące do treści, jak w grudniowych raportach (czerwone świece/miasto przy spadku, zegar strachu przy Fear & Greed, sztabka przy złocie, klepsydra przy lekcji cierpliwości). Źródła w kolejności: bank nocny `C:\Hexa\generatory\bank_nocny` (dzień tygodnia, kolor), prawdziwe zdjęcie z Openverse (miejsca), generator `hexa_gen.py`. Obejrzyj każde: pseudo-litery, cyfry, zły symbol, inny temat = odrzuć.
+- Na tle: przyciemnienie gradientem (góra i dół ciemniejsze), powolny najazd 5%. Wykres w **szklanym panelu** (półprzezroczysty, rozmycie), karty półprzezroczyste – tło ma prześwitywać.
+- **Pasek cen** (ticker) przewijany na dole, nad źródłem: nasze coiny + złoto + Fear & Greed – jak w grudniu.
+- Nagłówki scen złotym gradientem WIELKIMI (jak hook), liczby cyframi, napisy pełnymi zdaniami.
+- Bez postaci AI szefa. Jedna liczba w całym filmie = jedna wartość (hook i scena kontekstu z tej samej chwili).
