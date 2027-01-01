@@ -65,8 +65,17 @@ Wzór: tools/szablon2027/infografika_fed_wzor.html (Fed 9.12.2026). 1080×1350. 
 
 ## >>> WYGLĄD FILMU 18:00 – WERSJA OSTATECZNA (szef 1.01.2027 po obejrzeniu raportów z 5, 12 i 15.12) <<<
 Wzór: `reel_wzor_polaczony.html` / `reel_polaczony.mp4`. Ma pierwszeństwo przed „czystym ciemnym tłem” wyżej.
-- **Każda scena** ma filmowe, dopracowane tło pasujące do treści, jak w grudniowych raportach (czerwone świece/miasto przy spadku, zegar strachu przy Fear & Greed, sztabka przy złocie, klepsydra przy lekcji cierpliwości). Źródła w kolejności: bank nocny `C:\Hexa\generatory\bank_nocny` (dzień tygodnia, kolor), prawdziwe zdjęcie z Openverse (miejsca), generator `hexa_gen.py`. Obejrzyj każde: pseudo-litery, cyfry, zły symbol, inny temat = odrzuć.
+- **Każda scena** ma filmowe, dopracowane tło pasujące do treści, jak w grudniowych raportach (czerwone świece/miasto przy spadku, zegar strachu przy Fear & Greed, sztabka przy złocie, klepsydra przy lekcji cierpliwości). Źródła w kolejności: **biblioteka tematów** w banku nocnym (patrz sekcja „Biblioteka teł” niżej), prawdziwe zdjęcie z Openverse (miejsca), generator `hexa_gen.py`. Obejrzyj każde: pseudo-litery, cyfry, zły symbol, inny temat = odrzuć.
 - Na tle: przyciemnienie gradientem (góra i dół ciemniejsze), powolny najazd 5%. Wykres w **szklanym panelu** (półprzezroczysty, rozmycie), karty półprzezroczyste – tło ma prześwitywać.
 - **Pasek cen** (ticker) przewijany na dole, nad źródłem: nasze coiny + złoto + Fear & Greed – jak w grudniu.
 - Nagłówki scen złotym gradientem, DM Serif Display Italic (jak hook), liczby cyframi, napisy pełnymi zdaniami.
 - Bez postaci AI szefa. Jedna liczba w całym filmie = jedna wartość (hook i scena kontekstu z tej samej chwili).
+
+
+## Biblioteka teł – fabryka weekendowa w stylu Szablonu 2027 (szef 1.01.2027: „generujesz zawsze na weekend obrazy… zgodnie z tymi nowymi grafikami”)
+- Fabryka (`C:\Hexa\generatory\fabryka_nocna.py`, zadanie Windows „Hexa Nocna Fabryka”, sobota 01:30 → niedziela 22:00, lokalny generator bez limitów) **nie robi już planu na daty ani „koloru dnia”**. Buduje bibliotekę tematów: 40 teł do newsów (Fed, Kapitol, Biały Dom, UE, EBC, Wall Street, bitcoin neutralnie / spadek / wzrost, altcoiny, złoto, srebro, dolar, ropa, ETF, wieloryby, hack, regulacje…), 7 teł do filmu (wykres czerwony / zielony / neutralny, strach, chciwość, pytanie) i 20 przenośni do lekcji. Co weekend dochodzi kolejny wariant każdego tematu w innym świetle (max 4).
+- Styl: „premium złoto” – granatowo-czarne cienie + ciepłe złote światło; spadek czerwony, wzrost zielony. **Temat w górnej połowie kadru, dół ciemny** (pod napisy karuzeli i filmu).
+- **Jak wybrać tło:** przeczytaj na serwerze `C:\Hexa\generatory\bank_nocny\INDEKS_2027.txt` (temat → kiedy użyć → pliki `s27_<kategoria>_<temat>_v<N>.jpg`). Dobierz do treści, OBEJRZYJ (pseudo-litery, cyfry, zły symbol, ludzie = inny wariant albo inne źródło). Po użyciu dopisz linię do `C:\Hexa\generatory\bank_nocny\uzycia_2027.log`: `RRRR-MM-DD | 10 albo 18 | plik`. Nie bierz pliku użytego w ostatnich 7 dniach, jeśli jest inny wariant. Plików NIE przenoś do `uzyte`.
+- Kolejność źródeł tła (karuzela i film): 1) prawdziwe zdjęcie budynku z Openverse, gdy news dotyczy konkretnej instytucji; 2) biblioteka `s27_*`; 3) generator na żądanie `hexa_gen.py`; 4) gotowe tła ze wzorów w tools/szablon2027/.
+- Stare pliki z datą w nazwie (`RRRRMMDD_dzien_…`) to dawny styl z kolorem dnia – można ich użyć tylko do scen lekcji w filmie, nie do newsów.
+- Nowy temat do biblioteki: dopisz wiersz do listy `B` w fabryka_nocna.py (kategoria, temat, kiedy użyć, opis EN bez słów „neon”/„cyberpunk” – model dorysowuje wtedy pseudo-litery).
