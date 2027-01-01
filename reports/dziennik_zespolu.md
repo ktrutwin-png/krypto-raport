@@ -930,3 +930,4 @@ UPDATE: 2027-01-01 03:3x roj/strona – reports/roj_status.json: tylko wpis Opie
 2027-01-01 05:5x | Kalendarz | dziś brak ważnych danych | ok
 2027-01-01 09:5x | Reżyser (Reel) | BIGGEST MOVE: BTC −3.3% · BACK UNDER $1 TRILLION (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 17962196172289606, Ensō ✔) | ok
 2027-01-01 12:xx | Strażnik prywatności | DO RAPORTU: przegląd prywatności – zrobiony, 7 znalezisk, telefon posprzątany po zgodzie szefa; szczegóły tylko na serwerze | ok
+2027-01-01 11:53 | Claude (z szefem) | UPDATE: tools/szablon2027 – nowy szablon Reelsow 18:00 i karuzel 10:00 od 2.01.2027 (szef: „zostawiamy tak jak zrobiles”), JEDEN glos wszedzie: edge-tts en-US-AndrewNeural +4% (lektor.py domyslnie, kino.py bez Christophera/Sonii); R17 GLEBIA nieaktualne dla Reelsow/karuzel; lektor.py: CA proxy w chmurze + ponawianie | ok

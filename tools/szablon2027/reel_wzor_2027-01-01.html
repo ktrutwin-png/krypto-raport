@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E17;font-family:Inter,sans-serif;color:#F5F7FA}
+.sc{position:absolute;inset:0;opacity:0}
+.top{position:absolute;left:64px;right:64px;top:90px;display:flex;align-items:center;gap:24px;z-index:5}
+.mk{width:74px;height:74px;border-radius:50%;border:5px solid #F2C14E;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:28px;color:#F2C14E}
+.brand{font-weight:800;letter-spacing:.14em;font-size:32px;color:#F2C14E}.date{margin-left:auto;font-size:32px;color:#8D97A8;font-weight:600}
+.prog{position:absolute;left:0;top:0;height:10px;background:#F2C14E;z-index:6}
+.cap{position:absolute;left:64px;right:190px;top:1420px;font-size:54px;line-height:1.3;font-weight:700;color:#fff;z-index:5;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+.src{position:absolute;left:64px;right:64px;bottom:70px;font-size:27px;color:#7B8598;z-index:5}
+.big{font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.box{display:inline-block;background:#F2C14E;color:#0A0E17;border-radius:22px;padding:6px 34px}
+.card{background:#121826;border:2px solid #1F2838;border-radius:36px;padding:42px}
+</style></head><body>
+<div class="prog" id="prog"></div>
+<div class="top"><div class="mk">EG</div><div class="brand">MARKET BRIEF</div><div class="date">1 JAN 2027</div></div>
+
+<div class="sc" id="s1">
+ <div style="position:absolute;left:-200px;top:380px;width:1500px;height:900px;background:radial-gradient(closest-side,rgba(255,107,107,.22),rgba(10,14,23,0))"></div>
+ <svg width="1080" height="560" viewBox="0 0 345 200" preserveAspectRatio="none" style="position:absolute;left:0;top:250px;opacity:.55"><path d="M0.0 17.2 L2.9 10.0 L5.8 14.2 L8.7 18.8 L11.6 25.6 L14.5 30.1 L17.4 17.3 L20.3 22.4 L23.2 21.9 L26.1 24.9 L29.0 29.0 L31.9 30.9 L34.8 29.4 L37.7 27.4 L40.6 25.1 L43.5 40.1 L46.4 22.9 L49.3 50.7 L52.2 63.0 L55.1 76.6 L58.0 63.8 L60.9 87.9 L63.8 116.1 L66.7 152.6 L69.6 154.6 L72.5 161.7 L75.4 179.2 L78.3 190.0 L81.2 188.9 L84.1 180.9 L87.0 180.4 L89.9 176.7 L92.8 189.4 L95.7 183.4 L98.6 182.5 L101.5 184.6 L104.4 186.6 L107.3 184.7 L110.2 178.8 L113.1 179.7 L116.0 170.0 L118.9 167.1 L121.8 167.3 L124.7 173.7 L127.6 173.7 L130.5 171.4 L133.4 174.4 L136.3 172.6 L139.2 177.2 L142.1 156.9 L145.0 158.8 L147.9 157.6 L150.8 159.4 L153.7 146.3 L156.6 135.8 L159.5 146.6 L162.4 137.9 L165.3 145.2 L168.2 167.5 L171.1 170.5 L173.9 174.0 L176.8 162.9 L179.7 163.2 L182.6 159.4 L185.5 159.5 L188.4 156.4 L191.3 177.6 L194.2 174.8 L197.1 173.9 L200.0 177.5 L202.9 177.4 L205.8 177.4 L208.7 180.8 L211.6 175.1 L214.5 170.7 L217.4 171.7 L220.3 169.4 L223.2 167.1 L226.1 167.2 L229.0 167.6 L231.9 171.4 L234.8 171.2 L237.7 176.8 L240.6 176.5 L243.5 175.5 L246.4 182.6 L249.3 182.8 L252.2 185.3 L255.1 179.3 L258.0 184.1 L260.9 182.0 L263.8 182.6 L266.7 176.8 L269.6 179.7 L272.5 171.0 L275.4 161.7 L278.3 162.3 L281.2 163.0 L284.1 164.4 L287.0 167.9 L289.9 163.4 L292.8 162.7 L295.7 160.3 L298.6 161.0 L301.5 160.0 L304.4 162.7 L307.3 160.1 L310.2 157.8 L313.1 152.4 L316.0 150.1 L318.9 149.6 L321.8 151.8 L324.7 149.8 L327.6 148.2 L330.5 155.7 L333.4 151.5 L336.3 150.1 L339.2 139.9 L342.1 142.0 L345.0 145.3" fill="none" stroke="#FF6B6B" stroke-width="8" vector-effect="non-scaling-stroke" style="filter:drop-shadow(0 0 14px rgba(255,107,107,.9))"/></svg>
+ <div id="h1" style="position:absolute;left:64px;right:64px;top:760px;text-align:center">
+  <div class="big" style="font-size:112px;line-height:1.02">Bitcoin just<br>fell below</div>
+  <div id="h1box" class="big box" style="font-size:150px;line-height:1.1;margin-top:18px">$1 trillion</div>
+  <div class="big" style="font-size:72px;color:#FF6B6B;margin-top:26px">▼ 2.8% in 24 hours</div>
+ </div>
+</div>
+
+<div class="sc" id="s2">
+ <div style="position:absolute;left:64px;right:64px;top:250px;font-family:'Space Grotesk';font-size:86px;line-height:1.05;font-weight:700">−$2,000 in under<br>6 hours</div>
+ <div style="position:absolute;left:64px;top:480px;font-size:32px;font-weight:700;color:#B7C0CE">BTC/USD · 24h · CoinGecko</div>
+ <div style="position:absolute;left:64px;right:64px;top:540px;height:720px;border-top:3px dashed #263044;border-bottom:3px dashed #263044"></div>
+ <svg width="952" height="720" viewBox="0 0 345 200" preserveAspectRatio="none" style="position:absolute;left:64px;top:540px"><path id="ch" d="M0.0 17.2 L2.9 10.0 L5.8 14.2 L8.7 18.8 L11.6 25.6 L14.5 30.1 L17.4 17.3 L20.3 22.4 L23.2 21.9 L26.1 24.9 L29.0 29.0 L31.9 30.9 L34.8 29.4 L37.7 27.4 L40.6 25.1 L43.5 40.1 L46.4 22.9 L49.3 50.7 L52.2 63.0 L55.1 76.6 L58.0 63.8 L60.9 87.9 L63.8 116.1 L66.7 152.6 L69.6 154.6 L72.5 161.7 L75.4 179.2 L78.3 190.0 L81.2 188.9 L84.1 180.9 L87.0 180.4 L89.9 176.7 L92.8 189.4 L95.7 183.4 L98.6 182.5 L101.5 184.6 L104.4 186.6 L107.3 184.7 L110.2 178.8 L113.1 179.7 L116.0 170.0 L118.9 167.1 L121.8 167.3 L124.7 173.7 L127.6 173.7 L130.5 171.4 L133.4 174.4 L136.3 172.6 L139.2 177.2 L142.1 156.9 L145.0 158.8 L147.9 157.6 L150.8 159.4 L153.7 146.3 L156.6 135.8 L159.5 146.6 L162.4 137.9 L165.3 145.2 L168.2 167.5 L171.1 170.5 L173.9 174.0 L176.8 162.9 L179.7 163.2 L182.6 159.4 L185.5 159.5 L188.4 156.4 L191.3 177.6 L194.2 174.8 L197.1 173.9 L200.0 177.5 L202.9 177.4 L205.8 177.4 L208.7 180.8 L211.6 175.1 L214.5 170.7 L217.4 171.7 L220.3 169.4 L223.2 167.1 L226.1 167.2 L229.0 167.6 L231.9 171.4 L234.8 171.2 L237.7 176.8 L240.6 176.5 L243.5 175.5 L246.4 182.6 L249.3 182.8 L252.2 185.3 L255.1 179.3 L258.0 184.1 L260.9 182.0 L263.8 182.6 L266.7 176.8 L269.6 179.7 L272.5 171.0 L275.4 161.7 L278.3 162.3 L281.2 163.0 L284.1 164.4 L287.0 167.9 L289.9 163.4 L292.8 162.7 L295.7 160.3 L298.6 161.0 L301.5 160.0 L304.4 162.7 L307.3 160.1 L310.2 157.8 L313.1 152.4 L316.0 150.1 L318.9 149.6 L321.8 151.8 L324.7 149.8 L327.6 148.2 L330.5 155.7 L333.4 151.5 L336.3 150.1 L339.2 139.9 L342.1 142.0 L345.0 145.3" fill="none" stroke="#FF6B6B" stroke-width="8" stroke-linejoin="round" vector-effect="non-scaling-stroke" style="filter:drop-shadow(0 0 12px rgba(255,107,107,.7))"/></svg>
+ <div id="lh" style="position:absolute;left:200px;top:560px;font-size:40px;font-weight:800">High $51,065</div>
+ <div id="ll" style="position:absolute;left:240px;top:1280px;font-size:40px;font-weight:800;color:#FF6B6B">Low $49,027</div>
+ <div id="ln" style="position:absolute;right:64px;top:1020px;font-size:40px;font-weight:800;color:#0A0E17;background:#FF6B6B;padding:8px 20px;border-radius:14px">Now $49,534</div>
+</div>
+
+<div class="sc" id="s3">
+ <div style="position:absolute;left:140px;top:300px;width:800px;height:800px;border-radius:50%;background:radial-gradient(closest-side,rgba(242,193,78,.18),rgba(10,14,23,0))"></div>
+ <div style="position:absolute;left:64px;right:64px;top:300px">
+  <div style="font-size:42px;font-weight:700;color:#B7C0CE">Bitcoin market value</div>
+  <div id="cnt" style="font-size:230px;line-height:1;font-weight:900;color:#F2C14E;letter-spacing:-.03em;font-variant-numeric:tabular-nums">$997B</div>
+  <div style="font-size:46px;font-weight:700">Just under the $1 trillion mark</div>
+ </div>
+ <div id="cards" style="position:absolute;left:64px;right:64px;top:760px;display:grid;grid-template-columns:1fr 1fr;gap:32px">
+  <div class="card"><div style="font-size:32px;font-weight:700;color:#8D97A8">Fear &amp; Greed</div><div style="font-size:120px;font-weight:900;color:#FF6B6B">15</div><div style="font-size:36px;font-weight:700">Extreme fear</div></div>
+  <div class="card"><div style="font-size:32px;font-weight:700;color:#8D97A8">All crypto</div><div style="font-size:110px;font-weight:900">$1.79T</div><div style="font-size:36px;font-weight:700;color:#FF6B6B">▼ 2.5% in 24h</div></div>
+ </div>
+</div>
+
+<div class="sc" id="s4">
+ <div style="position:absolute;left:64px;right:64px;top:290px;font-size:36px;font-weight:800;letter-spacing:.14em;color:#F2C14E">WHY IT MATTERS</div>
+ <div style="position:absolute;left:64px;right:64px;top:360px" class="big"><div style="font-size:92px;line-height:1.04">Holiday markets<br>are thin.</div><div class="box" style="font-size:84px;line-height:1.15;margin-top:22px">Moves get bigger.</div></div>
+ <div id="p1" class="card" style="position:absolute;left:64px;right:64px;top:900px;display:flex;gap:34px;align-items:center"><div style="flex:none;width:84px;height:84px;border-radius:50%;background:#F2C14E;color:#0A0E17;font-weight:900;font-size:44px;display:flex;align-items:center;justify-content:center">1</div><div style="font-size:44px;line-height:1.35;font-weight:600">Fewer traders, so each big order moves price more.</div></div>
+ <div id="p2" class="card" style="position:absolute;left:64px;right:64px;top:1140px;display:flex;gap:34px;align-items:center"><div style="flex:none;width:84px;height:84px;border-radius:50%;background:#F2C14E;color:#0A0E17;font-weight:900;font-size:44px;display:flex;align-items:center;justify-content:center">2</div><div style="font-size:44px;line-height:1.35;font-weight:600">A holiday candle says less than a normal one.</div></div>
+</div>
+
+<div class="sc" id="s5">
+ <div style="position:absolute;left:-150px;top:300px;width:1400px;height:1100px;background:radial-gradient(closest-side,rgba(110,92,255,.22),rgba(10,14,23,0))"></div>
+ <div style="position:absolute;left:64px;right:64px;top:380px">
+  <div style="font-size:38px;font-weight:800;letter-spacing:.14em;color:#F2C14E">YOUR CALL</div>
+  <div class="big" style="font-size:112px;line-height:1.04;margin-top:24px">Back above<br><span class="box">$1 trillion</span><br>by next Friday?</div>
+  <div style="display:flex;gap:36px;margin-top:60px"><div style="flex:1;border:5px solid #3DDC97;border-radius:36px;padding:32px;text-align:center;font-size:56px;font-weight:800;color:#3DDC97">▲ Yes</div><div style="flex:1;border:5px solid #FF6B6B;border-radius:36px;padding:32px;text-align:center;font-size:56px;font-weight:800;color:#FF6B6B">▼ No</div></div>
+ </div>
+ <div style="position:absolute;left:64px;top:1180px;display:flex;align-items:center;gap:36px"><div class="mk" style="width:140px;height:140px;font-size:52px;border-width:7px;box-shadow:0 0 40px rgba(242,193,78,.4)">EG</div><div><div style="font-size:52px;font-weight:800">@erl.grey83</div><div style="font-size:38px;color:#B7C0CE">One market fact a day. No hype.</div></div></div>
+</div>
+
+<div class="cap" id="cap"></div>
+<div class="src" id="src"></div>
+<script>
+const S=[["s1",3.9,["Bitcoin just fell below $1 trillion in market value."],"Source: CoinGecko · Not financial advice"],
+["s2",7.3,["It dropped $2,000 in under 6 hours on New Year’s Eve.","From $51,000 down to $49,000."],"Source: CoinGecko, 31 Dec 11:30 – 1 Jan 11:25 UTC · Not financial advice"],
+["s3",6.3,["The whole crypto market fell with it.","Fear &amp; Greed sits at 15: extreme fear."],"Source: CoinGecko, CoinMarketCap · Not financial advice"],
+["s4",5.3,["Holiday markets are thin, so moves get bigger.","The real test comes next week."],"Education only · Not financial advice"],
+["s5",4.8,["Back above $1 trillion by next Friday? Tell me in the comments."],"Follow @erl.grey83 · Not financial advice"]];
+const T=S.reduce((a,s)=>a+s[1],0);window.TOTAL=T;
+const ch=document.getElementById('ch');const L=ch.getTotalLength();ch.style.strokeDasharray=L;
+const e=(x)=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+window.setT=function(t){document.getElementById('prog').style.width=(t/T*1080)+'px';let a=0;
+ for(const [id,d,caps,src] of S){const el=document.getElementById(id);const lt=t-a;
+  if(lt>=0&&lt<d){const fi=e(lt/.25),fo=lt>d-.2?Math.max(0,(d-lt)/.2):1;el.style.opacity=Math.min(fi,fo);el.style.transform='translateY('+((1-fi)*40)+'px)';
+   const ci=Math.min(caps.length-1,Math.floor(lt/(d/caps.length)));document.getElementById('cap').innerHTML=caps[ci];document.getElementById('src').textContent=src;
+   if(id=='s1'){const b=document.getElementById('h1box');const k=e((lt-.35)/.3);b.style.transform='scale('+(0.7+0.3*k)+')';b.style.opacity=k;}
+   if(id=='s2'){const k=e((lt-.2)/2.6);ch.style.strokeDashoffset=L*(1-k);document.getElementById('lh').style.opacity=e(lt/.4);document.getElementById('ll').style.opacity=e((lt-1.4)/.4);document.getElementById('ln').style.opacity=e((lt-2.8)/.4);}
+   if(id=='s3'){const k=e((lt-.1)/1.2);document.getElementById('cnt').textContent='$'+Math.round(500+497*k)+'B';const c=document.getElementById('cards');c.style.opacity=e((lt-1.6)/.4);c.style.transform='translateY('+(1-e((lt-1.6)/.4))*60+'px)';}
+   if(id=='s4'){document.getElementById('p1').style.opacity=e((lt-1.2)/.4);document.getElementById('p2').style.opacity=e((lt-2.4)/.4);}
+  }else el.style.opacity=0;a+=d;}
+};
+setT(0);
+</script></body></html>
