@@ -26,8 +26,13 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 - Rotacja tematów 18:00 z tools/reel/README.md zostaje; zmienia się wygląd, głos i budowa.
 - Muzyka: `python tools/reel/music.py <T+0.6> calm`, pod lektorem ok. −16 dB, fade out 1,8 s; całość loudnorm −14 LUFS.
 
-## Karuzela 10:00
-5–7 slajdów 1080×1350, **jedna myśl i jedna duża liczba na slajd** (wzór: artboardy „Karuzela” w makiecie). Tabela zbiorcza najwyżej na ostatnim slajdzie. Te same kolory i ramka co w Reelu.
+## Karuzela 10:00 (szef 1.01.2027: „3–4 zdjęcia z różnymi informacjami, a na końcu tablica z naszymi kryptowalutami i cenami – nie ile posiadamy, tylko same ceny”; „każda informacja musi pasować do tła”)
+Wzór: tools/szablon2027/karuzela_wzor/ (k.html + shot.js, gotowe slajd1–5.jpg z 1.01.2027). 5 slajdów 1080×1350:
+- **Slajdy 1–4: jeden news na slajd**, styl „premium złoto” jak infografika Fed: Ensō + @erl.grey83 u góry, numer slajdu, znacznik daty/tematu, wielki złoty nagłówek (max 2 linie), kluczowa liczba w złotej ramce, 1–2 linie faktów z liczbami, na dole źródło + „Image: AI illustration” + „Not investment advice”.
+- **Tło MUSI pasować do treści**: Fed → budynek Fedu; Kongres/Senat → Kapitol; UE → Parlament Europejski; złoto → skarbiec ze sztabkami; bitcoin → złota moneta BTC; altcoiny → spadające/rosnące monety bez znaków; bank → budynek banku. Generuj `hexa_gen.py obraz "<opis>, no people, no text, no letters" 9:16 <nazwa>` na serwerze. OBEJRZYJ tło: zły symbol (np. znak BTC przy slajdzie o XRP), pseudo-logo, zniekształcenia = generuj ponownie. Nie rysujemy logotypów marek (XRP, Binance itd.) – nazwa jest w nagłówku.
+- **Bez prawdziwych osób** (polityków, prezesów) – ani generowanych, ani ściągniętych z sieci. Osoba = nazwisko i cytat dużym napisem, w tle jej instytucja.
+- **Slajd 5: „OUR WATCHLIST”** – tablica WSZYSTKICH naszych coinów (BTC, ETH, XRP, SOL, XLM, HBAR, ALGO, ONDO, XDC + złoto XAUT): cena, 24h, 7d, ▲ zielone / ▼ czerwone. **Tylko ceny, nigdy ilości ani wartości portfela.** Dane z jednego źródła i jednej chwili (CoinGecko), godzina na slajdzie.
+- Tylko potwierdzone fakty; liczby wpisuje agent (nigdy tekst z generatora obrazów).
 
 ## Render
 `node tools/szablon2027/render.js <plik.html> <folder_klatek>` (strona musi mieć `window.TOTAL` i `setT(t)`), potem ffmpeg: klatki 30 fps + audio, libx264 `-preset veryfast -crf 20`. Przed publikacją obejrzyj klatki z każdej sceny (nakładanie, ucięte napisy).

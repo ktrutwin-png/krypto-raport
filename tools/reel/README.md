@@ -1,5 +1,5 @@
 # >>> OD 2.01.2027 OBOWIAZUJE SZABLON 2027 (szef 1.01.2027) – PRZECZYTAJ tools/szablon2027/README.md PRZED KAZDYM FILMEM 18:00 I KARUZELA 10:00 <<<
-> Ma pierwszenstwo przed sprzecznymi punktami nizej: JEDEN glos wszedzie = edge-tts en-US-AndrewNeural +4% (bez Christophera i bez glosu Hexy w Reelsach/raporcie); staly wyglad (tlo #0A0E17, zloto #F2C14E, bez kolorow dnia, bez postaci AI szefa i bez scen AI za danymi); film 20-28 s wg 5 scen szablonu; karuzela = 1 mysl i 1 liczba na slajd. Rotacja tematow, zakazy (pkt 6) i opis IG zostaja. Serial Hexy w sobote bez zmian.
+> Ma pierwszenstwo przed sprzecznymi punktami nizej: JEDEN glos wszedzie = edge-tts en-US-AndrewNeural +4% (bez Christophera i bez glosu Hexy w Reelsach/raporcie); staly wyglad (tlo #0A0E17, zloto #F2C14E, bez kolorow dnia, bez postaci AI szefa i bez scen AI za danymi); film 20-28 s wg 5 scen szablonu; karuzela 10:00 = 4 newsy z pasujacym tlem + slajd 5 tablica cen naszych coinow (wzor tools/szablon2027/karuzela_wzor). Rotacja tematow, zakazy (pkt 6) i opis IG zostaja. Serial Hexy w sobote bez zmian.
 
 # ZASADY PUBLIKACJI erl.grey83 - JEDYNE OBOWIAZUJACE (od 2.12.2026)
 
