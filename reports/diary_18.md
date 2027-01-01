@@ -44,3 +44,10 @@
 - Lekcja: pudełko Azji to mapa dnia; wybicia czekają na prawdziwy wolumen, sylwester jest cienki. Krok: zaznacz high/low Azji przed otwarciem Londynu i czekaj na zamknięcie poza nim.
 - Pytanie: pierwszy tydzień 2027 – wybicie nad pudełko 🐂 czy powrót do środka 🐻?
 - Obrazy (każdy raz): bank d19_desk_lowangle (hook), d13_train_window (Hexa), d13_whiteboard (krok); bank_nocny 31.12: 06 sesja_azja (tło wykresu), 07 falszywe_wybicie (korytarz), 08 dyscyplina (tło lekcji). Zielony – kolor czwartku.
+
+## DAY 37 — 01.01.2027 (pt, święto – pierwszy wykres 2027) — IG media 18102523925494614
+- Hook: "The first gold chart of twenty twenty-seven is almost a flat line." (format 20 s wg README, HyperFrames, 41,3 s, bez przyspieszania); nawiązanie do zapowiedzi z Day 36 ("the first chart of 2027").
+- Hexa: złoto zamknęło 2026 ok. 3,576; 1.01 ruch ok. 4 $ (3,574.6–3,578.4, Twelve Data 1h UTC; XAUT 3,561 / PAXG 3,552 ~+0,1%), większość rynków zamknięta w Nowy Rok; BTC ok. 49,050 (−1,1% CMC / −1,2% CG), F&G 14.
+- Lekcja: świąteczna linia nie ma wolumenu, mówi bardzo mało. Krok: nie rysuj poziomów z dzisiejszych świec, poczekaj na pierwszą pełną sesję w poniedziałek i zaznacz jej high/low.
+- Pytanie: pierwsza prawdziwa sesja – złoto nad ~3,578 🐂 czy pod ~3,575 🐻?
+- Obrazy (każdy raz): bank d17_bike_promenade (hook, szef w okularach, bez wąsów); bank_nocny 1.01: 07 wykres (tło wykresu), 01 dziennik (Hexa), 05 bitcoin (Hexa-BTC), 06 poziomy (tło lekcji), 04 dyscyplina – szachy (krok); dopisane do banku jako d37_*. Niebieski – kolor piątku. day2_n2 odrzucony (artefakt jak kolczyk).
