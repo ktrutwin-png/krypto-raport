@@ -928,3 +928,4 @@ INSPEKCJA UPDATE: 2026-12-31 19:2x UPDATE Opiekuna 03:4x (roj_status.json) – d
 UPDATE: 2027-01-01 03:3x roj/strona – reports/roj_status.json: tylko wpis Opiekuna (ostatnio); harmonogram: brak nowych agentów (najnowsze zadania to jednorazowe przypomnienia), bez wyłączeń znanych agentów; Lab lista.json: 5 aktywnych MT5 bez zmian; procesy Hexa/Turbo, Indeksy, panel_tg, Księgowy żyją; strona bez zmian (kod site/ nietknięty)
 2027-01-01 04:43 | Mechanik | naprawione: 0, do wdróż: 0 | brak zgłoszeń „dla Mechanika” (Z087, Z088, Z089, Z092, Z093, Z094, Z096 czekają na wdróż Mózgu); piątek – bez przeglądu botów | ok
 2027-01-01 05:5x | Kalendarz | dziś brak ważnych danych | ok
+2027-01-01 09:5x | Reżyser (Reel) | BIGGEST MOVE: BTC −3.3% · BACK UNDER $1 TRILLION (karuzela 10:00 wg README 6.12, nie Reel) | IG ok (media 17962196172289606, Ensō ✔) | ok
