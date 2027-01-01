@@ -12,7 +12,7 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 
 ## Wygląd (stały, codziennie ten sam)
 - Tło `#0A0E17`, marka złoto `#F2C14E`, wzrost `#3DDC97`, spadek `#FF6B6B` (zawsze ze strzałką ▲/▼), tekst biały. Neon tylko jako akcent: poświata linii wykresu, miękka plama koloru za liczbą. **Bez kolorów dnia.**
-- Czcionki (szef 1.01.2027: „szóstka, ten górny”): **wszystkie złote nagłówki = DM Serif Display Italic** (pliki w tools/szablon2027/fonts/, @font-face już jest we wzorach; klasy `.hd.gold`, `.big.gold`, `.ttl.gold`), pisane normalnie, NIE wielkimi literami. Liczby w złotych ramkach, ceny, tabele, napisy i drobny tekst = Inter 700–900 (`tabular-nums`). Nowy nagłówek = skopiuj blok @font-face ze wzoru.
+- Czcionki (szef 1.01.2027: „szóstka, ten górny”): **wszystkie złote nagłówki = DM Serif Display Italic** (krój jest WBUDOWANY we wzory jako @font-face base64 – kopiowanie wzoru do out/ niczego nie psuje; pliki źródłowe w tools/szablon2027/fonts/; klasy `.hd.gold`, `.big.gold`, `.ttl.gold`), pisane normalnie, NIE wielkimi literami. Liczby w złotych ramkach, ceny, tabele, napisy i drobny tekst = Inter 700–900 (`tabular-nums`). Nowy nagłówek = skopiuj blok @font-face ze wzoru.
 - Stała ramka: cienki złoty pasek postępu u góry, **znak Ensō (marka/Enso_znak_wodny.png) w miejscu kółka „EG” z wzoru** + „MARKET BRIEF” + data, na dole źródło danych + „Not financial advice”.
 - **Bez postaci AI szefa i bez scen AI za danymi.** Tło = nasz prawdziwy wykres / liczba. Zdjęcia prawdziwych polityków: tylko oficjalne, wolne od praw (Biały Dom, UE, Wikimedia z licencją) i tylko gdy szef je dostarczy; nigdy generowane sceny z prawdziwymi osobami. Budynki instytucji (Fed, Biały Dom, mennica) w tle karty newsa – dozwolone.
 
