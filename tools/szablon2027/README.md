@@ -13,7 +13,7 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 ## Wygląd (stały, codziennie ten sam)
 - Tło `#0A0E17`, marka złoto `#F2C14E`, wzrost `#3DDC97`, spadek `#FF6B6B` (zawsze ze strzałką ▲/▼), tekst biały. Neon tylko jako akcent: poświata linii wykresu, miękka plama koloru za liczbą. **Bez kolorów dnia.**
 - Czcionki: Inter 700–900 (liczby `tabular-nums`), Space Grotesk 700 w nagłówkach zdaniowych.
-- Stała ramka: cienki złoty pasek postępu u góry, znak „EG” + „MARKET BRIEF” + data, na dole źródło danych + „Not financial advice”.
+- Stała ramka: cienki złoty pasek postępu u góry, **znak Ensō (marka/Enso_znak_wodny.png) w miejscu kółka „EG” z wzoru** + „MARKET BRIEF” + data, na dole źródło danych + „Not financial advice”.
 - **Bez postaci AI szefa i bez scen AI za danymi.** Tło = nasz prawdziwy wykres / liczba. Zdjęcia prawdziwych polityków: tylko oficjalne, wolne od praw (Biały Dom, UE, Wikimedia z licencją) i tylko gdy szef je dostarczy; nigdy generowane sceny z prawdziwymi osobami. Budynki instytucji (Fed, Biały Dom, mennica) w tle karty newsa – dozwolone.
 
 ## Budowa filmu 18:00 (20–28 s, 1080×1920, 30 fps)
@@ -31,3 +31,6 @@ Reelsy średnio 17 wyświetleń, ostatnie 3–9; 70% przewija w 3 s (ostatnie: 1
 
 ## Render
 `node tools/szablon2027/render.js <plik.html> <folder_klatek>` (strona musi mieć `window.TOTAL` i `setT(t)`), potem ffmpeg: klatki 30 fps + audio, libx264 `-preset veryfast -crf 20`. Przed publikacją obejrzyj klatki z każdej sceny (nakładanie, ucięte napisy).
+
+## Infografika tygodnia (szef 1.01.2027 – styl „premium złoto”)
+Wzór: tools/szablon2027/infografika_fed_wzor.html (Fed 9.12.2026). 1080×1350. Tło: ilustracja AI budynku/instytucji (Fed, Biały Dom, mennica) z generatora na serwerze (`hexa_gen.py obraz "..." 9:16`), bez ludzi i bez napisów. Na górze Ensō + @erl.grey83, wielki złoty tytuł, kluczowa liczba w złotej ramce, 3 fakty z liczbami, „What's next” bez prognoz ceny, źródło + „Image: AI illustration” + NOT INVESTMENT ADVICE. Tylko potwierdzone fakty z oficjalnego źródła.
