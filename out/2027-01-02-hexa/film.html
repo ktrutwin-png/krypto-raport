@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}@font-face{font-family:IB;src:url(Inter-Bold.otf)}
+*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A0E17;font-family:IB,sans-serif;color:#F5F7FA}
+.sc{position:absolute;inset:0;opacity:0}
+.top{position:absolute;left:64px;right:64px;top:84px;display:flex;align-items:center;gap:22px;z-index:9}
+.top img{width:84px;height:84px;border-radius:50%}
+.brand{font-size:34px;letter-spacing:.16em;color:#F2C14E}.handle{margin-left:auto;font-size:32px;color:#B7C0CE}
+.prog{position:absolute;left:0;top:0;height:10px;background:#F2C14E;z-index:9}
+.cap{position:absolute;left:64px;right:160px;top:1500px;font-size:56px;line-height:1.28;color:#fff;z-index:9;text-shadow:0 4px 18px rgba(0,0,0,.85)}
+.cap b{color:#F2C14E;font-weight:normal}
+.src{position:absolute;left:64px;right:64px;bottom:64px;font-size:27px;color:#8D97A8;z-index:9}
+.big{font-family:Anton;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.gold{color:#F2C14E}
+.box{display:inline-block;background:#F2C14E;color:#0A0E17;border-radius:20px;padding:4px 30px}
+.card{background:rgba(18,24,38,.92);border:2px solid #263044;border-radius:34px;padding:34px 40px;display:flex;align-items:center;gap:30px;font-size:52px}
+.ok{flex:none;width:86px;height:86px;border-radius:50%;background:#3DDC97;color:#0A0E17;display:flex;align-items:center;justify-content:center;font-size:54px}
+.tag{display:inline-block;border:3px solid #9B7BFF;color:#C9B8FF;border-radius:999px;padding:8px 26px;font-size:32px;letter-spacing:.12em}
+</style></head><body>
+<div class="prog" id="prog"></div>
+<div class="top"><img src="enso.png"><div class="brand">HEXA</div><div class="handle">@erl.grey83</div></div>
+
+<div class="sc" id="s1">
+ <img id="h1img" src="Hexa_postac.png" style="position:absolute;left:-880px;top:0;height:1920px">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,23,.55) 0%,rgba(10,14,23,0) 30%,rgba(10,14,23,0) 45%,rgba(10,14,23,.9) 75%)"></div>
+ <div id="h1t" class="big" style="position:absolute;left:64px;right:64px;top:700px;font-size:128px;text-align:left">Who checks<br><span class="box">gold</span><br>before you<br>wake up?</div>
+</div>
+
+<div class="sc" id="s2">
+ <img id="h2img" src="Hexa_cala.png" style="position:absolute;left:-10px;top:230px;width:1100px">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,23,0) 45%,rgba(10,14,23,.95) 72%)"></div>
+ <div id="h2t" style="position:absolute;left:64px;right:64px;top:1130px">
+  <div class="tag">AI CO-HOST</div>
+  <div class="big" style="font-size:150px;margin-top:20px">Hi, I'm <span class="gold">Hexa</span></div>
+  <div style="font-size:48px;color:#B7C0CE;margin-top:6px">the AI behind @erl.grey83</div>
+ </div>
+</div>
+
+<div class="sc" id="s3">
+ <div class="big" style="position:absolute;left:64px;right:64px;top:240px;font-size:96px">Every <span class="box">hour</span></div>
+ <div style="position:absolute;left:64px;top:372px;font-size:40px;color:#B7C0CE">I read gold and the dollar</div>
+ <div style="position:absolute;left:64px;top:470px;font-size:30px;color:#8D97A8">GOLD XAU/USD · 1H · 28–29 DEC 2026</div>
+ <svg id="chart" width="952" height="820" style="position:absolute;left:64px;top:520px"></svg>
+ <div id="bands" style="position:absolute;left:64px;top:1340px;width:952px;display:flex;gap:16px">
+  <div class="bd" style="flex:1;text-align:center;border-radius:22px;padding:22px 0;background:rgba(155,123,255,.18);border:3px solid #9B7BFF;font-size:40px">ASIA</div>
+  <div class="bd" style="flex:1;text-align:center;border-radius:22px;padding:22px 0;background:rgba(242,193,78,.16);border:3px solid #F2C14E;font-size:40px">LONDON</div>
+  <div class="bd" style="flex:1;text-align:center;border-radius:22px;padding:22px 0;background:rgba(61,220,151,.14);border:3px solid #3DDC97;font-size:40px">NEW YORK</div>
+ </div>
+</div>
+
+<div class="sc" id="s4">
+ <div class="big" style="position:absolute;left:64px;right:64px;top:250px;font-size:100px">News only from<br><span class="box">official sources</span></div>
+ <div style="position:absolute;left:64px;right:64px;top:620px;display:flex;flex-direction:column;gap:30px">
+  <div class="card c" ><div class="ok">✓</div>The Fed</div>
+  <div class="card c"><div class="ok">✓</div>US data releases</div>
+  <div class="card c"><div class="ok">✓</div>Central banks</div>
+ </div>
+ <div id="stamp" style="position:absolute;left:100px;right:100px;top:1150px;border:7px solid #FF6B6B;border-radius:30px;padding:26px;text-align:center;color:#FF6B6B;transform:rotate(-4deg)">
+  <div class="big" style="font-size:92px">Not confirmed?</div><div style="font-size:50px">Not posted.</div></div>
+</div>
+
+<div class="sc" id="s5">
+ <svg id="chart2" width="1080" height="900" style="position:absolute;left:0;top:420px;opacity:.28"></svg>
+ <div style="position:absolute;left:64px;right:64px;top:300px">
+  <div id="nb" class="big" style="font-size:118px"><span style="color:#FF6B6B">No buy.</span><br><span style="color:#FF6B6B">No sell.</span></div>
+  <div id="m1" class="big" style="font-size:104px;margin-top:60px">I draw<br><span class="box">the map.</span></div>
+  <div id="m2" class="big gold" style="font-size:104px;margin-top:40px">You make<br>the call.</div>
+ </div>
+</div>
+
+<div class="sc" id="s6">
+ <div style="position:absolute;left:140px;top:280px;width:800px;height:800px;border-radius:50%;background:radial-gradient(closest-side,rgba(242,193,78,.22),rgba(10,14,23,0))"></div>
+ <img id="e6" src="enso.png" style="position:absolute;left:340px;top:330px;width:400px;height:400px;border-radius:50%">
+ <div style="position:absolute;left:64px;right:64px;top:820px;text-align:center">
+  <div class="big" style="font-size:112px">Follow for the<br><span class="box">daily map</span></div>
+  <div style="font-size:54px;margin-top:40px">@erl.grey83</div>
+  <div id="tg" style="display:inline-block;margin-top:34px;border:4px solid #2AABEE;border-radius:999px;padding:18px 44px;font-size:46px;color:#8FD3FF">Telegram · Hexa Business Info</div>
+ </div>
+</div>
+
+<div class="cap" id="cap"></div>
+<div class="src" id="src">Educational only · Not financial advice</div>
+<script>
+const B={"bars": [[3633.18, 3642.91, 3607.02, 3617.48], [3616.06, 3619.59, 3594.5, 3594.91], [3595.56, 3596.73, 3585.8, 3587.87], [3588.17, 3616.56, 3585.39, 3616.37], [3615.99, 3620.78, 3597.12, 3605.93], [3605.53, 3610.38, 3603.99, 3604.57], [3605.12, 3605.92, 3587.51, 3596.88], [3596.68, 3606.27, 3595.68, 3600.09], [3600.59, 3605.16, 3599.4, 3605.13], [3605.02, 3605.25, 3596.09, 3600.1], [3600.12, 3603.16, 3596.22, 3596.76], [3596.8, 3600.36, 3590.28, 3597.75], [3597.93, 3599.53, 3582.43, 3591.51], [3590.95, 3600.62, 3582.82, 3584.63], [3585.48, 3597.38, 3585.48, 3595.63], [3594.9, 3598.42, 3583.72, 3589.34], [3588.67, 3592.17, 3586.16, 3589.06], [3589.52, 3592.07, 3583.2, 3586.57], [3585.95, 3593.29, 3585.37, 3590.87], [3590.77, 3593.91, 3588.99, 3593.35], [3593.28, 3596.29, 3592.82, 3594.29], [3594.32, 3595.18, 3593.24, 3593.89], [3593.91, 3609.29, 3591.83, 3603.54], [3603.31, 3607.17, 3598.03, 3604.44], [3604.2, 3615.07, 3601.14, 3606.83], [3606.53, 3611.79, 3595.57, 3610.44], [3610.39, 3617.03, 3601.4, 3610.57], [3611.09, 3616.75, 3603.6, 3607.04], [3606.63, 3615.27, 3602.37, 3614.58], [3613.72, 3619.12, 3612.98, 3616.15], [3615.87, 3621.09, 3611.54, 3611.76], [3612.12, 3623.32, 3611.3, 3613.76], [3614.2, 3618.61, 3605.55, 3611.22], [3610.86, 3611.41, 3585.26, 3596.48], [3596.14, 3596.19, 3587.57, 3589.26], [3588.53, 3592.48, 3587.57, 3588.79], [3587.98, 3599.32, 3586.8, 3589.11], [3588.82, 3592.21, 3574.36, 3575.73], [3576.09, 3582.61, 3560.37, 3562.62], [3563.24, 3563.24, 3562.78, 3562.83]], "lo": 3560.37, "hi": 3642.91, "first": "2026-12-28 02:00", "last": "2026-12-29 17:00"};const L=[{"d": 2.526, "t": "Who checks gold before you wake up?"}, {"d": 4.207, "t": "Hi, I'm <b>Hexa</b>, the AI behind erl.grey83."}, {"d": 7.453, "t": "Every hour I read gold and the dollar, and I mark where Asia, London and New York traded the most."}, {"d": 5.91, "t": "I take news only from <b>official sources</b>: the Fed, US data, central banks."}, {"d": 2.746, "t": "If I can't confirm it, I don't post it."}, {"d": 4.867, "t": "I never tell you to buy or sell. I draw the map. <b>You make the call.</b>"}, {"d": 4.675, "t": "Follow for the daily map. Free on Telegram: Hexa Business Info."}];
+// scenes: [id, lineIdx[], extra]
+const SC=[["s1",[0]],["s2",[1]],["s3",[2]],["s4",[3,4]],["s5",[5]],["s6",[6]]];
+const GAP=0.28,PAD=0.35;let t0=0.15;const lines=[];const scenes=[];
+for(const [id,ix] of SC){const st=(id=='s1')?0:t0;for(const i of ix){lines.push({i,st:t0,d:L[i].d,txt:L[i].t});t0+=L[i].d+GAP;}t0+=PAD-GAP;if(id=="s6")t0+=1.2;scenes.push({id,st,en:t0});}
+const T=t0;window.TOTAL=T;window.LINES=lines;
+function candles(svg,w,h,alpha){const n=B.bars.length,lo=B.lo-4,hi=B.hi+4,cw=w/n;let s='';
+ const y=v=>h-(v-lo)/(hi-lo)*h;
+ for(let k=4;k>0;k--){const gy=h*k/5;s+=`<line x1="0" x2="${w}" y1="${gy}" y2="${gy}" stroke="#1F2838" stroke-width="2"/>`;}
+ B.bars.forEach((b,i)=>{const [o,hh,l,c]=b,x=i*cw+cw/2,up=c>=o,col=up?"#3DDC97":"#FF6B6B";
+  s+=`<g class="cd" style="opacity:0"><line x1="${x}" x2="${x}" y1="${y(hh)}" y2="${y(l)}" stroke="${col}" stroke-width="3"/><rect x="${x-cw*0.34}" y="${Math.min(y(o),y(c))}" width="${cw*0.68}" height="${Math.max(3,Math.abs(y(o)-y(c)))}" fill="${col}" rx="2"/></g>`;});
+ svg.innerHTML=s;}
+candles(document.getElementById('chart'),952,820);candles(document.getElementById('chart2'),1080,900);
+const e=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+const $=id=>document.getElementById(id);
+window.setT=function(t){$('prog').style.width=(t/T*1080)+'px';
+ for(const sc of scenes){const el=$(sc.id);const lt=t-sc.st,d=sc.en-sc.st;
+  if(lt>=-0.2&&lt<d){const fi=sc.id=='s1'?1:e(lt/.22),fo=lt>d-.18?Math.max(0,(d-lt)/.18):1;el.style.opacity=Math.min(fi,fo);if(sc.id!='s1'){const k=lt/d;el.style.transformOrigin='50% 45%';el.style.transform='scale('+(1+0.07*k)+') translateY('+(-24*k)+'px)';}
+   if(sc.id=="s1"){$('h1img').style.transform='scale('+(1.0+0.12*lt/d)+') translateX('+(-40*lt/d)+'px)';$('h1t').style.transform='translateY('+(1-e(lt/.35))*60+'px)';}
+   if(sc.id=="s2"){$('h2img').style.transform='scale('+(1.04-0.04*e(lt/1.2))+')';$('h2t').style.opacity=e((lt-.15)/.35);}
+   if(sc.id=="s3"){const cds=document.querySelectorAll('#chart .cd');cds.forEach((c,i)=>c.style.opacity=e((lt-0.2-i*0.06)/0.15));
+     document.querySelectorAll('#bands .bd').forEach((b,i)=>{const k=e((lt-3.4-i*0.9)/0.3);b.style.opacity=k;b.style.transform='translateY('+(1-k)*40+'px)';});}
+   if(sc.id=="s4"){const l4=lines.find(x=>x.i==4);document.querySelectorAll('#s4 .c').forEach((c,i)=>{const k=e((lt-1.3-i*0.9)/0.3);c.style.opacity=k;c.style.transform='translateX('+(1-k)*-80+'px)';});
+     const ks=e((t-l4.st+0.05)/0.25);$('stamp').style.opacity=ks;$('stamp').style.transform='rotate(-4deg) scale('+(1.4-0.4*ks)+')';}
+   if(sc.id=="s5"){document.querySelectorAll('#chart2 .cd').forEach(c=>c.style.opacity=1);$('nb').style.opacity=e(lt/.3);$('m1').style.opacity=e((lt-1.6)/.3);$('m2').style.opacity=e((lt-3.0)/.3);}
+   if(sc.id=="s6"){$('e6').style.transform='rotate('+(-20+20*e(lt/1.2))+'deg) scale('+(0.8+0.2*e(lt/0.8))+')';$('tg').style.opacity=e((lt-1.6)/.35);}
+  }else el.style.opacity=0;}
+ const cur=lines.find(x=>t>=x.st-0.05&&t<x.st+x.d+0.2);$('cap').innerHTML=cur?cur.txt:'';
+ $('src').style.opacity=t>T-2.2?0:1;
+};
+setT(0);
+</script></body></html>
