@@ -39,6 +39,7 @@ Szef: "od razu stosuj uwagi, które daje Gemini, i poprawiajcie filmy na bieżą
 - Poprawka nie może łamać zakazów marki (zero sygnałów, obietnic zysku, logo Claude/Anthropic, dane zawsze prawdziwe) ani zasad filmu (bez przyspieszania, Ensō, napisy min. 28 px).
 - **Do 6.01 włącznie hooka nie zmieniamy** (trwa test hooków). **7.01 zmienia się głos na Gemini 3.8** – tego dnia nie dokładaj drugiej poprawki.
 - Gdy oceny brak (Gemini zajęte), robisz film jak zwykle.
+- **Głos Gemini od 7.01 – uwaga na szum:** odpowiedź TTS to plik WAV z doklejonym podpisem C2PA; zapisany w całości jako dźwięk daje „ksz” na końcu każdego zdania (wpadka w filmie Hexy 2.01). Używaj `czysty_pcm` z `hexa-skrzynka/pliki/hexa_tts.py` i sprawdź końcówki plików przed montażem.
 
 ## Awaryjnie
 Jeśli render HyperFrames się nie uda (brak Chrome, błąd, czas) - NIE opuszczaj publikacji: zrób film starym sposobem (r*.py, PIL + ffmpeg),

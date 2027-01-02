@@ -18,6 +18,7 @@ Tylko prawda o tym, co Hexa naprawdę robi w naszym systemie. Nowe tematy dopisu
 - **Gemini TTS, głos Leda** (wybór szefa 2.01.2027). Skrypt na serwerze: `hexa-skrzynka/pliki/hexa_tts.py <nazwa>` czyta zdania z `pliki/tts_<nazwa>.json`, wynik w `wyniki/audio/<nazwa>/z1.wav…` (zadanie przez Skrzynkę).
 - **Wysyłaj SAM tekst.** Gemini czyta na głos każdą instrukcję stylu („Say this as…”).
 - Darmowy limit jest niski (po kilkunastu zdaniach 429) – 6–8 zdań na film, jedno zdanie = jeden plik. Przytnij ciszę na początku i końcu.
+- **Szum „ksz” po zdaniach (szef 2.01.2027, odcinek 1):** Gemini TTS zwraca cały plik WAV z doklejonym podpisem C2PA (znacznik „treść AI”, ok. 7,7 kB). Zapisany jako surowy dźwięk grał jako ok. 0,16 s głośnego szumu na końcu każdego zdania. Od 2.01 skrypty w `hexa-skrzynka/pliki/` (hexa_tts.py i pozostałe) biorą z odpowiedzi tylko próbki dźwięku (`czysty_pcm`). **Każdy nowy skrypt z głosem Gemini musi robić to samo** – nigdy nie zapisuj odpowiedzi w całości jako PCM. Przed montażem sprawdź koniec każdego pliku zdania: ostatnie 0,2 s to cisza albo końcówka słowa, nie szum.
 - Angielski, pierwsza osoba („I read…”, „I never…”).
 
 ## Grafika – LEPSZA niż w odcinku 1 (życzenie szefa)
