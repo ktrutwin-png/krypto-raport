@@ -25,6 +25,14 @@ KADR = ["low angle hero shot", "wide establishing shot", "three-quarter view", "
 # (kategoria, temat, kiedy uzyc - po polsku dla agentow, opis sceny EN, wlasny_kolor)
 # wlasny_kolor=True: nie doklejaj zlotego swiatla (scena ma swoj kolor w opisie)
 B = [
+ # --- XRP - glowna waluta portfela (szef 2.01.2027: "fajnie by bylo miec grafiki z XRP"). Logo XRP nie rysujemy: motyw przewodni to
+ #     srebrna moneta bez znaku i kregi na wodzie (ripple = zmarszczka na wodzie) w chlodnym niebiesko-srebrnym swietle; nazwe XRP piszemy sami w naglowku ---
+ ("news", "xrp", "XRP - informacja neutralna", "one large plain unmarked polished silver coin standing on its edge at the centre of perfect concentric ripples spreading on dark still water, cold blue and silver light, deep black background", True),
+ ("news", "xrp_spadek", "XRP spada", "one large plain unmarked silver coin sinking halfway into dark water with concentric ripples around it, deep red light, a glowing red line chart plunging steeply downward from the upper left to the lower right blurred in the dark background", True),
+ ("news", "xrp_wzrost", "XRP rosnie", "one large plain unmarked silver coin rising out of dark water with concentric ripples and bright droplets around it, emerald green light, a glowing green line chart climbing steeply upward from the lower left to the upper right blurred in the dark background", True),
+ ("news", "xrp_platnosci", "XRP - platnosci miedzynarodowe, banki, przelewy transgraniczne, Ripple", "planet Earth at night seen from orbit with thin arcs of blue-white light connecting the continents, city lights glowing, deep black space", True),
+ ("news", "xrp_most", "XRP jako most miedzy walutami i bankami, partnerstwa", "long elegant bridge made of blue-white light crossing dark water between two monumental bank buildings with stone columns at night, blank smooth stone without any inscription", True),
+ ("news", "xrp_ksiega", "XRP Ledger, siec, szybkosc transakcji, aktualizacje", "streams of silver-blue light racing through a long dark tunnel of glass panels, a plain unmarked silver coin floating in the centre", True),
  # --- NEWS: instytucje i miejsca (prawdziwe zdjecie z Openverse ma pierwszenstwo; to jest zapas) ---
  ("news", "fed", "Fed, stopy procentowe USA, Powell, FOMC", "monumental white marble central bank building in Washington with tall columns and a stone eagle sculpture above the entrance, blank smooth stone frieze without any inscription, dark empty windows, at night", False),
  ("news", "kapitol", "Kongres, Senat, Izba Reprezentantow, ustawy USA", "the United States Capitol building with its white dome at night, the building fills the upper half of the frame, dark calm reflecting water below", False),
