@@ -2,6 +2,13 @@
 
 > **OCENA GEMINI (szef 2.01.2027):** przed filmem 18:00 przeczytaj reports/gemini_oceny/<wczoraj>.md i wprowadź jedną poprawkę „JEDNA NA JUTRO” (szczegóły: tools/hf18/README.md, sekcja „Ocena Gemini”). Hook bez zmian do 6.01, 7.01 tylko zmiana głosu.
 
+> **KANAŁ HEXY NA TELEGRAMIE POD KAŻDYM POSTEM (szef 2.01.2027 14:21; wraca zasada z 29.11.2026, która nie była wdrożona):**
+> 1. **Pierwszy komentarz = Hexa.** Zaraz po publikacji KAŻDEGO posta (karuzela 10:00, film 18:00 – obie wersje trial, film Hexy w niedzielę, odcinek serialu) dodaj Windsor `instagram_create_comment` pod nowym postem, dokładnie ten tekst:
+>    `🟡 Hexa here. I post gold and the dollar every hour, with sources. Free on Telegram: t.me/hexa_erlgrey83 (tap the link in our bio).`
+>    Ma to być pierwszy komentarz – dodaj go od razu, zanim zrobisz cokolwiek innego. Gdy się nie uda, ponów raz, potem wpis w reports/zgloszenia.md (publikacji nie wstrzymuj).
+> 2. **Opis (caption):** przedostatnia linia przed hasztagami: `Free hourly gold & dollar map on Telegram: Hexa Business Info (link in bio).` – od dziś, we wszystkich postach.
+> 3. **W samym filmie 18:00:** krótka wzmianka na końcu (napis na ostatniej planszy `Hourly gold map · Telegram: Hexa Business Info` + pół zdania lektora) **dopiero od 8.01.2027** – do 6.01 trwa test hooków, 7.01 zmienia się głos (jedna zmiana naraz). Slajdów karuzeli 10:00 nie zmieniamy (szef 2.01: „bardzo mi się podoba”).
+> Tylko informacja: zero obietnic zysku i sygnałów. Link w komentarzu na Instagramie nie jest klikalny, dlatego zawsze dopisek „link in bio”.
 
 Wzór: `reel_wzor_2027-01-01.html` (gotowy film: `wzor_2027-01-01.mp4`, 27,6 s). Makieta z diagnozą i karuzelą: https://claude.ai/artifact/NnddHTisjxXS711CDHYi49
 

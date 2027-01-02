@@ -31,6 +31,8 @@ Treść, głosy, muzyka, miks, dane, zakazy, opis i pomiar - BEZ ZMIAN (tools/re
 - Ensō: wzór NIE ma znaku w HTML. Znak dokłada po renderze tools/znak/enso_znak.py, tak jak dotąd - jeden znak, nigdy dwa (poprawka po Day 33).
 - Bez konta HeyGen, bez planu Pro, bez `publish`/`share` - tylko lokalny render (Apache 2.0, 0 kosztów).
 
+> **Po publikacji: pierwszy komentarz Hexy z adresem kanału na Telegramie + linia w opisie** – tekst i zasady na górze tools/szablon2027/README.md (szef 2.01.2027).
+
 ## Ocena Gemini i poprawka na następny dzień (szef 2.01.2027)
 Szef: "od razu stosuj uwagi, które daje Gemini, i poprawiajcie filmy na bieżąco".
 - Codziennie 18:41 serwer (zadanie "Hexa Gemini ocena 18") ocenia dzisiejszy `out/<data>-18/reel.mp4` i zapisuje **reports/gemini_oceny/<data>.md**.

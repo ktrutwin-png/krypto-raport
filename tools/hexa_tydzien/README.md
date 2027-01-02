@@ -37,6 +37,8 @@ Tylko prawda o tym, co Hexa naprawdę robi w naszym systemie. Nowe tematy dopisu
 - **Tylko ten film.** Posty 10:00 i 18:00 bez zmian do końca testu hooków (6.01) i zmiany głosu (7.01); o wejściu do 18:00 decyduje szef po obejrzeniu filmu Hexy (najwcześniej ok. 14.01).
 - Test 2.01 (3 sceny, serwer `out\test_klein`): Gemini 2:1 dla klein (Fed, biurko), dev lepszy na skarbcu; klein ok. 3 s/obraz, dev ok. 11 s.
 
+> **Po publikacji: pierwszy komentarz Hexy z adresem kanału na Telegramie + linia w opisie** – tekst i zasady na górze tools/szablon2027/README.md (szef 2.01.2027).
+
 ## Kontrola i publikacja
 1. Klatki 0 s i 1 s muszą być gotową kompozycją. Obejrzyj arkusz klatek przed renderem całości.
 2. `bash tools/hf18/kontrola/kontrola.sh <film>`: ZAMROŻONE ≤ ok. 1 s / 30 s, ok. −13 LUFS, SZCZYT ≤ −1 dBFS (limiter `alimiter=limit=0.79`).
