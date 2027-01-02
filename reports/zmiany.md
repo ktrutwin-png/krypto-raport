@@ -270,3 +270,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2027-01-02 03:26 | Rój: Nocna Fabryka -> praca (weekend)
 - 2027-01-02 05:10 | Kopia nocna: kontrola miejsca + retencja (Z097)
 - 2027-01-02 10:4x | Test darmowego Gemini API (zgoda szefa 28.12): klucz w sejfie serwera (gemini.txt, Free tier, bez płatności). Analiza filmu 18:00 działa (gemini-flash-latest, ok. 1 min; modele 3.x często zajęte - 503). TTS działa (2.5 i 3.8 Charon) - próbki wysłane szefowi do porównania z Andrew. Nic nie wdrożone. Przy okazji: naprawiona Skrzynka na serwerze (uszkodzony .git/config od 29.12 19:04, zadania i karta stanu nie szły).
+- 2027-01-02 11:0x | Film 18:00: codzienna ocena Gemini (zadanie serwera 'Hexa Gemini ocena 18', 18:41) -> reports/gemini_oceny/<data>.md; następnego dnia jedna poprawka 'JEDNA NA JUTRO' (szef 2.01). Hook bez zmian do 6.01, 7.01 głos Gemini 3.8. Reguła w tools/hf18/README.md i tools/szablon2027/README.md.

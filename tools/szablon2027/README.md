@@ -1,5 +1,8 @@
 # SZABLON 2027 – Reelsy 18:00 i karuzele 10:00 (szef 1.01.2027: „zostawiamy tak, jak zrobiłeś”, głos „zastosuj go wszędzie”)
 
+> **OCENA GEMINI (szef 2.01.2027):** przed filmem 18:00 przeczytaj reports/gemini_oceny/<wczoraj>.md i wprowadź jedną poprawkę „JEDNA NA JUTRO” (szczegóły: tools/hf18/README.md, sekcja „Ocena Gemini”). Hook bez zmian do 6.01, 7.01 tylko zmiana głosu.
+
+
 Wzór: `reel_wzor_2027-01-01.html` (gotowy film: `wzor_2027-01-01.mp4`, 27,6 s). Makieta z diagnozą i karuzelą: https://claude.ai/artifact/NnddHTisjxXS711CDHYi49
 
 ## Dlaczego (dane 3.12–1.01, Windsor)

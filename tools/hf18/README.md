@@ -31,6 +31,15 @@ Treść, głosy, muzyka, miks, dane, zakazy, opis i pomiar - BEZ ZMIAN (tools/re
 - Ensō: wzór NIE ma znaku w HTML. Znak dokłada po renderze tools/znak/enso_znak.py, tak jak dotąd - jeden znak, nigdy dwa (poprawka po Day 33).
 - Bez konta HeyGen, bez planu Pro, bez `publish`/`share` - tylko lokalny render (Apache 2.0, 0 kosztów).
 
+## Ocena Gemini i poprawka na następny dzień (szef 2.01.2027)
+Szef: "od razu stosuj uwagi, które daje Gemini, i poprawiajcie filmy na bieżąco".
+- Codziennie 18:41 serwer (zadanie "Hexa Gemini ocena 18") ocenia dzisiejszy `out/<data>-18/reel.mp4` i zapisuje **reports/gemini_oceny/<data>.md**.
+- **Przed zrobieniem filmu: przeczytaj ocenę z wczoraj i wprowadź punkt „JEDNA NA JUTRO”** (jedna poprawka dziennie, nie kilka – zasada szefa: jedna zmiana naraz).
+  Dopisz w reports/zmiany.md: data, która poprawka, i przy kolejnej ocenie sprawdź, czy ocena wzrosła.
+- Poprawka nie może łamać zakazów marki (zero sygnałów, obietnic zysku, logo Claude/Anthropic, dane zawsze prawdziwe) ani zasad filmu (bez przyspieszania, Ensō, napisy min. 28 px).
+- **Do 6.01 włącznie hooka nie zmieniamy** (trwa test hooków). **7.01 zmienia się głos na Gemini 3.8** – tego dnia nie dokładaj drugiej poprawki.
+- Gdy oceny brak (Gemini zajęte), robisz film jak zwykle.
+
 ## Awaryjnie
 Jeśli render HyperFrames się nie uda (brak Chrome, błąd, czas) - NIE opuszczaj publikacji: zrób film starym sposobem (r*.py, PIL + ffmpeg),
 opublikuj i dopisz zgłoszenie w reports/zgloszenia.md z treścią błędu.
