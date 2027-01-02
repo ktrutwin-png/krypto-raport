@@ -26,6 +26,16 @@ Tylko prawda o tym, co Hexa naprawdę robi w naszym systemie. Nowe tematy dopisu
 - Wykres zawsze z prawdziwych danych (bars.txt z out/<data>-18/). Ciągły lekki ruch kamery w każdej scenie (kontrola zamrożeń).
 - Zakazy marki: zero sygnałów i obietnic zysku, zero logo Claude/Anthropic, bez wyników i sald, bez przyspieszania nagrania; „Educational only · Not financial advice”.
 
+## Wybór ujęć – dwa modele + Gemini jako sędzia (szef 2.01.2027 12:08: „tak lecimy”)
+- Narzędzie na serwerze: `C:\Hexa\generatory\wybor_ujec.py <nazwa> "<opis sceny EN>" "ujecie1|ujecie2" --pion` (przez Skrzynkę).
+  Każde ujęcie rysują DWA modele z puli Cloudflare: FLUX.2 klein 4B ×3 (tani, ok. 104 neurony/obraz) + FLUX.2 dev ×1. Gemini ocenia kandydatów na ślepo i wybiera zwycięzcę (`out\<nazwa>\NN.jpg`, reszta w `kandydaci\`, uzasadnienie w `wybor.json`).
+- **Zwycięzcę zawsze obejrzyj sam** – Gemini nie wyłapuje pewnie zmyślonych liter (test 2.01: klein dopisał napis na gzymsie Fed, Gemini nazwał to „wzorem”). Gdy `"recznie": true` (Gemini nie odpowiedział) – wybierz sam i napisz o tym szefowi.
+- Kadry z Ensō i sceny z równymi, powtarzalnymi przedmiotami (sztabki) – dalej `wizualizator.py` (FLUX.2 dev); klein robi je „jak z gry”.
+- Pula 10 000 neuronów/dzień (reset 01:00 NL) jest wspólna z filmem 18:00 – obrazy do filmu Hexy rób po 18:00 w sobotę albo w niedzielę rano, nie podbieraj puli przed filmem dnia.
+- Po montażu Gemini ocenia cały film (jak filmy 18:00); uwagi idą do następnego odcinka.
+- **Tylko ten film.** Posty 10:00 i 18:00 bez zmian do końca testu hooków (6.01) i zmiany głosu (7.01); o wejściu do 18:00 decyduje szef po obejrzeniu filmu Hexy (najwcześniej ok. 14.01).
+- Test 2.01 (3 sceny, serwer `out\test_klein`): Gemini 2:1 dla klein (Fed, biurko), dev lepszy na skarbcu; klein ok. 3 s/obraz, dev ok. 11 s.
+
 ## Kontrola i publikacja
 1. Klatki 0 s i 1 s muszą być gotową kompozycją. Obejrzyj arkusz klatek przed renderem całości.
 2. `bash tools/hf18/kontrola/kontrola.sh <film>`: ZAMROŻONE ≤ ok. 1 s / 30 s, ok. −13 LUFS, SZCZYT ≤ −1 dBFS (limiter `alimiter=limit=0.79`).
