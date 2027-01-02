@@ -26,7 +26,7 @@ KADR = ["low angle hero shot", "wide establishing shot", "three-quarter view", "
 # wlasny_kolor=True: nie doklejaj zlotego swiatla (scena ma swoj kolor w opisie)
 B = [
  # --- NEWS: instytucje i miejsca (prawdziwe zdjecie z Openverse ma pierwszenstwo; to jest zapas) ---
- ("news", "fed", "Fed, stopy procentowe USA, Powell, FOMC", "the Federal Reserve Eccles Building in Washington, monumental white marble facade with tall columns and a stone eagle above the entrance, at night", False),
+ ("news", "fed", "Fed, stopy procentowe USA, Powell, FOMC", "monumental white marble central bank building in Washington with tall columns and a stone eagle sculpture above the entrance, blank smooth stone frieze without any inscription, dark empty windows, at night", False),
  ("news", "kapitol", "Kongres, Senat, Izba Reprezentantow, ustawy USA", "the United States Capitol building with its white dome at night, the building fills the upper half of the frame, dark calm reflecting water below", False),
  ("news", "bialy_dom", "Bialy Dom, prezydent USA, rozporzadzenia", "the White House north facade with columns seen across a dark lawn at dusk, windows glowing", False),
  ("news", "skarb_usa", "Departament Skarbu USA, dlug, obligacje", "monumental neoclassical treasury building with a long row of granite columns at night", False),
@@ -34,18 +34,18 @@ B = [
  ("news", "sad", "sad, proces, ugoda, wyrok", "grand courthouse steps leading to tall stone columns at night, empty", False),
  ("news", "ue", "Unia Europejska, Parlament Europejski, MiCA", "modern glass parliament building with a curved facade and a row of flagpoles with plain blue flags at blue hour", False),
  ("news", "ebc", "EBC, stopy w strefie euro, Lagarde", "tall twisted glass twin tower of a central bank in Frankfurt by the river at night", False),
- ("news", "wall_street", "Wall Street, gielda NYSE, akcje, S&P 500", "narrow Manhattan street canyon at dawn with a stone stock exchange facade with tall columns, empty street", False),
+ ("news", "wall_street", "Wall Street, gielda NYSE, akcje, S&P 500", "narrow Manhattan street canyon at night with a stone stock exchange facade with tall columns lit by warm floodlights, blank smooth stone frieze without any inscription, empty street without cars", False),
  ("news", "gielda", "gielda, handel, wolumen, sesja", "empty stock exchange trading hall with rows of dark blurred glowing screens", False),
- ("news", "bank", "bank, banki, kredyt, bankructwo banku", "monumental old bank building with heavy stone columns and bronze doors at night", False),
+ ("news", "bank", "bank, banki, kredyt, bankructwo banku", "monumental old bank building with heavy stone columns and bronze doors at night, blank smooth stone frieze without any inscription", False),
  ("news", "azja", "Azja, Japonia, Hongkong, sesja azjatycka", "Tokyo skyline at night after rain seen from a high rooftop, distant towers glowing", False),
  ("news", "chiny", "Chiny, Szanghaj, juan, cla na Chiny", "Shanghai riverside skyline with futuristic towers at night seen across dark water", False),
  ("news", "londyn", "Londyn, Bank Anglii, funt, sesja londynska", "City of London financial district skyline at dawn with fog over the river", False),
  ("news", "mennica", "mennica, bicie monet, podaz, halving", "heavy steel coin press in a mint striking a blank golden coin, sparks and warm glow", False),
- ("news", "konferencja", "konferencja prasowa, wystapienie, zapowiedz danych", "empty press conference podium with a cluster of microphones under spotlights in a dark hall", False),
+ ("news", "konferencja", "konferencja prasowa, wystapienie, zapowiedz danych", "empty press conference podium with a cluster of microphones seen from a low camera angle, the podium and microphones fill the upper half of the frame, spotlights from above in a dark hall", False),
  # --- NEWS: rynki i aktywa ---
  ("news", "btc", "Bitcoin - informacja neutralna", "one large golden bitcoin coin standing on its edge on black marble, blurred night city lights far behind", False),
- ("news", "btc_spadek", "Bitcoin spada, krach, wyprzedaz", "one large golden bitcoin coin on dark wet asphalt at night, deep red light, a glowing red falling line chart blurred across the dark sky behind", True),
- ("news", "btc_wzrost", "Bitcoin rosnie, rekord, odbicie", "one large golden bitcoin coin on dark polished stone at night, emerald green light, a glowing green rising line chart blurred across the dark sky behind", True),
+ ("news", "btc_spadek", "Bitcoin spada, krach, wyprzedaz", "one large golden bitcoin coin on dark wet asphalt at night, deep red light, a glowing red line chart plunging steeply downward from the upper left to the lower right, blurred across the dark sky behind", True),
+ ("news", "btc_wzrost", "Bitcoin rosnie, rekord, odbicie", "one large golden bitcoin coin on dark polished stone at night, emerald green light, a glowing green line chart climbing steeply upward from the lower left to the upper right, blurred across the dark sky behind", True),
  ("news", "altcoiny", "altcoiny, XRP, XLM, SOL, HBAR - neutralnie (monety BEZ znakow)", "several plain unmarked silver and gold coins floating in the air in a dark blue hall, soft light from above", False),
  ("news", "altcoiny_spadek", "altcoiny spadaja", "plain unmarked silver and gold coins falling through the air in a dark hall, deep red light and red streaks of light", True),
  ("news", "altcoiny_wzrost", "altcoiny rosna", "plain unmarked silver and gold coins rising upward through the air in a dark hall, emerald green light from below", True),
@@ -63,8 +63,8 @@ B = [
  ("news", "hack", "wlamanie, kradziez, awaria gieldy, ostrzezenie", "dark server room aisle lit by red emergency light, one server cabinet door open", True),
  ("news", "blockchain", "siec, blockchain, aktualizacja, tokenizacja", "long chain of glowing glass cubes linked by beams of light across a dark hall", False),
  ("news", "stablecoin", "stablecoiny, USDT, USDC, rezerwy", "perfectly even stacks of identical plain silver coins on a steel table, precise and orderly", False),
- ("news", "krach", "caly rynek spada, panika", "financial district skyline at night under a deep red sky, a glowing red falling line chart blurred across the sky", True),
- ("news", "rajd", "caly rynek rosnie, euforia", "financial district skyline at night under a dark emerald sky, a glowing green rising line chart blurred across the sky", True),
+ ("news", "krach", "caly rynek spada, panika", "financial district skyline at night under a deep red sky, a glowing red line chart plunging steeply downward from the upper left to the lower right, blurred across the sky", True),
+ ("news", "rajd", "caly rynek rosnie, euforia", "financial district skyline at night under a dark emerald sky, a glowing green line chart climbing steeply upward from the lower left to the upper right, blurred across the sky", True),
  ("news", "cla_handel", "cla, handel, wojna handlowa, lancuchy dostaw", "container port with tall cranes at night, calm water reflections", False),
  ("news", "geopolityka", "geopolityka, napiecia, wojna, sankcje", "antique globe on a dark desk under a single lamp with chess pieces standing around it", False),
  # --- FILM 18:00 ---
