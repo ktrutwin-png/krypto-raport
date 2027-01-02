@@ -267,3 +267,4 @@ Bez żargonu, bez drobnych poprawek technicznych. Briefing pokazuje ostatnie 6 z
 - 2027-01-01 19:25 | 10:00 i 18:00 od jutra wg Szablonu 2027
 - 2027-01-01 23:45 | Nagłówki: DM Serif Display Italic (szef)
 - 2027-01-02 00:25 | Fabryka weekendowa: tła pod nowy styl
+- 2027-01-02 03:26 | Rój: Nocna Fabryka -> praca (weekend)

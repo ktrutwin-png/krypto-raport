@@ -32,7 +32,7 @@
   {
    "n": "Opiekun",
    "s": "praca",
-   "ostatnio": "01.01 03:3x – rój zgodny ze stanem: brak nowych agentów w harmonogramie (najnowsze to jednorazowe przypomnienia); Lab MT5 aktywne 5 bez zmian",
+   "ostatnio": "02.01 03:3x – rój zgodny ze stanem: brak nowych zadań cyklicznych w harmonogramie; Lab MT5 aktywne 5 bez zmian; Nocna Fabryka -> praca (weekend)",
    "typ": "agent",
    "en": "Looks after the channel: reach, followers and one small improvement to the videos every day.",
    "gdzie": "Instagram",
@@ -425,8 +425,8 @@
   },
   {
    "n": "Nocna Fabryka",
-   "s": "czeka",
-   "ostatnio": "26.12 22:2x – opis zgodny ze stanem (Mózg)",
+   "s": "praca",
+   "ostatnio": "02.01 03:3x – fabryka_nocna.py działa (sobota), biblioteka tematów Szablonu 2027",
    "typ": "agent",
    "en": "Every weekend a local image generator on our server draws the scenes for the coming week's posts. Low priority – the bots always come first.",
    "pl": "W każdy weekend lokalny generator na naszym serwerze rysuje sceny do postów na cały tydzień. Niski priorytet – boty zawsze mają pierwszeństwo.",
@@ -434,8 +434,8 @@
    "ikona": "🏭",
    "tag": "Content",
    "nazwa_en": "Night factory",
-   "teraz_en": "Works on Saturdays and Sundays.",
-   "teraz_pl": "Pracuje w soboty i niedziele."
+   "teraz_en": "Weekend run: drawing topic backgrounds for next week's posts and videos.",
+   "teraz_pl": "Weekendowy przebieg: rysuje tła tematów do postów i filmów na przyszły tydzień."
   },
   {
    "n": "Bezpiecznik konta",
